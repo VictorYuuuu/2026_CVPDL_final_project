@@ -26,6 +26,8 @@
 
 使用相同 1,507 張 train 與 201 張 validation，加上凍結的 DINOv2-Small 特徵，並將 logistic regression 的 `C` 設為 0.1，validation 提升至 **171/201（85.07%）**。同樣特徵在 `C=1` 與 `C=10` 時分別答對 164 與 165 張。這批新版本只評估 validation。
 
+後續在同一批 train 和 validation 比較十個設定。保持 `C=0.1`，將標準化後的像素特徵乘以 4 再和 CLIP、DINOv2 一起訓練，得到 **173/201（86.07%）**。比上一輪多答對 2 張，其中假圖正確數從 85 增至 89，真圖從 86 降至 84。可用上一節的集成指令加上 `--joint-only --dino-grid` 重現，最佳設定記為 `pixel_quadruple`。本輪只使用 train/validation，詳細結果見 `rd_results/rd-dino-grid-val-full.json`。
+
 下表測試的是先前固定的 **82.09% 共同訓練版**。RD 與 Qwen 在每個 split 都逐筆符合原始 v1 的 `task` 和相對路徑。Qwen 在 ID 沿用 639 筆既有預測、補跑 33 筆，OOD 沿用 266 筆既有預測。既有預測的圖片 SHA-256 均與本次所用檔案一致。
 
 | 正式影像切分 | 固定版 RD | Qwen baseline | RD − Qwen |

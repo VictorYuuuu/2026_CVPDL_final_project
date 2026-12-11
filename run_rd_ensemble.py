@@ -17,6 +17,7 @@ def main():
     parser.add_argument("--encoder", choices=("clip", "siglip"), default="clip")
     parser.add_argument("--joint-only", action="store_true", help="Evaluate only the frozen joint-feature method")
     parser.add_argument("--try-dino", action="store_true", help="Add DINOv2 comparisons on validation")
+    parser.add_argument("--dino-grid", action="store_true", help="Compare prespecified feature weights on validation")
     parser.set_defaults(extra="none")
     args = parser.parse_args()
     if args.out.exists() or args.batch_size < 1:
@@ -75,7 +76,7 @@ def main():
         variants.extend(((args.encoder, clip_logit, zeros, 0), ("pixels", zeros, pixel_logit, 0),
                          ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0)))
     variants.append(("joint_features", joint_clip, joint_pixel, joint_intercept))
-    if args.try_dino:
+    if args.try_dino or args.dino_grid:
         from transformers import AutoModel
 
         dino_id = "facebook/dinov2-small"
@@ -87,15 +88,30 @@ def main():
         dino_val, _ = extract(val, args, dino_model, dino_processor, device)
         dino_scaler = StandardScaler().fit(dino_train)
         dino_train, dino_val = dino_scaler.transform(dino_train), dino_scaler.transform(dino_val)
-        enc_train = np.column_stack((clip_train, dino_train))
-        enc_val = np.column_stack((clip_val, dino_val))
-        for name, strength in (("clip_dino_pixels", 1.0), ("clip_dino_pixels_stronger_l2", 0.1),
-                               ("clip_dino_pixels_weaker_l2", 10.0)):
-            candidate = LogisticRegression(C=strength, max_iter=1000, random_state=42)
-            candidate.fit(np.column_stack((enc_train, pixel_train)), labels)
+        configs = [("clip_dino_pixels", 1.0, 1.0, 1.0, None),
+                   ("clip_dino_pixels_stronger_l2", 0.1, 1.0, 1.0, None),
+                   ("clip_dino_pixels_weaker_l2", 10.0, 1.0, 1.0, None)]
+        if args.dino_grid:
+            configs.extend([
+                ("c_003", 0.03, 1.0, 1.0, None),
+                ("c_005", 0.05, 1.0, 1.0, None),
+                ("c_02", 0.2, 1.0, 1.0, None),
+                ("c_03", 0.3, 1.0, 1.0, None),
+                ("dino_half", 0.1, 0.5, 1.0, None),
+                ("dino_double", 0.1, 2.0, 1.0, None),
+                ("pixel_half", 0.1, 1.0, 0.5, None),
+                ("pixel_double", 0.1, 1.0, 2.0, None),
+                ("pixel_quadruple", 0.1, 1.0, 4.0, None),
+                ("balanced_classes", 0.1, 1.0, 1.0, "balanced"),
+            ])
+        for name, strength, dino_scale, pixel_scale, class_weight in configs:
+            enc_train = np.column_stack((clip_train, dino_train * dino_scale))
+            enc_val = np.column_stack((clip_val, dino_val * dino_scale))
+            candidate = LogisticRegression(C=strength, max_iter=1000, random_state=42, class_weight=class_weight)
+            candidate.fit(np.column_stack((enc_train, pixel_train * pixel_scale)), labels)
             encoder_width = enc_val.shape[1]
             variants.append((name, enc_val @ candidate.coef_[0, :encoder_width],
-                             pixel_val @ candidate.coef_[0, encoder_width:], float(candidate.intercept_[0])))
+                             (pixel_val * pixel_scale) @ candidate.coef_[0, encoder_width:], float(candidate.intercept_[0])))
     for name, clip_part, pixel_part, intercept in variants:
         logits = clip_part + pixel_part + intercept
         prediction = np.where(logits > 0, "fake", "real")
