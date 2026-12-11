@@ -28,6 +28,8 @@
 
 後續在同一批 train 和 validation 比較十個設定。保持 `C=0.1`，將標準化後的像素特徵乘以 4 再和 CLIP、DINOv2 一起訓練，得到 **173/201（86.07%）**。比上一輪多答對 2 張，其中假圖正確數從 85 增至 89，真圖從 86 降至 84。可用上一節的集成指令加上 `--joint-only --dino-grid` 重現，最佳設定記為 `pixel_quadruple`。本輪只使用 train/validation，詳細結果見 `rd_results/rd-dino-grid-val-full.json`。
 
+同一份資料上，固定上述特徵後比較不同分類器。RBF SVM（`C=3`、`gamma=scale`）得到 **178/201（88.56%）**，比 86.07% 版多答對 5 張。小型 MLP 為 175/201（87.06%），向量正規化的 logistic regression 為 174/201（86.57%），收縮 LDA 為 169/201（84.08%）。使用 `--joint-only --compare-classifiers` 重現。這些版本只評估 validation，詳細結果見 `rd_results/rd-classifiers-val-full.json`。
+
 下表測試的是先前固定的 **82.09% 共同訓練版**。RD 與 Qwen 在每個 split 都逐筆符合原始 v1 的 `task` 和相對路徑。Qwen 在 ID 沿用 639 筆既有預測、補跑 33 筆，OOD 沿用 266 筆既有預測。既有預測的圖片 SHA-256 均與本次所用檔案一致。
 
 | 正式影像切分 | 固定版 RD | Qwen baseline | RD − Qwen |

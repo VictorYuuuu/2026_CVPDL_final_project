@@ -18,6 +18,7 @@ def main():
     parser.add_argument("--joint-only", action="store_true", help="Evaluate only the frozen joint-feature method")
     parser.add_argument("--try-dino", action="store_true", help="Add DINOv2 comparisons on validation")
     parser.add_argument("--dino-grid", action="store_true", help="Compare prespecified feature weights on validation")
+    parser.add_argument("--compare-classifiers", action="store_true", help="Compare different classifiers on validation")
     parser.set_defaults(extra="none")
     args = parser.parse_args()
     if args.out.exists() or args.batch_size < 1:
@@ -76,7 +77,8 @@ def main():
         variants.extend(((args.encoder, clip_logit, zeros, 0), ("pixels", zeros, pixel_logit, 0),
                          ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0)))
     variants.append(("joint_features", joint_clip, joint_pixel, joint_intercept))
-    if args.try_dino or args.dino_grid:
+    unpartitioned = []
+    if args.try_dino or args.dino_grid or args.compare_classifiers:
         from transformers import AutoModel
 
         dino_id = "facebook/dinov2-small"
@@ -104,6 +106,8 @@ def main():
                 ("pixel_quadruple", 0.1, 1.0, 4.0, None),
                 ("balanced_classes", 0.1, 1.0, 1.0, "balanced"),
             ])
+        if args.compare_classifiers and not (args.try_dino or args.dino_grid):
+            configs = [("pixel_quadruple_reference", 0.1, 1.0, 4.0, None)]
         for name, strength, dino_scale, pixel_scale, class_weight in configs:
             enc_train = np.column_stack((clip_train, dino_train * dino_scale))
             enc_val = np.column_stack((clip_val, dino_val * dino_scale))
@@ -112,16 +116,53 @@ def main():
             encoder_width = enc_val.shape[1]
             variants.append((name, enc_val @ candidate.coef_[0, :encoder_width],
                              (pixel_val * pixel_scale) @ candidate.coef_[0, encoder_width:], float(candidate.intercept_[0])))
-    for name, clip_part, pixel_part, intercept in variants:
-        logits = clip_part + pixel_part + intercept
+        if args.compare_classifiers:
+            from sklearn.discriminant_analysis import LinearDiscriminantAnalysis
+            from sklearn.neural_network import MLPClassifier
+            from sklearn.preprocessing import normalize
+            from sklearn.svm import SVC
+
+            features_train = np.column_stack((clip_train, dino_train, 4 * pixel_train))
+            features_val = np.column_stack((clip_val, dino_val, 4 * pixel_val))
+            for name, classifier in (
+                ("rbf_svm", SVC(C=3, gamma="scale")),
+                ("shrinkage_lda", LinearDiscriminantAnalysis(solver="lsqr", shrinkage="auto")),
+                ("small_mlp", MLPClassifier(hidden_layer_sizes=(64,), alpha=0.01, max_iter=250,
+                                            early_stopping=True, random_state=42)),
+            ):
+                print(f"Fitting {name}", flush=True)
+                classifier.fit(features_train, labels)
+                if hasattr(classifier, "decision_function"):
+                    scores = classifier.decision_function(features_val)
+                else:
+                    probability = classifier.predict_proba(features_val)[:, 1].clip(1e-12, 1 - 1e-12)
+                    scores = np.log(probability / (1 - probability))
+                unpartitioned.append((name, scores))
+
+            norm_enc_train = np.column_stack([normalize(block) * np.sqrt(block.shape[1])
+                                              for block in (clip_train, dino_train)])
+            norm_enc_val = np.column_stack([normalize(block) * np.sqrt(block.shape[1])
+                                            for block in (clip_val, dino_val)])
+            normalized = LogisticRegression(C=0.1, max_iter=1000, random_state=42)
+            normalized.fit(np.column_stack((norm_enc_train, 4 * pixel_train)), labels)
+            width = norm_enc_val.shape[1]
+            variants.append(("normalized_embeddings", norm_enc_val @ normalized.coef_[0, :width],
+                             (4 * pixel_val) @ normalized.coef_[0, width:], float(normalized.intercept_[0])))
+    scores = [(name, clip_part + pixel_part + intercept, clip_part, pixel_part, intercept)
+              for name, clip_part, pixel_part, intercept in variants]
+    scores.extend((name, values, [None] * len(val), [None] * len(val), None)
+                  for name, values in unpartitioned)
+    for name, logits, clip_part, pixel_part, intercept in scores:
         prediction = np.where(logits > 0, "fake", "real")
         report[name] = metrics(val, prediction)
         with (args.out / f"{name}.jsonl").open("w", encoding="utf-8") as handle:
             for row, label, clip, pixel, logit in zip(val, prediction, clip_part, pixel_part, logits):
                 record = {"sample_id": row["sample_id"], "task": row["task"],
                           "response": "Likely Manipulated" if label == "fake" else "Likely Authentic",
-                          "encoder_logit_contribution": float(clip), "pixel_logit_contribution": float(pixel),
-                          "intercept": intercept, "fake_logit": float(logit)}
+                          "decision_score": float(logit)}
+                if intercept is not None:
+                    record.update(encoder_logit_contribution=float(clip), pixel_logit_contribution=float(pixel),
+                                  intercept=intercept, fake_logit=float(logit))
                 handle.write(json.dumps(record) + "\n")
         print(name, report[name], flush=True)
     (args.out / "metrics.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

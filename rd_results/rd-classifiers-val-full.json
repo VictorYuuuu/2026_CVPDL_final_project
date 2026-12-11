@@ -1,0 +1,254 @@
+{
+  "joint_features": {
+    "overall": {
+      "correct": 165,
+      "total": 201,
+      "accuracy": 0.8208955223880597
+    },
+    "img_editing": {
+      "correct": 23,
+      "total": 31,
+      "accuracy": 0.7419354838709677
+    },
+    "real": {
+      "correct": 83,
+      "total": 99,
+      "accuracy": 0.8383838383838383
+    },
+    "fake": {
+      "correct": 82,
+      "total": 102,
+      "accuracy": 0.803921568627451
+    },
+    "img_face_swapping": {
+      "correct": 47,
+      "total": 53,
+      "accuracy": 0.8867924528301887
+    },
+    "img_facial_attribute": {
+      "correct": 38,
+      "total": 45,
+      "accuracy": 0.8444444444444444
+    },
+    "img_generation": {
+      "correct": 29,
+      "total": 38,
+      "accuracy": 0.7631578947368421
+    },
+    "img_id_preserving_generation": {
+      "correct": 28,
+      "total": 34,
+      "accuracy": 0.8235294117647058
+    }
+  },
+  "pixel_quadruple_reference": {
+    "overall": {
+      "correct": 173,
+      "total": 201,
+      "accuracy": 0.8606965174129353
+    },
+    "img_editing": {
+      "correct": 21,
+      "total": 31,
+      "accuracy": 0.6774193548387096
+    },
+    "real": {
+      "correct": 84,
+      "total": 99,
+      "accuracy": 0.8484848484848485
+    },
+    "fake": {
+      "correct": 89,
+      "total": 102,
+      "accuracy": 0.8725490196078431
+    },
+    "img_face_swapping": {
+      "correct": 49,
+      "total": 53,
+      "accuracy": 0.9245283018867925
+    },
+    "img_facial_attribute": {
+      "correct": 41,
+      "total": 45,
+      "accuracy": 0.9111111111111111
+    },
+    "img_generation": {
+      "correct": 32,
+      "total": 38,
+      "accuracy": 0.8421052631578947
+    },
+    "img_id_preserving_generation": {
+      "correct": 30,
+      "total": 34,
+      "accuracy": 0.8823529411764706
+    }
+  },
+  "normalized_embeddings": {
+    "overall": {
+      "correct": 174,
+      "total": 201,
+      "accuracy": 0.8656716417910447
+    },
+    "img_editing": {
+      "correct": 22,
+      "total": 31,
+      "accuracy": 0.7096774193548387
+    },
+    "real": {
+      "correct": 85,
+      "total": 99,
+      "accuracy": 0.8585858585858586
+    },
+    "fake": {
+      "correct": 89,
+      "total": 102,
+      "accuracy": 0.8725490196078431
+    },
+    "img_face_swapping": {
+      "correct": 49,
+      "total": 53,
+      "accuracy": 0.9245283018867925
+    },
+    "img_facial_attribute": {
+      "correct": 41,
+      "total": 45,
+      "accuracy": 0.9111111111111111
+    },
+    "img_generation": {
+      "correct": 32,
+      "total": 38,
+      "accuracy": 0.8421052631578947
+    },
+    "img_id_preserving_generation": {
+      "correct": 30,
+      "total": 34,
+      "accuracy": 0.8823529411764706
+    }
+  },
+  "rbf_svm": {
+    "overall": {
+      "correct": 178,
+      "total": 201,
+      "accuracy": 0.8855721393034826
+    },
+    "img_editing": {
+      "correct": 23,
+      "total": 31,
+      "accuracy": 0.7419354838709677
+    },
+    "real": {
+      "correct": 88,
+      "total": 99,
+      "accuracy": 0.8888888888888888
+    },
+    "fake": {
+      "correct": 90,
+      "total": 102,
+      "accuracy": 0.8823529411764706
+    },
+    "img_face_swapping": {
+      "correct": 53,
+      "total": 53,
+      "accuracy": 1.0
+    },
+    "img_facial_attribute": {
+      "correct": 40,
+      "total": 45,
+      "accuracy": 0.8888888888888888
+    },
+    "img_generation": {
+      "correct": 32,
+      "total": 38,
+      "accuracy": 0.8421052631578947
+    },
+    "img_id_preserving_generation": {
+      "correct": 30,
+      "total": 34,
+      "accuracy": 0.8823529411764706
+    }
+  },
+  "shrinkage_lda": {
+    "overall": {
+      "correct": 169,
+      "total": 201,
+      "accuracy": 0.8407960199004975
+    },
+    "img_editing": {
+      "correct": 21,
+      "total": 31,
+      "accuracy": 0.6774193548387096
+    },
+    "real": {
+      "correct": 83,
+      "total": 99,
+      "accuracy": 0.8383838383838383
+    },
+    "fake": {
+      "correct": 86,
+      "total": 102,
+      "accuracy": 0.8431372549019608
+    },
+    "img_face_swapping": {
+      "correct": 48,
+      "total": 53,
+      "accuracy": 0.9056603773584906
+    },
+    "img_facial_attribute": {
+      "correct": 41,
+      "total": 45,
+      "accuracy": 0.9111111111111111
+    },
+    "img_generation": {
+      "correct": 30,
+      "total": 38,
+      "accuracy": 0.7894736842105263
+    },
+    "img_id_preserving_generation": {
+      "correct": 29,
+      "total": 34,
+      "accuracy": 0.8529411764705882
+    }
+  },
+  "small_mlp": {
+    "overall": {
+      "correct": 175,
+      "total": 201,
+      "accuracy": 0.8706467661691543
+    },
+    "img_editing": {
+      "correct": 22,
+      "total": 31,
+      "accuracy": 0.7096774193548387
+    },
+    "real": {
+      "correct": 86,
+      "total": 99,
+      "accuracy": 0.8686868686868687
+    },
+    "fake": {
+      "correct": 89,
+      "total": 102,
+      "accuracy": 0.8725490196078431
+    },
+    "img_face_swapping": {
+      "correct": 49,
+      "total": 53,
+      "accuracy": 0.9245283018867925
+    },
+    "img_facial_attribute": {
+      "correct": 41,
+      "total": 45,
+      "accuracy": 0.9111111111111111
+    },
+    "img_generation": {
+      "correct": 33,
+      "total": 38,
+      "accuracy": 0.868421052631579
+    },
+    "img_id_preserving_generation": {
+      "correct": 30,
+      "total": 34,
+      "accuracy": 0.8823529411764706
+    }
+  }
+}
