@@ -1,0 +1,12 @@
+TriDF/
+1_DATA/
+2_GT_Final/
+models/
+runs/
+logs/
+__pycache__/
+*.pyc
+.env
+.venv/
+private_eval/
+source_data/

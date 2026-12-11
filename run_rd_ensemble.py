@@ -1,0 +1,92 @@
+"""Compare a frozen vision encoder and forensic features with two fusion methods."""
+
+import argparse
+import json
+from pathlib import Path
+
+from run_rd_forensics import measure
+from run_rd_images import extract, metrics
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--manifests", required=True, type=Path)
+    parser.add_argument("--data-root", required=True, type=Path)
+    parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--batch-size", type=int, default=16)
+    parser.add_argument("--encoder", choices=("clip", "siglip"), default="clip")
+    parser.set_defaults(extra="none")
+    args = parser.parse_args()
+    if args.out.exists() or args.batch_size < 1:
+        parser.error("Use a new output directory and a positive batch size")
+
+    import numpy as np
+    import torch
+    from sklearn.linear_model import LogisticRegression
+    from sklearn.preprocessing import StandardScaler
+    from transformers import AutoImageProcessor, CLIPVisionModel, SiglipVisionModel
+
+    train, val = [
+        [json.loads(line) for line in (args.manifests / name).read_text(encoding="utf-8").splitlines() if line]
+        for name in ("train.jsonl", "validation.jsonl")
+    ]
+    model_id, model_class = {
+        "clip": ("openai/clip-vit-base-patch32", CLIPVisionModel),
+        "siglip": ("google/siglip-base-patch16-224", SiglipVisionModel),
+    }[args.encoder]
+    args.use_pooler = args.encoder == "siglip"
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    processor = AutoImageProcessor.from_pretrained(model_id, use_fast=False)
+    model = model_class.from_pretrained(model_id).to(device).eval()
+    clip_train, _ = extract(train, args, model, processor, device)
+    clip_val, _ = extract(val, args, model, processor, device)
+    del model
+    print("Measuring forensic features", flush=True)
+    forensic = []
+    for row in train + val:
+        groups = measure(args.data_root / row["relative_path"], np)
+        forensic.append([value for group in groups.values() for value in group.values()])
+    forensic = np.asarray(forensic, dtype=np.float64)
+    clip_scaler = StandardScaler().fit(clip_train)
+    pixel_scaler = StandardScaler().fit(forensic[:len(train)])
+    clip_train, clip_val = clip_scaler.transform(clip_train), clip_scaler.transform(clip_val)
+    pixel_train = pixel_scaler.transform(forensic[:len(train)])
+    pixel_val = pixel_scaler.transform(forensic[len(train):])
+    labels = [row["label"] == "fake" for row in train]
+
+    def fit(features):
+        return LogisticRegression(max_iter=1000, random_state=42).fit(features, labels)
+
+    clip_logit = fit(clip_train).decision_function(clip_val)
+    pixel_logit = fit(pixel_train).decision_function(pixel_val)
+    joint = fit(np.column_stack((clip_train, pixel_train)))
+    width = clip_val.shape[1]
+    joint_clip = clip_val @ joint.coef_[0, :width]
+    joint_pixel = pixel_val @ joint.coef_[0, width:]
+    joint_intercept = float(joint.intercept_[0])
+
+    args.out.mkdir(parents=True, exist_ok=False)
+    report = {}
+    zeros = np.zeros(len(val))
+    for name, clip_part, pixel_part, intercept in (
+        (args.encoder, clip_logit, zeros, 0),
+        ("pixels", zeros, pixel_logit, 0),
+        ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0),
+        ("joint_features", joint_clip, joint_pixel, joint_intercept),
+    ):
+        logits = clip_part + pixel_part + intercept
+        prediction = np.where(logits > 0, "fake", "real")
+        report[name] = metrics(val, prediction)
+        with (args.out / f"{name}.jsonl").open("w", encoding="utf-8") as handle:
+            for row, label, clip, pixel, logit in zip(val, prediction, clip_part, pixel_part, logits):
+                record = {"sample_id": row["sample_id"], "task": row["task"],
+                          "response": "Likely Manipulated" if label == "fake" else "Likely Authentic",
+                          "encoder_logit_contribution": float(clip), "pixel_logit_contribution": float(pixel),
+                          "intercept": intercept, "fake_logit": float(logit)}
+                handle.write(json.dumps(record) + "\n")
+        print(name, report[name], flush=True)
+    (args.out / "metrics.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
