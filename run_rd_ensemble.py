@@ -19,6 +19,7 @@ def main():
     parser.add_argument("--try-dino", action="store_true", help="Add DINOv2 comparisons on validation")
     parser.add_argument("--dino-grid", action="store_true", help="Compare prespecified feature weights on validation")
     parser.add_argument("--compare-classifiers", action="store_true", help="Compare different classifiers on validation")
+    parser.add_argument("--svm-grid", action="store_true", help="Compare fixed SVM candidates on validation")
     parser.set_defaults(extra="none")
     args = parser.parse_args()
     if args.out.exists() or args.batch_size < 1:
@@ -78,7 +79,7 @@ def main():
                          ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0)))
     variants.append(("joint_features", joint_clip, joint_pixel, joint_intercept))
     unpartitioned = []
-    if args.try_dino or args.dino_grid or args.compare_classifiers:
+    if args.try_dino or args.dino_grid or args.compare_classifiers or args.svm_grid:
         from transformers import AutoModel
 
         dino_id = "facebook/dinov2-small"
@@ -106,7 +107,7 @@ def main():
                 ("pixel_quadruple", 0.1, 1.0, 4.0, None),
                 ("balanced_classes", 0.1, 1.0, 1.0, "balanced"),
             ])
-        if args.compare_classifiers and not (args.try_dino or args.dino_grid):
+        if (args.compare_classifiers or args.svm_grid) and not (args.try_dino or args.dino_grid):
             configs = [("pixel_quadruple_reference", 0.1, 1.0, 4.0, None)]
         for name, strength, dino_scale, pixel_scale, class_weight in configs:
             enc_train = np.column_stack((clip_train, dino_train * dino_scale))
@@ -148,6 +149,32 @@ def main():
             width = norm_enc_val.shape[1]
             variants.append(("normalized_embeddings", norm_enc_val @ normalized.coef_[0, :width],
                              (4 * pixel_val) @ normalized.coef_[0, width:], float(normalized.intercept_[0])))
+        if args.svm_grid:
+            from sklearn.preprocessing import normalize
+            from sklearn.svm import SVC
+
+            for name, c, gamma_factor, dino_weight, pixel_weight, unit_norm in (
+                ("rbf_reference", 3, 1.0, 1.0, 4, False),
+                ("rbf_c_1", 1, 1.0, 1.0, 4, False),
+                ("rbf_c_10", 10, 1.0, 1.0, 4, False),
+                ("rbf_gamma_half", 3, 0.5, 1.0, 4, False),
+                ("rbf_gamma_double", 3, 2.0, 1.0, 4, False),
+                ("rbf_pixels_2", 3, 1.0, 1.0, 2, False),
+                ("rbf_pixels_6", 3, 1.0, 1.0, 6, False),
+                ("rbf_pixels_8", 3, 1.0, 1.0, 8, False),
+                ("rbf_dino_1_5", 3, 1.0, 1.5, 4, False),
+                ("rbf_unit_embeddings", 3, 1.0, 1.0, 4, True),
+            ):
+                def embedding(block):
+                    return normalize(block) * np.sqrt(block.shape[1]) if unit_norm else block
+
+                x_train = np.column_stack((embedding(clip_train), dino_weight * embedding(dino_train),
+                                           pixel_weight * pixel_train))
+                x_val = np.column_stack((embedding(clip_val), dino_weight * embedding(dino_val),
+                                         pixel_weight * pixel_val))
+                gamma = gamma_factor / (x_train.shape[1] * x_train.var())
+                svm = SVC(C=c, gamma=gamma).fit(x_train, labels)
+                unpartitioned.append((name, svm.decision_function(x_val)))
     scores = [(name, clip_part + pixel_part + intercept, clip_part, pixel_part, intercept)
               for name, clip_part, pixel_part, intercept in variants]
     scores.extend((name, values, [None] * len(val), [None] * len(val), None)
