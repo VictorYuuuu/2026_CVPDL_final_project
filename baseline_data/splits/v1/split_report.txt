@@ -1,0 +1,31 @@
+seed=42 holdout=commercial ratios=0.7,0.1,0.2
+樣本總數 9405（fake 4554，real 4851，其中評估用 real 4689），組數 3655
+GT 有但 collect.csv 沒有的假樣本：0
+商用樣本清單中找不到的：0
+洩漏檢查（跨 split 的組數，應為 0）：0
+
+split         fake  commercial  eval_real
+train         2684           0       3099
+val            364           0        433
+test_id       1113           0       1157
+test_ood       393         393        274
+（純測試組 390 組；其真實樣本同時列在 test_id 與 test_ood）
+
+各任務假樣本數：
+  task                                   train       val   test_id  test_ood
+  aud_voice_cloning                        406        58       146        54
+  aud_voice_conversion                     307        44        88         0
+  img_editing                              130        14        91        58
+  img_face_swapping                        167        20        47         0
+  img_facial_attribute                     224        28        57         0
+  img_generation                           133        23        87        68
+  img_id_preserving_generation             125        17        77        36
+  vid_editing                               62         7        16         0
+  vid_face_reenactment                     109        15        29         0
+  vid_face_swapping                        138        18        41         0
+  vid_full-body_puppetry                   147        13        44         0
+  vid_human_img2video                      144        21       105        46
+  vid_human_scene_generation                81        14        52        49
+  vid_id_preserving_generation             149        20        93        39
+  vid_lip-syncing                          195        28        55         0
+  vid_talking_head_synthesis               167        24        85        43
