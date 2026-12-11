@@ -1,0 +1,32 @@
+{
+  "overall": {
+    "correct": 164,
+    "total": 266,
+    "accuracy": 0.6165413533834586
+  },
+  "img_editing": {
+    "correct": 60,
+    "total": 94,
+    "accuracy": 0.6382978723404256
+  },
+  "real": {
+    "correct": 56,
+    "total": 104,
+    "accuracy": 0.5384615384615384
+  },
+  "fake": {
+    "correct": 108,
+    "total": 162,
+    "accuracy": 0.6666666666666666
+  },
+  "img_generation": {
+    "correct": 65,
+    "total": 104,
+    "accuracy": 0.625
+  },
+  "img_id_preserving_generation": {
+    "correct": 39,
+    "total": 68,
+    "accuracy": 0.5735294117647058
+  }
+}

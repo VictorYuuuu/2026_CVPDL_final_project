@@ -1,0 +1,42 @@
+{
+  "overall": {
+    "correct": 520,
+    "total": 672,
+    "accuracy": 0.7738095238095238
+  },
+  "img_editing": {
+    "correct": 124,
+    "total": 166,
+    "accuracy": 0.7469879518072289
+  },
+  "real": {
+    "correct": 218,
+    "total": 313,
+    "accuracy": 0.6964856230031949
+  },
+  "fake": {
+    "correct": 302,
+    "total": 359,
+    "accuracy": 0.841225626740947
+  },
+  "img_face_swapping": {
+    "correct": 107,
+    "total": 119,
+    "accuracy": 0.8991596638655462
+  },
+  "img_facial_attribute": {
+    "correct": 77,
+    "total": 92,
+    "accuracy": 0.8369565217391305
+  },
+  "img_generation": {
+    "correct": 105,
+    "total": 150,
+    "accuracy": 0.7
+  },
+  "img_id_preserving_generation": {
+    "correct": 107,
+    "total": 145,
+    "accuracy": 0.7379310344827587
+  }
+}

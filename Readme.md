@@ -22,6 +22,19 @@
 - **CLIP 分類器**使用預訓練 CLIP ViT-B/32 的凍結影像特徵，在團隊 train 訓練 logistic regression。集成版將 CLIP 和像素分類器的真假 logit 等權平均，每張圖保留兩路分數。純像素版另輸出各項特徵的個別貢獻。
 - **沿用的資源**包括吳柏毅提交的 v1 切分、TriDF 資料與官方 Type-B baseline、OpenAI 公開釋出的預訓練 CLIP，以及 scikit-learn 的分類器實作。
 
+## 開發更新與固定版正式測試
+
+使用相同 1,507 張 train 與 201 張 validation，加上凍結的 DINOv2-Small 特徵，並將 logistic regression 的 `C` 設為 0.1，validation 提升至 **171/201（85.07%）**。同樣特徵在 `C=1` 與 `C=10` 時分別答對 164 與 165 張。這批新版本只評估 validation。
+
+下表測試的是先前固定的 **82.09% 共同訓練版**。RD 與 Qwen 在每個 split 都逐筆符合原始 v1 的 `task` 和相對路徑。Qwen 在 ID 沿用 639 筆既有預測、補跑 33 筆，OOD 沿用 266 筆既有預測。既有預測的圖片 SHA-256 均與本次所用檔案一致。
+
+| 正式影像切分 | 固定版 RD | Qwen baseline | RD − Qwen |
+|---|---:|---:|---:|
+| `test_id` | 520/672（77.38%） | 497/672（73.96%） | +3.42 個百分點 |
+| `test_ood` | 164/266（61.65%） | 185/266（69.55%） | −7.89 個百分點 |
+
+這兩份測試分開評分。其他 RD 的逐圖清單仍待核對。
+
 ## 四任務 validation 初步結果
 
 先前伺服器缺少 face swapping 真圖，這輪比較取柏毅 v1 其餘四任務的 1,089 張 train 與 148 張 validation。以下 Qwen baseline 已在這 148 張影像重新推論。

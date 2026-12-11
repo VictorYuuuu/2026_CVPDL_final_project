@@ -15,6 +15,8 @@ def main():
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--encoder", choices=("clip", "siglip"), default="clip")
+    parser.add_argument("--joint-only", action="store_true", help="Evaluate only the frozen joint-feature method")
+    parser.add_argument("--try-dino", action="store_true", help="Add DINOv2 comparisons on validation")
     parser.set_defaults(extra="none")
     args = parser.parse_args()
     if args.out.exists() or args.batch_size < 1:
@@ -57,8 +59,6 @@ def main():
     def fit(features):
         return LogisticRegression(max_iter=1000, random_state=42).fit(features, labels)
 
-    clip_logit = fit(clip_train).decision_function(clip_val)
-    pixel_logit = fit(pixel_train).decision_function(pixel_val)
     joint = fit(np.column_stack((clip_train, pixel_train)))
     width = clip_val.shape[1]
     joint_clip = clip_val @ joint.coef_[0, :width]
@@ -68,12 +68,35 @@ def main():
     args.out.mkdir(parents=True, exist_ok=False)
     report = {}
     zeros = np.zeros(len(val))
-    for name, clip_part, pixel_part, intercept in (
-        (args.encoder, clip_logit, zeros, 0),
-        ("pixels", zeros, pixel_logit, 0),
-        ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0),
-        ("joint_features", joint_clip, joint_pixel, joint_intercept),
-    ):
+    variants = []
+    if not args.joint_only:
+        clip_logit = fit(clip_train).decision_function(clip_val)
+        pixel_logit = fit(pixel_train).decision_function(pixel_val)
+        variants.extend(((args.encoder, clip_logit, zeros, 0), ("pixels", zeros, pixel_logit, 0),
+                         ("equal_logit_ensemble", clip_logit / 2, pixel_logit / 2, 0)))
+    variants.append(("joint_features", joint_clip, joint_pixel, joint_intercept))
+    if args.try_dino:
+        from transformers import AutoModel
+
+        dino_id = "facebook/dinov2-small"
+        print(f"Extracting {dino_id} features", flush=True)
+        dino_processor = AutoImageProcessor.from_pretrained(dino_id, use_fast=False)
+        dino_model = AutoModel.from_pretrained(dino_id).to(device).eval()
+        args.use_pooler = False
+        dino_train, _ = extract(train, args, dino_model, dino_processor, device)
+        dino_val, _ = extract(val, args, dino_model, dino_processor, device)
+        dino_scaler = StandardScaler().fit(dino_train)
+        dino_train, dino_val = dino_scaler.transform(dino_train), dino_scaler.transform(dino_val)
+        enc_train = np.column_stack((clip_train, dino_train))
+        enc_val = np.column_stack((clip_val, dino_val))
+        for name, strength in (("clip_dino_pixels", 1.0), ("clip_dino_pixels_stronger_l2", 0.1),
+                               ("clip_dino_pixels_weaker_l2", 10.0)):
+            candidate = LogisticRegression(C=strength, max_iter=1000, random_state=42)
+            candidate.fit(np.column_stack((enc_train, pixel_train)), labels)
+            encoder_width = enc_val.shape[1]
+            variants.append((name, enc_val @ candidate.coef_[0, :encoder_width],
+                             pixel_val @ candidate.coef_[0, encoder_width:], float(candidate.intercept_[0])))
+    for name, clip_part, pixel_part, intercept in variants:
         logits = clip_part + pixel_part + intercept
         prediction = np.where(logits > 0, "fake", "real")
         report[name] = metrics(val, prediction)
