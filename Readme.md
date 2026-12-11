@@ -2,6 +2,12 @@
 
 本分支在 TriDF（CVPR 2026）的影像真假判斷任務上，測試以團隊 v1 訓練的分類器。Qwen3-VL-8B-Instruct 使用 TriDF 官方 Type-B 推論與評分，作為同批影像的 zero-shot 對照。
 
+## 目前使用的方法
+
+沿用柏毅的原始 `v1` 影像切分，使用 1,507 張 train 訓練，並用同一份 201 張 validation 比較版本。每張圖先以凍結的 CLIP ViT-B/32 和 DINOv2-Small 提取整圖特徵，再量測邊緣、梯度週期、RGB 通道一致性與 JPEG 區塊邊界。標準化參數只用 train 擬合，標準化後將像素特徵乘以 6，再與兩組整圖特徵合併。最後使用 RBF SVM（`C=3`、`gamma=scale`）輸出真假判斷。
+
+這版在五任務 validation 答對 **180/201（89.55%）**。目前尚未用這版評估 `test_id` 或 `test_ood`。RD 自行實作的部分是像素特徵量測、特徵融合及分類流程，並沿用團隊切分、預訓練權重和 scikit-learn 的 SVM。
+
 ## 完整五任務 validation 結果
 
 沿用吳柏毅的原始 v1 CSV。補齊 `img_face_swapping` 真圖後，使用 1,507 張 train 訓練，並在 201 張 validation 上評估。篩選依團隊的 `eval_real=1` 規則。原圖由公開 ZIP 副本擷取，該副本的大小及檔頭、檔尾抽樣與作者下載來源相符。透過 TriDF 補圖工具還原後，逐張核對了所有 143 張補圖的 SHA-256。
