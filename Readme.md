@@ -1,44 +1,48 @@
-# RD 實驗結果 · TriDF 影像鑑識
+# TriDF 影像鑑識 · RD 實驗
 
-在團隊 v1 validation 的四項共同影像任務上，RD 特徵融合答對 **124/148（83.78%）**，本機留存的 Qwen3-VL-8B-Instruct Type-B baseline 快取答對 **119/148（80.41%）**。整體多答對 5 張，提升 **3.38 個百分點**，差值由原始筆數計算。
+本分支在 TriDF（CVPR 2026）的影像真假判斷任務上，測試以團隊 v1 訓練的分類器。Qwen3-VL-8B-Instruct 使用 TriDF 官方 Type-B 推論與評分，作為同批影像的 zero-shot 對照。
 
-## 與團隊 baseline 的對照
+## 我實作的部分
 
-沿用吳柏毅在 `baseline-data-split` 的 v1 切分（commit `9b264a8`、seed 42）。選四個共同影像任務，並依團隊規則只納入 `eval_real=1` 的真圖。這四項對應 1,089 筆 train 和 148 筆 validation（66 真、82 假）。這份比較的 baseline 分數來自本機快取評分紀錄，團隊分支提供的是切分與檢查腳本。
+- **像素分類器**量測邊緣強度、梯度週期、RGB 通道一致性與 JPEG 8 像素區塊邊界。保留原始像素網格，取中央最多 512×512 像素。四組特徵和各自的對照均使用在 train 擬合的 StandardScaler 與 logistic regression。
+- **CLIP 分類器**使用預訓練 CLIP ViT-B/32 的凍結影像特徵，在團隊 train 訓練 logistic regression。集成版將 CLIP 和像素分類器的真假 logit 等權平均，每張圖保留兩路分數。純像素版另輸出各項特徵的個別貢獻。
+- **沿用的資源**包括吳柏毅提交的 v1 切分、TriDF 資料與官方 Type-B baseline、OpenAI 公開釋出的預訓練 CLIP，以及 scikit-learn 的分類器實作。
 
-| Validation 任務 | Qwen baseline | RD 融合 | 差值（百分點） |
-|---|---:|---:|---:|
-| `img_editing` | 23/31 | 24/31 | +3.23 |
-| `img_facial_attribute` | 32/45 | 34/45 | +4.44 |
-| `img_generation` | 34/38 | 35/38 | +2.63 |
-| `img_id_preserving_generation` | 30/34 | 31/34 | +2.94 |
-| **整體** | **119/148** | **124/148** | **+3.38** |
+## 四任務 validation 初步結果
 
-這次比較範圍為四項 validation。完整 v1 影像 validation 另有 53 張 `img_face_swapping`，這份結果也未涵蓋團隊的 `test_id` 或 `test_ood`。留存的 baseline 摘要只足以核對各任務筆數與正確數，無法在本機逐筆核對兩邊的樣本 ID 或做配對顯著性檢定。
+先前伺服器缺少 face swapping 真圖，這輪比較取柏毅 v1 其餘四任務的 1,089 張 train 與 148 張 validation。以下 Qwen baseline 已在這 148 張影像重新推論。
 
-## 我改了什麼
+| 方法 | 答對 | Accuracy |
+|---|---:|---:|
+| Qwen3-VL-8B-Instruct | 119/148 | 80.41% |
+| CLIP | 120/148 | 81.08% |
+| 四組像素特徵 | 124/148 | 83.78% |
+| CLIP 與像素分類器等權集成 | 126/148 | 85.14% |
 
-Qwen baseline 用 Type-B 提示產生真偽判斷。我的 RD 方法直接分析影像像素，將邊緣、週期性、色彩與 JPEG 區塊四組鑑識特徵接在一起，再用 train 上訓練的 logistic regression 預測真假。
+集成版在這批 validation 多判對 7 張，提升 4.73 個百分點。結果在 [rd_results](rd_results/)。團隊的完整五任務切分有 1,507 張 train 和 201 張 validation。正式 test_id 和 test_ood 的用途見 [切分說明](baseline_data/README.md)。
 
-| 特徵／參數 | 實驗設定 |
-|---|---|
-| 取樣 | 保留原始像素格點，取中心最多 512×512，RGB 縮放至 0–1 |
-| 邊緣 | 水平、垂直平均梯度和第 95 百分位，強邊緣門檻 0.10 |
-| 週期性 | 梯度剖面自相關，lag 為 2、3、4、6、8、16 |
-| 色彩 | RGB 通道對的梯度方向相似度及絕對差 |
-| JPEG | 8 像素區塊邊界的梯度比，以及 8 個相位的梯度差異 |
-| 分類 | `StandardScaler` 只在 train 擬合，`LogisticRegression(max_iter=1000, random_state=42)`，`C=1.0`（預設），使用預設分類決策 |
+## 重跑完整五個影像任務
 
-單組特徵答對 93/148（邊緣）、95/148（週期性）、94/148（色彩）、112/148（JPEG）。融合比最佳單組 JPEG 多答對 12 張，增加 8.11 個百分點。融合的真圖正確率為 55/66，假圖為 69/82。輸出也會保留每張影像各特徵對假圖 logit 的貢獻，便於檢查模型判斷依據。
+依團隊 [資料說明](baseline_data/README.md) 下載並解包 TriDF，使用官方補圖腳本還原 CelebAMask-HQ 真圖。下例假設資料在 `TriDF/1_DATA`，且目前的 Python 環境已能執行 PyTorch。程式需要 numpy、Pillow、scikit-learn 和 transformers。第一次執行集成版會取得公開 CLIP 權重。
 
-## 操作方式
-
-從團隊 `baseline-data-split` 的 `9b264a8` 取得 `baseline_data/splits/v1`，並按團隊 README 準備 TriDF 媒體。下面以團隊切分目錄可從目前分支存取、媒體在 `TriDF/1_DATA` 為例。請使用新的輸出目錄。
-
-```powershell
-python -m pip install numpy pillow scikit-learn
-python prepare_rd_images.py --split-dir baseline_data/splits/v1 --data-root TriDF/1_DATA --out runs/rd-v1-four-manifests --tasks img_editing img_facial_attribute img_generation img_id_preserving_generation
-python run_rd_forensics.py --manifests runs/rd-v1-four-manifests --data-root TriDF/1_DATA --out runs/rd-v1-four
+```bash
+python prepare_rd_images.py --split-dir baseline_data/splits/v1 --data-root TriDF/1_DATA --out runs/v1-full-manifests
+python run_rd_forensics.py --manifests runs/v1-full-manifests --data-root TriDF/1_DATA --out runs/v1-full-pixels
+python run_rd_ensemble.py --manifests runs/v1-full-manifests --data-root TriDF/1_DATA --out runs/v1-full-ensemble
 ```
 
-第一步只讀 v1 的 `train.csv`、`val.csv`，檢查媒體並產生 RD 所需的 JSONL。第二步會輸出各組特徵和融合的預測，以及 `metrics.json`。以上是依原始程式與團隊切分整理的重跑指令。留存的兩份摘要在 `rd_results/`。
+資料檢查通過時會產出 1,507 筆 train 與 201 筆 validation。各 RD 輸出目錄內的 `metrics.json` 有整體、真假與各任務 accuracy。逐圖 JSONL 保留預測與分數貢獻。
+
+要重跑 Qwen baseline，先按 [TriDF 官方程式](https://github.com/j1anglin/TriDF) 準備 benchmark、模型環境與本機 Qwen 權重。下例採 Linux shell，假設 benchmark 在 `TriDF/3_Benchmark`，模型權重在 `models/Qwen/Qwen3-VL-8B-Instruct`。
+
+```bash
+PYTHONPATH=TriDF/3_Benchmark python run_baseline_validation.py --manifest runs/v1-full-manifests/validation.jsonl --data-root TriDF/1_DATA --out runs/v1-full-baseline
+```
+
+Qwen 分數在 `accuracy.csv` 的 `__OVERALL__` 列。比較範圍是 Type-B detection accuracy。
+
+## 引用
+
+- [TriDF（CVPR 2026）](https://j1anglin.github.io/TriDF/)
+- [OpenAI CLIP ViT-B/32](https://huggingface.co/openai/clip-vit-base-patch32)
+- [CelebAMask-HQ 官方資料](https://github.com/switchablenorms/CelebAMask-HQ)

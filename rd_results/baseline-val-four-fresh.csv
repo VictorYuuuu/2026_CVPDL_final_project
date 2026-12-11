@@ -1,0 +1,6 @@
+file,path,n_records,n_evaluated,n_skipped,n_correct,accuracy
+img_editing.json,rd_experiment/baseline-val-fresh/predictions/img_editing.json,31,31,0,23,0.7419354838709677
+img_facial_attribute.json,rd_experiment/baseline-val-fresh/predictions/img_facial_attribute.json,45,45,0,32,0.7111111111111111
+img_generation.json,rd_experiment/baseline-val-fresh/predictions/img_generation.json,38,38,0,34,0.8947368421052632
+img_id_preserving_generation.json,rd_experiment/baseline-val-fresh/predictions/img_id_preserving_generation.json,34,34,0,30,0.8823529411764706
+__OVERALL__,,148,148,0,119,0.8040540540540541
