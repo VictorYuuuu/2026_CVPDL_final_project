@@ -1,0 +1,7 @@
+file,path,n_records,n_evaluated,n_skipped,n_correct,accuracy
+img_editing.json,rd_experiment/baseline-full-v1/combined/img_editing.json,31,31,0,23,0.7419354838709677
+img_face_swapping.json,rd_experiment/baseline-full-v1/combined/img_face_swapping.json,53,53,0,33,0.6226415094339622
+img_facial_attribute.json,rd_experiment/baseline-full-v1/combined/img_facial_attribute.json,45,45,0,32,0.7111111111111111
+img_generation.json,rd_experiment/baseline-full-v1/combined/img_generation.json,38,38,0,34,0.8947368421052632
+img_id_preserving_generation.json,rd_experiment/baseline-full-v1/combined/img_id_preserving_generation.json,34,34,0,30,0.8823529411764706
+__OVERALL__,,201,201,0,152,0.7562189054726368

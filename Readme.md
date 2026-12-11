@@ -2,6 +2,20 @@
 
 本分支在 TriDF（CVPR 2026）的影像真假判斷任務上，測試以團隊 v1 訓練的分類器。Qwen3-VL-8B-Instruct 使用 TriDF 官方 Type-B 推論與評分，作為同批影像的 zero-shot 對照。
 
+## 完整五任務 validation 結果
+
+沿用吳柏毅的原始 v1 CSV。補齊 `img_face_swapping` 真圖後，使用 1,507 張 train 訓練，並在 201 張 validation 上評估。篩選依團隊的 `eval_real=1` 規則。原圖由公開 ZIP 副本擷取，該副本的大小及檔頭、檔尾抽樣與作者下載來源相符。透過 TriDF 補圖工具還原後，逐張核對了所有 143 張補圖的 SHA-256。
+
+| 方法 | 整體 validation | Face swapping |
+|---|---:|---:|
+| Qwen3-VL-8B-Instruct | 152/201（75.62%） | 33/53 |
+| CLIP | 152/201（75.62%） | 42/53 |
+| 四組像素特徵 | 163/201（81.09%） | 49/53 |
+| CLIP 與像素分類器等權集成 | 163/201（81.09%） | 44/53 |
+| CLIP 與像素特徵合併後共同訓練 | **165/201（82.09%）** | 47/53 |
+
+共同訓練版比 Qwen 多判對 13 張，提升 6.47 個百分點。Qwen 沿用 193 筆可逐圖核對的官方程式預測，另補跑 8 張真圖，最後用 TriDF 評分器重算。RD 和 Qwen 的逐圖預測均對上同一批 201 張，沒有重複或額外的樣本。其他 RD 的逐圖清單仍待核對。`test_id` 的 672 張及 `test_ood` 的 266 張都已通過檔案檢查，本表只比較 validation。分數與核對摘要在 [rd_results](rd_results/)。
+
 ## 我實作的部分
 
 - **像素分類器**量測邊緣強度、梯度週期、RGB 通道一致性與 JPEG 8 像素區塊邊界。保留原始像素網格，取中央最多 512×512 像素。四組特徵和各自的對照均使用在 train 擬合的 StandardScaler 與 logistic regression。
@@ -40,6 +54,8 @@ PYTHONPATH=TriDF/3_Benchmark python run_baseline_validation.py --manifest runs/v
 ```
 
 Qwen 分數在 `accuracy.csv` 的 `__OVERALL__` 列。比較範圍是 Type-B detection accuracy。
+
+`audit_v1_images.py` 可讀原始 split CSV，列出缺圖，並依 `task`、影像相對路徑比對多份逐圖預測。加入其他 RD 的 JSONL 時，每方各加一次 `--predictions 名稱 路徑`。比對測試集時用 `--compare-split test_id` 或 `--compare-split test_ood`。
 
 ## 引用
 
