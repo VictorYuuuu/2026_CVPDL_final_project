@@ -16,3 +16,48 @@
 兩份測試均逐筆核對。RD 與 Qwen 的圖片路徑都等於 v1 清單，且既有 Qwen 預測的影像 SHA-256 和本次檔案一致。
 
 自行實作的部分包括像素特徵量測、特徵融合及分類流程。使用團隊切分、公開的預訓練 CLIP 與 DINOv2 權重，以及 scikit-learn 的 SVM 實作。
+
+## 固定版瑕疵解釋與正式測試
+
+真假判斷沿用上述固定 RBF SVM。解釋部分按影像任務與瑕疵類別，用 v1 train 的正負瑕疵標籤訓練以像素特徵為輸入的 logistic regression（C=0.1）。判為假圖時，保留 Qwen 提到且逐類機率至少 0.25 的瑕疵，或補充機率至少 0.8 的類別。判為真圖時輸出空瑕疵清單。此方案在 validation 選定後，同一設定用於 ID 與 OOD。Qwen3-4B-Instruct-2507 用同一份 TriDF prompt 映射 Qwen 文字；兩方用 TriDF 的 Type-B 評分器。
+
+| Split | 方法 | Accuracy ↑ | Cover ↑ | CHAIR ↓ | Hal ↓ | F₀.₅ ↑ | 未獲標註支持的瑕疵數／圖 ↓ |
+|---|---|---:|---:|---:|---:|---:|---:|
+| test_id | RD | 84.08% | 71.05% | 23.74% | 45.13% | 74.50% | 0.50 |
+| test_id | zero-shot Qwen | 73.96% | 18.81% | 76.68% | 98.33% | 21.33% | 1.80 |
+| test_ood | RD | 77.07% | 49.23% | 57.72% | 94.30% | 42.30% | 2.11 |
+| test_ood | zero-shot Qwen | 69.55% | 22.28% | 76.87% | 98.10% | 22.27% | 1.58 |
+
+Accuracy 在 ID 672 張與 OOD 266 張上計算。解釋指標依官方評分器，只計入有正向瑕疵標註的圖，ID 359 張、OOD 158 張。OOD 共有 162 張有標註，其中 4 張無正向瑕疵。模型用任務標識選擇瑕疵分類器，瑕疵輸出為逐圖類別清單。validation 上只用 train 的任務瑕疵頻率作為解釋先驗時，F₀.₅ 為 82.78%，而影像分類器版為 82.85%，因此兩者差值不能單憑此 validation 結果視為明確的影像特徵收益。
+
+## 重現
+
+準備與資料切分說明相符的 TriDF 媒體和 2_GT_Final，安裝 PyTorch、numpy、Pillow、scikit-learn 和 transformers，並將官方 TriDF 的 3_Benchmark 加到 PYTHONPATH。以下為 Linux 範例。模型目錄須依本機配置調整。第一次執行 RD 偵測時需要公開 CLIP 和 DINOv2 權重。
+
+~~~bash
+export PYTHONPATH="$PWD/TriDF/3_Benchmark"
+DATA=TriDF/1_DATA
+GT=2_GT_Final
+MAPPER=models/Qwen/Qwen3-4B-Instruct-2507
+python evaluate_v1_tests.py --split-dir baseline_data/splits/v1 --data-root "$DATA" --manifests runs/v1-tests
+python run_rd_ensemble.py --joint-only --frozen-rbf --manifests runs/v1-tests --data-root "$DATA" --out runs/rd-v1-tests
+python evaluate_v1_tests.py --manifests runs/v1-tests --predictions runs/rd-v1-tests/rbf_pixels_5_c6.jsonl
+
+for split in test_id test_ood; do
+  if [ "$split" = test_id ]; then n=672; gt=359; pos=359
+  else n=266; gt=162; pos=158
+  fi
+  python run_baseline_validation.py --manifest "runs/v1-tests/$split.jsonl" --data-root "$DATA" --out "runs/qwen-$split" || exit 1
+  mapping="runs/map-$split"
+  args=(--manifest "runs/v1-tests/$split.jsonl" --rd "runs/rd-v1-tests/$split.jsonl"
+        --baseline "runs/qwen-$split/predictions" --mapper "$MAPPER" --gt "$GT"
+        --expected-size "$n" --annotated-only)
+  if ! python evaluate_rd_explanations.py "${args[@]}" --out "$mapping"; then
+    python evaluate_rd_explanations.py "${args[@]}" --out "$mapping-retry" --reuse-mapping "$mapping/mapping.jsonl" || exit 1
+    mapping="$mapping-retry"
+  fi
+  python compare_rd_artifact_filters.py --train runs/v1-tests/train.jsonl --previous "$mapping" --gt "$GT" --data-root "$DATA" --frozen --expected-annotations "$gt" --expected-positive-annotations "$pos" --out "runs/rd-explanation-$split" || exit 1
+done
+~~~
+
+TFQ 和 MCQ 有獨立題庫與作答規格。兩種配對 AUROC 需另行定義配對並取得兩方的連續判假分數。目前的表格僅列已核對的偵測及解釋結果。
