@@ -216,6 +216,15 @@ The example is a main-only smoke subset. If the subset includes realvideo, also 
 
 ## Unit tests
 
+Step 1 Z follows the frozen r0+r1+r2 specification; execution commands are in
+[STEP1_Z_RUNBOOK.md](STEP1_Z_RUNBOOK.md). Z2 repairs the frozen category-filter
+checklist; Z1 measures spatial specificity as a candidate GT-support signal.
+Image-level GT does not validate localization. **All Z val results are exploratory**:
+Z was designed after observing val Cover loss and category prevalence (adaptive
+reuse). Policies are selected and frozen on train before new val inference.
+Passing the repair gate is separate from a zoom benefit over the independently
+selected full-image policy. The descriptive upscaled subsets never select policies.
+
 ```powershell
 New-Item -ItemType Directory -Path peicyuan/rd_hallucination/.test_tmp -Force | Out-Null
 & $py -B -m pytest peicyuan/rd_hallucination/tests -q -p no:cacheprovider --basetemp=peicyuan/rd_hallucination/.test_tmp/review_amend2_001
