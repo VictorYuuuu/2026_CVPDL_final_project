@@ -11,14 +11,14 @@ from .validate import ACCEPTABLE, validate
 MODEL = 'Qwen3-VL-8B-Instruct'
 
 
-def record_files(root):
+def record_files(root, require_response=True):
     """Individual JSON objects only; summaries must never become duplicate records."""
     result = {}
     for path in sorted(Path(root).rglob('*.json')):
         if path.name.startswith('summary__'):
             continue
         record = read_json(path)
-        if not isinstance(record, dict) or 'sample' not in record or 'response' not in record:
+        if not isinstance(record, dict) or 'sample' not in record or (require_response and 'response' not in record):
             continue
         key = identity(record)
         if key in result:
@@ -27,7 +27,9 @@ def record_files(root):
     return result
 
 
-def project(crosswalk, predictions, mapping, output, handled=()):
+def project(crosswalk, predictions, mapping, output, handled=(), model_name=MODEL):
+    if not model_name or Path(model_name).name != model_name or model_name in ('.', '..'):
+        raise ValueError('Unsafe model output label')
     out = new_output(output)
     fields, cross = read_csv(crosswalk)
     keys = {crosswalk_identity(r) for r in cross}
@@ -61,7 +63,7 @@ def project(crosswalk, predictions, mapping, output, handled=()):
         batch, task, sid = key
         # Names are hashed rather than trusting arbitrary source IDs as paths.
         stem = digest(list(key))
-        destinations = [('prediction', pred[key], out/'B'/batch/'models'/MODEL/canonical(task)/(stem+'.json')),
+        destinations = [('prediction', pred[key], out/'B'/batch/'models'/model_name/canonical(task)/(stem+'.json')),
                         ('mapping', maps[key], out/'mapB'/batch/(stem+'.json'))]
         for kind, (source, record), target in destinations:
             target.parent.mkdir(parents=True, exist_ok=True)
@@ -71,7 +73,7 @@ def project(crosswalk, predictions, mapping, output, handled=()):
         task_records[batch, task].append(pred[key][1])
         loaded[batch, task].append(pred[key][1]['sample'])
     for (batch, task), records in task_records.items():
-        write_json(out/'B'/batch/'models'/MODEL/(canonical(task)+'.json'), records)
+        write_json(out/'B'/batch/'models'/model_name/(canonical(task)+'.json'), records)
         write_json(out/'B'/batch/'tasks'/(canonical(task)+'.json'), loaded[batch, task])
     write_json(out/'projection.json', dict(crosswalk_sha256=sha256(crosswalk), records=provenance))
     return provenance
@@ -82,9 +84,10 @@ def main():
     for name in ('crosswalk', 'predictions', 'mapping', 'output'):
         p.add_argument('--'+name, required=True)
     p.add_argument('--handled-list')
+    p.add_argument('--model-name', default=MODEL)
     a = p.parse_args()
     project(a.crosswalk, a.predictions, a.mapping, a.output,
-            read_json(a.handled_list) if a.handled_list else [])
+            read_json(a.handled_list) if a.handled_list else [], a.model_name)
 
 
 if __name__ == '__main__':
