@@ -1,0 +1,351 @@
+{
+  "question_variant": "definition",
+  "scope": "valid_or_equivalent",
+  "mapper_configuration": "mapper: Qwen3-8B, greedy, thinking disabled (enable_thinking=False), 1024 tokens",
+  "population_N": 100,
+  "valid_equivalent_N": 5,
+  "handled_excluded_N": 3,
+  "excluded": [
+    {
+      "sample_path": "img_face_swapping/Real_DATA/0061.jpg",
+      "validation_status": "missing-keys",
+      "handled": true
+    },
+    {
+      "sample_path": "img_face_swapping/Real_DATA/0302.jpg",
+      "validation_status": "missing-keys",
+      "handled": true
+    },
+    {
+      "sample_path": "vid_face_reenactment/Real_DATA/0326.mp4",
+      "validation_status": "missing-keys",
+      "handled": true
+    }
+  ],
+  "overall": {
+    "samples_N": 97,
+    "claimed_with_GT": {
+      "N": 29,
+      "mean": 0.4909257060960876,
+      "min": 0.00026119031987651656,
+      "p25": 0.017986210018995762,
+      "median": 0.5621765010976946,
+      "p75": 0.9859363729609487,
+      "max": 0.9999996072137998
+    },
+    "claimed_without_GT": {
+      "N": 71,
+      "mean": 0.3019019858189874,
+      "min": 4.539786883885303e-05,
+      "p25": 0.014486576337912428,
+      "median": 0.07585818129126035,
+      "p75": 0.5621765028477643,
+      "max": 0.9999999804443193
+    },
+    "invalid_detection_N": 0,
+    "claimed_AUROC": 0.6158329286061195,
+    "real_claims": {
+      "N": 38,
+      "mean": 0.47236135312367755,
+      "min": 2.7535691174339194e-05,
+      "p25": 0.037326887365382984,
+      "median": 0.37932240014748936,
+      "p75": 0.9601483663305908,
+      "max": 0.9999999907625504
+    },
+    "claims_per_sample": {
+      "N": 97,
+      "mean": 1.422680412371134,
+      "min": 0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 2.0,
+      "max": 8
+    },
+    "zero_claim_samples_N": 56,
+    "fake_gt_unmatched_N": 0,
+    "fake_gt_zero_N": 0,
+    "thresholds": [
+      {
+        "tau": null,
+        "label": "baseline",
+        "deleted_N": 0,
+        "claims_N": 138,
+        "deletion_rate": 0.0,
+        "scored_fake_N": 50,
+        "CHAIR": 0.9070952380952381,
+        "Cover": 0.14183333333333334
+      },
+      {
+        "tau": 0.3,
+        "label": "descriptive only",
+        "deleted_N": 78,
+        "claims_N": 138,
+        "deletion_rate": 0.5652173913043478,
+        "scored_fake_N": 50,
+        "CHAIR": 0.8926666666666667,
+        "Cover": 0.07854761904761905
+      },
+      {
+        "tau": 0.4,
+        "label": "descriptive only",
+        "deleted_N": 83,
+        "claims_N": 138,
+        "deletion_rate": 0.6014492753623188,
+        "scored_fake_N": 50,
+        "CHAIR": 0.9106666666666666,
+        "Cover": 0.07283333333333333
+      },
+      {
+        "tau": 0.5,
+        "label": "descriptive only",
+        "deleted_N": 85,
+        "claims_N": 138,
+        "deletion_rate": 0.6159420289855072,
+        "scored_fake_N": 50,
+        "CHAIR": 0.9073333333333333,
+        "Cover": 0.07283333333333333
+      },
+      {
+        "tau": 0.6,
+        "label": "descriptive only",
+        "deleted_N": 92,
+        "claims_N": 138,
+        "deletion_rate": 0.6666666666666666,
+        "scored_fake_N": 50,
+        "CHAIR": 0.9186666666666666,
+        "Cover": 0.045976190476190476
+      },
+      {
+        "tau": 0.7,
+        "label": "descriptive only",
+        "deleted_N": 93,
+        "claims_N": 138,
+        "deletion_rate": 0.6739130434782609,
+        "scored_fake_N": 50,
+        "CHAIR": 0.9186666666666666,
+        "Cover": 0.045976190476190476
+      }
+    ]
+  },
+  "by_modality": {
+    "image": {
+      "samples_N": 34,
+      "claimed_with_GT": {
+        "N": 18,
+        "mean": 0.604493703564317,
+        "min": 0.00026119031987651656,
+        "p25": 0.10262537427095149,
+        "median": 0.8347636392297012,
+        "p75": 0.9914644550547609,
+        "max": 0.9999996072137998
+      },
+      "claimed_without_GT": {
+        "N": 27,
+        "mean": 0.5162528678874737,
+        "min": 0.0031726828716503795,
+        "p25": 0.10727619376931458,
+        "median": 0.5000000007645753,
+        "p75": 0.9576236197602465,
+        "max": 0.9999999804443193
+      },
+      "invalid_detection_N": 0,
+      "claimed_AUROC": 0.5390946502057613,
+      "real_claims": {
+        "N": 12,
+        "mean": 0.23662864962501018,
+        "min": 0.000261190319420433,
+        "p25": 0.02901269994938554,
+        "median": 0.06164202675492039,
+        "p75": 0.3500718506170202,
+        "max": 0.9626731126810981
+      },
+      "claims_per_sample": {
+        "N": 34,
+        "mean": 1.6764705882352942,
+        "min": 0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 3.75,
+        "max": 8
+      },
+      "zero_claim_samples_N": 19,
+      "fake_gt_unmatched_N": 0,
+      "fake_gt_zero_N": 0,
+      "thresholds": [
+        {
+          "tau": null,
+          "label": "baseline",
+          "deleted_N": 0,
+          "claims_N": 57,
+          "deletion_rate": 0.0,
+          "scored_fake_N": 19,
+          "CHAIR": 0.8285087719298245,
+          "Cover": 0.17775689223057645
+        },
+        {
+          "tau": 0.3,
+          "label": "descriptive only",
+          "deleted_N": 24,
+          "claims_N": 57,
+          "deletion_rate": 0.42105263157894735,
+          "scored_fake_N": 19,
+          "CHAIR": 0.7701754385964913,
+          "Cover": 0.13151629072681703
+        },
+        {
+          "tau": 0.4,
+          "label": "descriptive only",
+          "deleted_N": 28,
+          "claims_N": 57,
+          "deletion_rate": 0.49122807017543857,
+          "scored_fake_N": 19,
+          "CHAIR": 0.8175438596491228,
+          "Cover": 0.11647869674185463
+        },
+        {
+          "tau": 0.5,
+          "label": "descriptive only",
+          "deleted_N": 30,
+          "claims_N": 57,
+          "deletion_rate": 0.5263157894736842,
+          "scored_fake_N": 19,
+          "CHAIR": 0.8087719298245614,
+          "Cover": 0.11647869674185463
+        },
+        {
+          "tau": 0.6,
+          "label": "descriptive only",
+          "deleted_N": 33,
+          "claims_N": 57,
+          "deletion_rate": 0.5789473684210527,
+          "scored_fake_N": 19,
+          "CHAIR": 0.8035087719298246,
+          "Cover": 0.10595238095238095
+        },
+        {
+          "tau": 0.7,
+          "label": "descriptive only",
+          "deleted_N": 33,
+          "claims_N": 57,
+          "deletion_rate": 0.5789473684210527,
+          "scored_fake_N": 19,
+          "CHAIR": 0.8035087719298246,
+          "Cover": 0.10595238095238095
+        }
+      ]
+    },
+    "video": {
+      "samples_N": 63,
+      "claimed_with_GT": {
+        "N": 11,
+        "mean": 0.30508716478443954,
+        "min": 0.014063627158666204,
+        "p25": 0.027656548766610237,
+        "median": 0.04742587327464475,
+        "p75": 0.5621765032633353,
+        "max": 0.999738809680949
+      },
+      "claimed_without_GT": {
+        "N": 44,
+        "mean": 0.17036849000423449,
+        "min": 4.539786883885303e-05,
+        "p25": 0.0007096704014024845,
+        "median": 0.026144800780978954,
+        "p75": 0.11711847998398772,
+        "max": 0.9999646437492593
+      },
+      "invalid_detection_N": 0,
+      "claimed_AUROC": 0.6570247933884298,
+      "real_claims": {
+        "N": 26,
+        "mean": 0.5811610624307548,
+        "min": 2.7535691174339194e-05,
+        "p25": 0.07258120443527802,
+        "median": 0.7310585830271263,
+        "p75": 0.9997821321867482,
+        "max": 0.9999999907625504
+      },
+      "claims_per_sample": {
+        "N": 63,
+        "mean": 1.2857142857142858,
+        "min": 0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 1.0,
+        "max": 8
+      },
+      "zero_claim_samples_N": 37,
+      "fake_gt_unmatched_N": 0,
+      "fake_gt_zero_N": 0,
+      "thresholds": [
+        {
+          "tau": null,
+          "label": "baseline",
+          "deleted_N": 0,
+          "claims_N": 81,
+          "deletion_rate": 0.0,
+          "scored_fake_N": 31,
+          "CHAIR": 0.9552611367127496,
+          "Cover": 0.11981566820276497
+        },
+        {
+          "tau": 0.3,
+          "label": "descriptive only",
+          "deleted_N": 54,
+          "claims_N": 81,
+          "deletion_rate": 0.6666666666666666,
+          "scored_fake_N": 31,
+          "CHAIR": 0.967741935483871,
+          "Cover": 0.04608294930875576
+        },
+        {
+          "tau": 0.4,
+          "label": "descriptive only",
+          "deleted_N": 55,
+          "claims_N": 81,
+          "deletion_rate": 0.6790123456790124,
+          "scored_fake_N": 31,
+          "CHAIR": 0.967741935483871,
+          "Cover": 0.04608294930875576
+        },
+        {
+          "tau": 0.5,
+          "label": "descriptive only",
+          "deleted_N": 55,
+          "claims_N": 81,
+          "deletion_rate": 0.6790123456790124,
+          "scored_fake_N": 31,
+          "CHAIR": 0.967741935483871,
+          "Cover": 0.04608294930875576
+        },
+        {
+          "tau": 0.6,
+          "label": "descriptive only",
+          "deleted_N": 59,
+          "claims_N": 81,
+          "deletion_rate": 0.7283950617283951,
+          "scored_fake_N": 31,
+          "CHAIR": 0.989247311827957,
+          "Cover": 0.009216589861751152
+        },
+        {
+          "tau": 0.7,
+          "label": "descriptive only",
+          "deleted_N": 60,
+          "claims_N": 81,
+          "deletion_rate": 0.7407407407407407,
+          "scored_fake_N": 31,
+          "CHAIR": 0.989247311827957,
+          "Cover": 0.009216589861751152
+        }
+      ]
+    }
+  },
+  "caveats": [
+    "Not mentioned is not GT no.",
+    "Real media can contain genuine blur/noise.",
+    "Threshold grid is descriptive, not threshold selection.",
+    "CHAIR/Cover are sample-macro, fake nonempty matched GT only; classification fixed."
+  ]
+}

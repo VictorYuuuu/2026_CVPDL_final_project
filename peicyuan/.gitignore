@@ -1,0 +1,8 @@
+# Full experiment outputs stay local (contain model responses / TriDF GT); summaries live in results_summary/.
+/rd_hallucination/results/
+/rd_hallucination/.test_tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/rd_hallucination/p0_evidence_001/
+/rd_hallucination/*_before_inventory.json

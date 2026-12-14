@@ -1,0 +1,10 @@
+{
+  "preexisting_N": 430,
+  "protected_N": 397,
+  "changed": [
+    "rd_hallucination\\PHASE1_REPORT.md"
+  ],
+  "missing": [],
+  "changed_protected": [],
+  "source_issues": []
+}
