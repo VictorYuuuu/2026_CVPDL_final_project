@@ -362,4 +362,4 @@ python video_tables.py results/video_cv.json results/video_final.json > results/
 | `video_tables.py` | 從影片結果產生第 5 節的表 |
 | `feature_extraction/` | 標註匯出、格式統一、Qwen3-VL 隱藏狀態抽取（影像 `extract_hidden.py`、影片 `extract_av.py`） |
 | `protocol/` | 凍結的評估規則（v1＋三份附錄＋影片三份附註）與雜湊 |
-| `results/` | test 結果 |
+| `results/` | test 結果：彙總 JSON、表格，以及逐張分數 `*_scores.npz`（影像原始檔（A）與格式統一（B）× test_id／test_ood 共 4 個，影片 test_id／test_ood 共 2 個）。`S_MQT > 0` 判偽造，`C_ICB > 0` 是列出的偽影，欄的順序見結果 JSON 的 `artifacts`（影像在 `A`／`B` 底下）；`task` 欄是 object，讀檔要加 `allow_pickle=True` |
