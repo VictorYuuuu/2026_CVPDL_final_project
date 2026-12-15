@@ -1,0 +1,140 @@
+{
+ "W4": {
+  "claim_absent": [
+   0.8846153846153846,
+   0.8125,
+   0.9583333333333334
+  ],
+  "claim_present": [
+   0.955607476635514,
+   0.9263335129310345,
+   0.9807738095238094
+  ],
+  "present-absent": [
+   0.07099209202012946,
+   -0.0018169831697694343,
+   0.14599616398945095
+  ],
+  "matched_present-absent": [
+   0.06860902255639098,
+   -0.08865710678210678,
+   0.18335633116883104
+  ],
+  "N": {
+   "absent": 52,
+   "present": 428,
+   "absent_in_shared_cells": 38
+  },
+  "absent_by_artifact": {
+   "Anatomical Inconsistency": [
+    8,
+    8
+   ],
+   "Blending Artifacts": [
+    2,
+    2
+   ],
+   "Color Inconsistency": [
+    12,
+    12
+   ],
+   "Noise": [
+    2,
+    2
+   ],
+   "Object Integrity Flaws": [
+    3,
+    3
+   ],
+   "Shadow Inconsistency": [
+    3,
+    3
+   ],
+   "Spatial & Contact Incoherence": [
+    6,
+    9
+   ],
+   "Unnatural Expressions": [
+    4,
+    5
+   ],
+   "Unrealistic Background": [
+    6,
+    6
+   ],
+   "Unrecognizable Text": [
+    0,
+    2
+   ]
+  }
+ },
+ "W1": {
+  "claim_absent": [
+   0.9230769230769231,
+   0.8615277777777778,
+   0.9807692307692307
+  ],
+  "claim_present": [
+   0.9158878504672897,
+   0.8872170811644495,
+   0.9428620240807029
+  ],
+  "present-absent": [
+   -0.007189072609633418,
+   -0.06876129113116401,
+   0.05497425987969977
+  ],
+  "matched_present-absent": [
+   0.039473684210526314,
+   -0.0425531914893617,
+   0.12683161350844277
+  ],
+  "N": {
+   "absent": 52,
+   "present": 428,
+   "absent_in_shared_cells": 38
+  },
+  "absent_by_artifact": {
+   "Anatomical Inconsistency": [
+    8,
+    8
+   ],
+   "Blending Artifacts": [
+    1,
+    2
+   ],
+   "Color Inconsistency": [
+    12,
+    12
+   ],
+   "Noise": [
+    2,
+    2
+   ],
+   "Object Integrity Flaws": [
+    3,
+    3
+   ],
+   "Shadow Inconsistency": [
+    3,
+    3
+   ],
+   "Spatial & Contact Incoherence": [
+    8,
+    9
+   ],
+   "Unnatural Expressions": [
+    4,
+    5
+   ],
+   "Unrealistic Background": [
+    6,
+    6
+   ],
+   "Unrecognizable Text": [
+    1,
+    2
+   ]
+  }
+ }
+}
