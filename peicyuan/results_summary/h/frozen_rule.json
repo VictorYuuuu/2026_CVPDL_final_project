@@ -1,0 +1,2063 @@
+{
+ "schema": "H-frozen-r2",
+ "gate": {
+  "passed": true,
+  "reasons": [],
+  "decision": "development decision, not statistical significance"
+ },
+ "threshold": 0.4,
+ "membership_sha256": "38debf406f22a959be0cca7505ccfc039ce2d935c6d7fdf6a018a2b0344fe60d",
+ "artifacts_sha256": "7a29aa5e3347ed14aafb736361aac05e99a8f3ff81a0f35d869a7cbef6a752f5",
+ "revision": {
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661"
+ },
+ "verbal_order": [
+  "rung2",
+  "category:Blurriness",
+  "category:Blockiness",
+  "category:Noise",
+  "category:Banding",
+  "category:Color Inconsistency",
+  "category:Blending Artifacts",
+  "category:Lighting Inconsistency",
+  "category:Unnatural Texture",
+  "category:Reflection Inconsistency",
+  "category:Shadow Inconsistency",
+  "category:Spatial & Contact Incoherence",
+  "category:Unrealistic Background",
+  "category:Anatomical Inconsistency",
+  "category:Unnatural Expressions",
+  "category:Object Integrity Flaws",
+  "category:Unrecognizable Text",
+  "task:img_editing",
+  "task:img_face_swapping",
+  "task:img_facial_attribute",
+  "task:img_generation",
+  "task:img_id_preserving_generation"
+ ],
+ "prior_tables": {
+  "schema": "H-priors-r2",
+  "tables": {
+   "0": {
+    "global_precision": 0.41919191919191917,
+    "categories": {
+     "Anatomical Inconsistency": {
+      "s": 18,
+      "n": 21,
+      "p": 0.8260869565217391
+     },
+     "Banding": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blending Artifacts": {
+      "s": 3,
+      "n": 21,
+      "p": 0.17391304347826086
+     },
+     "Blurriness": {
+      "s": 11,
+      "n": 11,
+      "p": 0.9230769230769231
+     },
+     "Color Inconsistency": {
+      "s": 0,
+      "n": 3,
+      "p": 0.2
+     },
+     "Lighting Inconsistency": {
+      "s": 0,
+      "n": 30,
+      "p": 0.03125
+     },
+     "Noise": {
+      "s": 0,
+      "n": 11,
+      "p": 0.07692307692307693
+     },
+     "Reflection Inconsistency": {
+      "s": 0,
+      "n": 5,
+      "p": 0.14285714285714285
+     },
+     "Shadow Inconsistency": {
+      "s": 1,
+      "n": 24,
+      "p": 0.07692307692307693
+     },
+     "Spatial & Contact Incoherence": {
+      "s": 1,
+      "n": 8,
+      "p": 0.2
+     },
+     "Unnatural Body or Head Movement": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Expressions": {
+      "s": 2,
+      "n": 3,
+      "p": 0.6
+     },
+     "Unnatural Gaze or Blinking": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Prosody": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Texture": {
+      "s": 35,
+      "n": 35,
+      "p": 0.972972972972973
+     },
+     "Unrealistic Background": {
+      "s": 11,
+      "n": 17,
+      "p": 0.631578947368421
+     },
+     "Unrecognizable Text": {
+      "s": 1,
+      "n": 5,
+      "p": 0.2857142857142857
+     }
+    },
+    "cells": {
+     "Anatomical Inconsistency|img_editing": {
+      "s": 1,
+      "n": 1
+     },
+     "Anatomical Inconsistency|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Anatomical Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_generation": {
+      "s": 9,
+      "n": 9
+     },
+     "Anatomical Inconsistency|img_id_preserving_generation": {
+      "s": 5,
+      "n": 6
+     },
+     "Banding|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Blending Artifacts|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Blending Artifacts|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Blending Artifacts|img_facial_attribute": {
+      "s": 0,
+      "n": 3
+     },
+     "Blending Artifacts|img_generation": {
+      "s": 0,
+      "n": 5
+     },
+     "Blending Artifacts|img_id_preserving_generation": {
+      "s": 0,
+      "n": 6
+     },
+     "Blurriness|img_editing": {
+      "s": 5,
+      "n": 5
+     },
+     "Blurriness|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Blurriness|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Blurriness|img_id_preserving_generation": {
+      "s": 3,
+      "n": 3
+     },
+     "Color Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Lighting Inconsistency|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Lighting Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 3
+     },
+     "Lighting Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_generation": {
+      "s": 0,
+      "n": 9
+     },
+     "Lighting Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 12
+     },
+     "Noise|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Noise|img_face_swapping": {
+      "s": 0,
+      "n": 8
+     },
+     "Noise|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Reflection Inconsistency|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Shadow Inconsistency|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Shadow Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_generation": {
+      "s": 0,
+      "n": 7
+     },
+     "Shadow Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 9
+     },
+     "Spatial & Contact Incoherence|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Spatial & Contact Incoherence|img_id_preserving_generation": {
+      "s": 1,
+      "n": 4
+     },
+     "Unnatural Body or Head Movement|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Expressions|img_facial_attribute": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Gaze or Blinking|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Prosody|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Texture|img_editing": {
+      "s": 4,
+      "n": 4
+     },
+     "Unnatural Texture|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Unnatural Texture|img_facial_attribute": {
+      "s": 5,
+      "n": 5
+     },
+     "Unnatural Texture|img_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Unnatural Texture|img_id_preserving_generation": {
+      "s": 13,
+      "n": 13
+     },
+     "Unrealistic Background|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_generation": {
+      "s": 3,
+      "n": 5
+     },
+     "Unrealistic Background|img_id_preserving_generation": {
+      "s": 8,
+      "n": 9
+     },
+     "Unrecognizable Text|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrecognizable Text|img_id_preserving_generation": {
+      "s": 1,
+      "n": 3
+     }
+    },
+    "formulas": {
+     "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+     "P_cat_task": "(s+5*P_cat)/(n+5)",
+     "m": 5
+    },
+    "claims_N": 198
+   },
+   "1": {
+    "global_precision": 0.43842364532019706,
+    "categories": {
+     "Anatomical Inconsistency": {
+      "s": 20,
+      "n": 23,
+      "p": 0.84
+     },
+     "Blending Artifacts": {
+      "s": 4,
+      "n": 21,
+      "p": 0.21739130434782608
+     },
+     "Blockiness": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blurriness": {
+      "s": 7,
+      "n": 7,
+      "p": 0.8888888888888888
+     },
+     "Color Inconsistency": {
+      "s": 2,
+      "n": 4,
+      "p": 0.5
+     },
+     "Lighting Inconsistency": {
+      "s": 1,
+      "n": 34,
+      "p": 0.05555555555555555
+     },
+     "Noise": {
+      "s": 0,
+      "n": 8,
+      "p": 0.1
+     },
+     "Object Integrity Flaws": {
+      "s": 2,
+      "n": 2,
+      "p": 0.75
+     },
+     "Reflection Inconsistency": {
+      "s": 0,
+      "n": 6,
+      "p": 0.125
+     },
+     "Shadow Inconsistency": {
+      "s": 2,
+      "n": 27,
+      "p": 0.10344827586206896
+     },
+     "Spatial & Contact Incoherence": {
+      "s": 2,
+      "n": 8,
+      "p": 0.3
+     },
+     "Unnatural Body or Head Movement": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Expressions": {
+      "s": 1,
+      "n": 2,
+      "p": 0.5
+     },
+     "Unnatural Gaze or Blinking": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Prosody": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Texture": {
+      "s": 38,
+      "n": 38,
+      "p": 0.975
+     },
+     "Unrealistic Background": {
+      "s": 9,
+      "n": 16,
+      "p": 0.5555555555555556
+     },
+     "Unrecognizable Text": {
+      "s": 1,
+      "n": 3,
+      "p": 0.4
+     }
+    },
+    "cells": {
+     "Anatomical Inconsistency|img_editing": {
+      "s": 1,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Anatomical Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Anatomical Inconsistency|img_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Anatomical Inconsistency|img_id_preserving_generation": {
+      "s": 6,
+      "n": 7
+     },
+     "Blending Artifacts|img_editing": {
+      "s": 0,
+      "n": 6
+     },
+     "Blending Artifacts|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Blending Artifacts|img_facial_attribute": {
+      "s": 1,
+      "n": 3
+     },
+     "Blending Artifacts|img_generation": {
+      "s": 0,
+      "n": 4
+     },
+     "Blending Artifacts|img_id_preserving_generation": {
+      "s": 0,
+      "n": 5
+     },
+     "Blockiness|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Blurriness|img_editing": {
+      "s": 3,
+      "n": 3
+     },
+     "Blurriness|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Blurriness|img_id_preserving_generation": {
+      "s": 2,
+      "n": 2
+     },
+     "Color Inconsistency|img_editing": {
+      "s": 1,
+      "n": 1
+     },
+     "Color Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Lighting Inconsistency|img_editing": {
+      "s": 0,
+      "n": 6
+     },
+     "Lighting Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 3
+     },
+     "Lighting Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 3
+     },
+     "Lighting Inconsistency|img_generation": {
+      "s": 0,
+      "n": 10
+     },
+     "Lighting Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 12
+     },
+     "Noise|img_face_swapping": {
+      "s": 0,
+      "n": 7
+     },
+     "Noise|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_id_preserving_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Reflection Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_generation": {
+      "s": 0,
+      "n": 2
+     },
+     "Reflection Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_editing": {
+      "s": 0,
+      "n": 5
+     },
+     "Shadow Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_generation": {
+      "s": 1,
+      "n": 9
+     },
+     "Shadow Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 9
+     },
+     "Spatial & Contact Incoherence|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Spatial & Contact Incoherence|img_id_preserving_generation": {
+      "s": 2,
+      "n": 3
+     },
+     "Unnatural Body or Head Movement|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Expressions|img_facial_attribute": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Gaze or Blinking|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Prosody|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Texture|img_editing": {
+      "s": 7,
+      "n": 7
+     },
+     "Unnatural Texture|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Unnatural Texture|img_facial_attribute": {
+      "s": 5,
+      "n": 5
+     },
+     "Unnatural Texture|img_generation": {
+      "s": 11,
+      "n": 11
+     },
+     "Unnatural Texture|img_id_preserving_generation": {
+      "s": 12,
+      "n": 12
+     },
+     "Unrealistic Background|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_generation": {
+      "s": 3,
+      "n": 5
+     },
+     "Unrealistic Background|img_id_preserving_generation": {
+      "s": 6,
+      "n": 7
+     },
+     "Unrecognizable Text|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrecognizable Text|img_id_preserving_generation": {
+      "s": 1,
+      "n": 2
+     }
+    },
+    "formulas": {
+     "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+     "P_cat_task": "(s+5*P_cat)/(n+5)",
+     "m": 5
+    },
+    "claims_N": 203
+   },
+   "2": {
+    "global_precision": 0.44,
+    "categories": {
+     "Anatomical Inconsistency": {
+      "s": 14,
+      "n": 17,
+      "p": 0.7894736842105263
+     },
+     "Banding": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blending Artifacts": {
+      "s": 2,
+      "n": 17,
+      "p": 0.15789473684210525
+     },
+     "Blockiness": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blurriness": {
+      "s": 10,
+      "n": 10,
+      "p": 0.9166666666666666
+     },
+     "Color Inconsistency": {
+      "s": 2,
+      "n": 4,
+      "p": 0.5
+     },
+     "Lighting Inconsistency": {
+      "s": 1,
+      "n": 26,
+      "p": 0.07142857142857142
+     },
+     "Noise": {
+      "s": 0,
+      "n": 12,
+      "p": 0.07142857142857142
+     },
+     "Object Integrity Flaws": {
+      "s": 2,
+      "n": 2,
+      "p": 0.75
+     },
+     "Reflection Inconsistency": {
+      "s": 0,
+      "n": 4,
+      "p": 0.16666666666666666
+     },
+     "Shadow Inconsistency": {
+      "s": 1,
+      "n": 20,
+      "p": 0.09090909090909091
+     },
+     "Spatial & Contact Incoherence": {
+      "s": 2,
+      "n": 8,
+      "p": 0.3
+     },
+     "Unnatural Body or Head Movement": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Expressions": {
+      "s": 2,
+      "n": 2,
+      "p": 0.75
+     },
+     "Unnatural Gaze or Blinking": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Prosody": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Texture": {
+      "s": 30,
+      "n": 30,
+      "p": 0.96875
+     },
+     "Unrealistic Background": {
+      "s": 10,
+      "n": 15,
+      "p": 0.6470588235294118
+     },
+     "Unrecognizable Text": {
+      "s": 1,
+      "n": 3,
+      "p": 0.4
+     }
+    },
+    "cells": {
+     "Anatomical Inconsistency|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Anatomical Inconsistency|img_face_swapping": {
+      "s": 1,
+      "n": 1
+     },
+     "Anatomical Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_generation": {
+      "s": 9,
+      "n": 9
+     },
+     "Anatomical Inconsistency|img_id_preserving_generation": {
+      "s": 4,
+      "n": 4
+     },
+     "Banding|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Blending Artifacts|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Blending Artifacts|img_face_swapping": {
+      "s": 1,
+      "n": 1
+     },
+     "Blending Artifacts|img_facial_attribute": {
+      "s": 1,
+      "n": 2
+     },
+     "Blending Artifacts|img_generation": {
+      "s": 0,
+      "n": 5
+     },
+     "Blending Artifacts|img_id_preserving_generation": {
+      "s": 0,
+      "n": 5
+     },
+     "Blockiness|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Blurriness|img_editing": {
+      "s": 5,
+      "n": 5
+     },
+     "Blurriness|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Blurriness|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Blurriness|img_id_preserving_generation": {
+      "s": 2,
+      "n": 2
+     },
+     "Color Inconsistency|img_editing": {
+      "s": 1,
+      "n": 1
+     },
+     "Color Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Lighting Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Lighting Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_generation": {
+      "s": 0,
+      "n": 10
+     },
+     "Lighting Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 9
+     },
+     "Noise|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Noise|img_face_swapping": {
+      "s": 0,
+      "n": 9
+     },
+     "Noise|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Object Integrity Flaws|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_id_preserving_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Reflection Inconsistency|img_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_editing": {
+      "s": 0,
+      "n": 3
+     },
+     "Shadow Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_generation": {
+      "s": 1,
+      "n": 8
+     },
+     "Shadow Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 8
+     },
+     "Spatial & Contact Incoherence|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_generation": {
+      "s": 0,
+      "n": 2
+     },
+     "Spatial & Contact Incoherence|img_id_preserving_generation": {
+      "s": 2,
+      "n": 4
+     },
+     "Unnatural Body or Head Movement|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Expressions|img_facial_attribute": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Gaze or Blinking|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Prosody|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Texture|img_editing": {
+      "s": 5,
+      "n": 5
+     },
+     "Unnatural Texture|img_face_swapping": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Texture|img_facial_attribute": {
+      "s": 4,
+      "n": 4
+     },
+     "Unnatural Texture|img_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Unnatural Texture|img_id_preserving_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Unrealistic Background|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_generation": {
+      "s": 4,
+      "n": 6
+     },
+     "Unrealistic Background|img_id_preserving_generation": {
+      "s": 6,
+      "n": 6
+     },
+     "Unrecognizable Text|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrecognizable Text|img_id_preserving_generation": {
+      "s": 1,
+      "n": 2
+     }
+    },
+    "formulas": {
+     "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+     "P_cat_task": "(s+5*P_cat)/(n+5)",
+     "m": 5
+    },
+    "claims_N": 175
+   },
+   "3": {
+    "global_precision": 0.452914798206278,
+    "categories": {
+     "Anatomical Inconsistency": {
+      "s": 20,
+      "n": 24,
+      "p": 0.8076923076923077
+     },
+     "Banding": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blending Artifacts": {
+      "s": 4,
+      "n": 22,
+      "p": 0.20833333333333334
+     },
+     "Blockiness": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blurriness": {
+      "s": 13,
+      "n": 13,
+      "p": 0.9333333333333333
+     },
+     "Color Inconsistency": {
+      "s": 2,
+      "n": 5,
+      "p": 0.42857142857142855
+     },
+     "Lighting Inconsistency": {
+      "s": 1,
+      "n": 33,
+      "p": 0.05714285714285714
+     },
+     "Noise": {
+      "s": 0,
+      "n": 12,
+      "p": 0.07142857142857142
+     },
+     "Object Integrity Flaws": {
+      "s": 2,
+      "n": 2,
+      "p": 0.75
+     },
+     "Reflection Inconsistency": {
+      "s": 0,
+      "n": 6,
+      "p": 0.125
+     },
+     "Shadow Inconsistency": {
+      "s": 2,
+      "n": 25,
+      "p": 0.1111111111111111
+     },
+     "Spatial & Contact Incoherence": {
+      "s": 2,
+      "n": 10,
+      "p": 0.25
+     },
+     "Unnatural Body or Head Movement": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Expressions": {
+      "s": 2,
+      "n": 3,
+      "p": 0.6
+     },
+     "Unnatural Gaze or Blinking": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Prosody": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Unnatural Texture": {
+      "s": 39,
+      "n": 39,
+      "p": 0.975609756097561
+     },
+     "Unrealistic Background": {
+      "s": 13,
+      "n": 19,
+      "p": 0.6666666666666666
+     },
+     "Unrecognizable Text": {
+      "s": 1,
+      "n": 5,
+      "p": 0.2857142857142857
+     }
+    },
+    "cells": {
+     "Anatomical Inconsistency|img_editing": {
+      "s": 1,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Anatomical Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Anatomical Inconsistency|img_id_preserving_generation": {
+      "s": 6,
+      "n": 7
+     },
+     "Banding|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Blending Artifacts|img_editing": {
+      "s": 0,
+      "n": 5
+     },
+     "Blending Artifacts|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Blending Artifacts|img_facial_attribute": {
+      "s": 1,
+      "n": 4
+     },
+     "Blending Artifacts|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Blending Artifacts|img_id_preserving_generation": {
+      "s": 0,
+      "n": 7
+     },
+     "Blockiness|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Blurriness|img_editing": {
+      "s": 6,
+      "n": 6
+     },
+     "Blurriness|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Blurriness|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Blurriness|img_id_preserving_generation": {
+      "s": 3,
+      "n": 3
+     },
+     "Color Inconsistency|img_editing": {
+      "s": 1,
+      "n": 1
+     },
+     "Color Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_editing": {
+      "s": 0,
+      "n": 5
+     },
+     "Lighting Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 3
+     },
+     "Lighting Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_generation": {
+      "s": 0,
+      "n": 9
+     },
+     "Lighting Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 14
+     },
+     "Noise|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Noise|img_face_swapping": {
+      "s": 0,
+      "n": 9
+     },
+     "Noise|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Object Integrity Flaws|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_id_preserving_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Reflection Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Shadow Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_generation": {
+      "s": 1,
+      "n": 7
+     },
+     "Shadow Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 11
+     },
+     "Spatial & Contact Incoherence|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Spatial & Contact Incoherence|img_id_preserving_generation": {
+      "s": 2,
+      "n": 5
+     },
+     "Unnatural Body or Head Movement|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Expressions|img_facial_attribute": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Gaze or Blinking|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Prosody|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Texture|img_editing": {
+      "s": 6,
+      "n": 6
+     },
+     "Unnatural Texture|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Unnatural Texture|img_facial_attribute": {
+      "s": 5,
+      "n": 5
+     },
+     "Unnatural Texture|img_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Unnatural Texture|img_id_preserving_generation": {
+      "s": 15,
+      "n": 15
+     },
+     "Unrealistic Background|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_generation": {
+      "s": 4,
+      "n": 4
+     },
+     "Unrealistic Background|img_id_preserving_generation": {
+      "s": 9,
+      "n": 10
+     },
+     "Unrecognizable Text|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrecognizable Text|img_id_preserving_generation": {
+      "s": 1,
+      "n": 3
+     }
+    },
+    "formulas": {
+     "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+     "P_cat_task": "(s+5*P_cat)/(n+5)",
+     "m": 5
+    },
+    "claims_N": 223
+   },
+   "4": {
+    "global_precision": 0.4277456647398844,
+    "categories": {
+     "Anatomical Inconsistency": {
+      "s": 12,
+      "n": 15,
+      "p": 0.7647058823529411
+     },
+     "Banding": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blending Artifacts": {
+      "s": 3,
+      "n": 19,
+      "p": 0.19047619047619047
+     },
+     "Blockiness": {
+      "s": 0,
+      "n": 1,
+      "p": 0.3333333333333333
+     },
+     "Blurriness": {
+      "s": 11,
+      "n": 11,
+      "p": 0.9230769230769231
+     },
+     "Color Inconsistency": {
+      "s": 2,
+      "n": 4,
+      "p": 0.5
+     },
+     "Lighting Inconsistency": {
+      "s": 1,
+      "n": 25,
+      "p": 0.07407407407407407
+     },
+     "Noise": {
+      "s": 0,
+      "n": 9,
+      "p": 0.09090909090909091
+     },
+     "Object Integrity Flaws": {
+      "s": 2,
+      "n": 2,
+      "p": 0.75
+     },
+     "Reflection Inconsistency": {
+      "s": 0,
+      "n": 7,
+      "p": 0.1111111111111111
+     },
+     "Shadow Inconsistency": {
+      "s": 2,
+      "n": 20,
+      "p": 0.13636363636363635
+     },
+     "Spatial & Contact Incoherence": {
+      "s": 1,
+      "n": 6,
+      "p": 0.25
+     },
+     "Unnatural Expressions": {
+      "s": 1,
+      "n": 2,
+      "p": 0.5
+     },
+     "Unnatural Texture": {
+      "s": 30,
+      "n": 30,
+      "p": 0.96875
+     },
+     "Unrealistic Background": {
+      "s": 9,
+      "n": 17,
+      "p": 0.5263157894736842
+     },
+     "Unrecognizable Text": {
+      "s": 0,
+      "n": 4,
+      "p": 0.16666666666666666
+     }
+    },
+    "cells": {
+     "Anatomical Inconsistency|img_editing": {
+      "s": 1,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Anatomical Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Anatomical Inconsistency|img_generation": {
+      "s": 6,
+      "n": 6
+     },
+     "Anatomical Inconsistency|img_id_preserving_generation": {
+      "s": 3,
+      "n": 4
+     },
+     "Banding|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Blending Artifacts|img_editing": {
+      "s": 0,
+      "n": 5
+     },
+     "Blending Artifacts|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Blending Artifacts|img_facial_attribute": {
+      "s": 1,
+      "n": 4
+     },
+     "Blending Artifacts|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Blending Artifacts|img_id_preserving_generation": {
+      "s": 0,
+      "n": 5
+     },
+     "Blockiness|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Blurriness|img_editing": {
+      "s": 5,
+      "n": 5
+     },
+     "Blurriness|img_face_swapping": {
+      "s": 3,
+      "n": 3
+     },
+     "Blurriness|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Blurriness|img_id_preserving_generation": {
+      "s": 2,
+      "n": 2
+     },
+     "Color Inconsistency|img_editing": {
+      "s": 1,
+      "n": 1
+     },
+     "Color Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Color Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_editing": {
+      "s": 0,
+      "n": 5
+     },
+     "Lighting Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Lighting Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 3
+     },
+     "Lighting Inconsistency|img_generation": {
+      "s": 0,
+      "n": 6
+     },
+     "Lighting Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 9
+     },
+     "Noise|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Noise|img_face_swapping": {
+      "s": 0,
+      "n": 7
+     },
+     "Noise|img_facial_attribute": {
+      "s": 0,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Object Integrity Flaws|img_id_preserving_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Reflection Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Reflection Inconsistency|img_generation": {
+      "s": 0,
+      "n": 3
+     },
+     "Reflection Inconsistency|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Shadow Inconsistency|img_editing": {
+      "s": 0,
+      "n": 4
+     },
+     "Shadow Inconsistency|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Shadow Inconsistency|img_generation": {
+      "s": 1,
+      "n": 5
+     },
+     "Shadow Inconsistency|img_id_preserving_generation": {
+      "s": 1,
+      "n": 7
+     },
+     "Spatial & Contact Incoherence|img_editing": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Spatial & Contact Incoherence|img_id_preserving_generation": {
+      "s": 1,
+      "n": 4
+     },
+     "Unnatural Expressions|img_generation": {
+      "s": 1,
+      "n": 1
+     },
+     "Unnatural Expressions|img_id_preserving_generation": {
+      "s": 0,
+      "n": 1
+     },
+     "Unnatural Texture|img_editing": {
+      "s": 6,
+      "n": 6
+     },
+     "Unnatural Texture|img_face_swapping": {
+      "s": 2,
+      "n": 2
+     },
+     "Unnatural Texture|img_facial_attribute": {
+      "s": 5,
+      "n": 5
+     },
+     "Unnatural Texture|img_generation": {
+      "s": 7,
+      "n": 7
+     },
+     "Unnatural Texture|img_id_preserving_generation": {
+      "s": 10,
+      "n": 10
+     },
+     "Unrealistic Background|img_editing": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_face_swapping": {
+      "s": 0,
+      "n": 1
+     },
+     "Unrealistic Background|img_facial_attribute": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrealistic Background|img_generation": {
+      "s": 2,
+      "n": 4
+     },
+     "Unrealistic Background|img_id_preserving_generation": {
+      "s": 7,
+      "n": 8
+     },
+     "Unrecognizable Text|img_face_swapping": {
+      "s": 0,
+      "n": 2
+     },
+     "Unrecognizable Text|img_id_preserving_generation": {
+      "s": 0,
+      "n": 2
+     }
+    },
+    "formulas": {
+     "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+     "P_cat_task": "(s+5*P_cat)/(n+5)",
+     "m": 5
+    },
+    "claims_N": 173
+   }
+  },
+  "val_table": {
+   "global_precision": 0.43621399176954734,
+   "categories": {
+    "Anatomical Inconsistency": {
+     "s": 21,
+     "n": 25,
+     "p": 0.8148148148148148
+    },
+    "Banding": {
+     "s": 0,
+     "n": 1,
+     "p": 0.3333333333333333
+    },
+    "Blending Artifacts": {
+     "s": 4,
+     "n": 25,
+     "p": 0.18518518518518517
+    },
+    "Blockiness": {
+     "s": 0,
+     "n": 1,
+     "p": 0.3333333333333333
+    },
+    "Blurriness": {
+     "s": 13,
+     "n": 13,
+     "p": 0.9333333333333333
+    },
+    "Color Inconsistency": {
+     "s": 2,
+     "n": 5,
+     "p": 0.42857142857142855
+    },
+    "Lighting Inconsistency": {
+     "s": 1,
+     "n": 37,
+     "p": 0.05128205128205128
+    },
+    "Noise": {
+     "s": 0,
+     "n": 13,
+     "p": 0.06666666666666667
+    },
+    "Object Integrity Flaws": {
+     "s": 2,
+     "n": 2,
+     "p": 0.75
+    },
+    "Reflection Inconsistency": {
+     "s": 0,
+     "n": 7,
+     "p": 0.1111111111111111
+    },
+    "Shadow Inconsistency": {
+     "s": 2,
+     "n": 29,
+     "p": 0.0967741935483871
+    },
+    "Spatial & Contact Incoherence": {
+     "s": 2,
+     "n": 10,
+     "p": 0.25
+    },
+    "Unnatural Body or Head Movement": {
+     "s": 0,
+     "n": 1,
+     "p": 0.3333333333333333
+    },
+    "Unnatural Expressions": {
+     "s": 2,
+     "n": 3,
+     "p": 0.6
+    },
+    "Unnatural Gaze or Blinking": {
+     "s": 0,
+     "n": 1,
+     "p": 0.3333333333333333
+    },
+    "Unnatural Prosody": {
+     "s": 0,
+     "n": 1,
+     "p": 0.3333333333333333
+    },
+    "Unnatural Texture": {
+     "s": 43,
+     "n": 43,
+     "p": 0.9777777777777777
+    },
+    "Unrealistic Background": {
+     "s": 13,
+     "n": 21,
+     "p": 0.6086956521739131
+    },
+    "Unrecognizable Text": {
+     "s": 1,
+     "n": 5,
+     "p": 0.2857142857142857
+    }
+   },
+   "cells": {
+    "Anatomical Inconsistency|img_editing": {
+     "s": 1,
+     "n": 2
+    },
+    "Anatomical Inconsistency|img_face_swapping": {
+     "s": 3,
+     "n": 3
+    },
+    "Anatomical Inconsistency|img_facial_attribute": {
+     "s": 0,
+     "n": 2
+    },
+    "Anatomical Inconsistency|img_generation": {
+     "s": 11,
+     "n": 11
+    },
+    "Anatomical Inconsistency|img_id_preserving_generation": {
+     "s": 6,
+     "n": 7
+    },
+    "Banding|img_editing": {
+     "s": 0,
+     "n": 1
+    },
+    "Blending Artifacts|img_editing": {
+     "s": 0,
+     "n": 6
+    },
+    "Blending Artifacts|img_face_swapping": {
+     "s": 3,
+     "n": 3
+    },
+    "Blending Artifacts|img_facial_attribute": {
+     "s": 1,
+     "n": 4
+    },
+    "Blending Artifacts|img_generation": {
+     "s": 0,
+     "n": 5
+    },
+    "Blending Artifacts|img_id_preserving_generation": {
+     "s": 0,
+     "n": 7
+    },
+    "Blockiness|img_facial_attribute": {
+     "s": 0,
+     "n": 1
+    },
+    "Blurriness|img_editing": {
+     "s": 6,
+     "n": 6
+    },
+    "Blurriness|img_face_swapping": {
+     "s": 3,
+     "n": 3
+    },
+    "Blurriness|img_generation": {
+     "s": 1,
+     "n": 1
+    },
+    "Blurriness|img_id_preserving_generation": {
+     "s": 3,
+     "n": 3
+    },
+    "Color Inconsistency|img_editing": {
+     "s": 1,
+     "n": 1
+    },
+    "Color Inconsistency|img_face_swapping": {
+     "s": 0,
+     "n": 1
+    },
+    "Color Inconsistency|img_facial_attribute": {
+     "s": 0,
+     "n": 1
+    },
+    "Color Inconsistency|img_id_preserving_generation": {
+     "s": 1,
+     "n": 2
+    },
+    "Lighting Inconsistency|img_editing": {
+     "s": 0,
+     "n": 6
+    },
+    "Lighting Inconsistency|img_face_swapping": {
+     "s": 0,
+     "n": 3
+    },
+    "Lighting Inconsistency|img_facial_attribute": {
+     "s": 0,
+     "n": 3
+    },
+    "Lighting Inconsistency|img_generation": {
+     "s": 0,
+     "n": 11
+    },
+    "Lighting Inconsistency|img_id_preserving_generation": {
+     "s": 1,
+     "n": 14
+    },
+    "Noise|img_editing": {
+     "s": 0,
+     "n": 1
+    },
+    "Noise|img_face_swapping": {
+     "s": 0,
+     "n": 10
+    },
+    "Noise|img_facial_attribute": {
+     "s": 0,
+     "n": 2
+    },
+    "Object Integrity Flaws|img_generation": {
+     "s": 1,
+     "n": 1
+    },
+    "Object Integrity Flaws|img_id_preserving_generation": {
+     "s": 1,
+     "n": 1
+    },
+    "Reflection Inconsistency|img_editing": {
+     "s": 0,
+     "n": 2
+    },
+    "Reflection Inconsistency|img_face_swapping": {
+     "s": 0,
+     "n": 1
+    },
+    "Reflection Inconsistency|img_generation": {
+     "s": 0,
+     "n": 3
+    },
+    "Reflection Inconsistency|img_id_preserving_generation": {
+     "s": 0,
+     "n": 1
+    },
+    "Shadow Inconsistency|img_editing": {
+     "s": 0,
+     "n": 5
+    },
+    "Shadow Inconsistency|img_face_swapping": {
+     "s": 0,
+     "n": 2
+    },
+    "Shadow Inconsistency|img_facial_attribute": {
+     "s": 0,
+     "n": 2
+    },
+    "Shadow Inconsistency|img_generation": {
+     "s": 1,
+     "n": 9
+    },
+    "Shadow Inconsistency|img_id_preserving_generation": {
+     "s": 1,
+     "n": 11
+    },
+    "Spatial & Contact Incoherence|img_editing": {
+     "s": 0,
+     "n": 1
+    },
+    "Spatial & Contact Incoherence|img_face_swapping": {
+     "s": 0,
+     "n": 1
+    },
+    "Spatial & Contact Incoherence|img_generation": {
+     "s": 0,
+     "n": 3
+    },
+    "Spatial & Contact Incoherence|img_id_preserving_generation": {
+     "s": 2,
+     "n": 5
+    },
+    "Unnatural Body or Head Movement|img_facial_attribute": {
+     "s": 0,
+     "n": 1
+    },
+    "Unnatural Expressions|img_facial_attribute": {
+     "s": 1,
+     "n": 1
+    },
+    "Unnatural Expressions|img_generation": {
+     "s": 1,
+     "n": 1
+    },
+    "Unnatural Expressions|img_id_preserving_generation": {
+     "s": 0,
+     "n": 1
+    },
+    "Unnatural Gaze or Blinking|img_facial_attribute": {
+     "s": 0,
+     "n": 1
+    },
+    "Unnatural Prosody|img_facial_attribute": {
+     "s": 0,
+     "n": 1
+    },
+    "Unnatural Texture|img_editing": {
+     "s": 7,
+     "n": 7
+    },
+    "Unnatural Texture|img_face_swapping": {
+     "s": 3,
+     "n": 3
+    },
+    "Unnatural Texture|img_facial_attribute": {
+     "s": 6,
+     "n": 6
+    },
+    "Unnatural Texture|img_generation": {
+     "s": 12,
+     "n": 12
+    },
+    "Unnatural Texture|img_id_preserving_generation": {
+     "s": 15,
+     "n": 15
+    },
+    "Unrealistic Background|img_editing": {
+     "s": 0,
+     "n": 2
+    },
+    "Unrealistic Background|img_face_swapping": {
+     "s": 0,
+     "n": 1
+    },
+    "Unrealistic Background|img_facial_attribute": {
+     "s": 0,
+     "n": 2
+    },
+    "Unrealistic Background|img_generation": {
+     "s": 4,
+     "n": 6
+    },
+    "Unrealistic Background|img_id_preserving_generation": {
+     "s": 9,
+     "n": 10
+    },
+    "Unrecognizable Text|img_face_swapping": {
+     "s": 0,
+     "n": 2
+    },
+    "Unrecognizable Text|img_id_preserving_generation": {
+     "s": 1,
+     "n": 3
+    }
+   },
+   "formulas": {
+    "P_cat": "(s+1)/(n+2); unseen -> training-fold global precision",
+    "P_cat_task": "(s+5*P_cat)/(n+5)",
+    "m": 5
+   },
+   "claims_N": 243
+  },
+  "fold_parameters": {
+   "n_splits": 5,
+   "shuffle": true,
+   "random_state": 0,
+   "strata": "task",
+   "groups": "group_id"
+  },
+  "sha256": "b2fa277b148323257a645a72c125e96a3bd16b0bab9731fa45fdcf8965c1b26b"
+ },
+ "disclosure": [
+  "Success means better GT-support prediction for Qwen claims than verbal and no-look baselines.",
+  "Failure means no demonstrated incremental value under this protocol.",
+  "Layers 24/30, C=.1 and feature choice were selected by the source author on train+val.",
+  "Val is reused and exploratory; DEV threshold selection is optimistic.",
+  "Bootstrap CIs conditional on fitted heads, prior predictions and selected policy.",
+  "Missing/out-of-16 claims are force-retained, with effective ranks above finite scores.",
+  "Matched controls adapt M4: same per-image counts among eligible claims and identical forced retention."
+ ],
+ "policy": "delete iff sigmoid(H)<p; unavailable force-retained",
+ "stage": "frozen_before_val",
+ "sha256": "8bf648128fe5aa022d0f12412b1a87bc854abbec9a00896644fe4bfd137be5fa",
+ "note": "prior_tables.folds (per-image fold ids) removed; original frozen.json sha256 3b8061ae77c03e6e8d312311b0c6156c7886958f7f4d85a4f58e2958bbcdf0df"
+}
