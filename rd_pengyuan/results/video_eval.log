@@ -1,0 +1,24 @@
+[stage] precheck 2026-12-15 14:41:50
+[pre] 主檔 9/9：['editing', 'face_reenactment', 'face_swapping', 'full-body_puppetry', 'human_img2video', 'human_scene_generation', 'id_preserving_generation', 'lip-syncing', 'talking_head_synthesis']；未完成 []
+[pre] trainval: n=2411（應為 2411）偽造=1352 靜態圖=548 失敗排除=0 偽造缺標註=0 非有限值=0 偽影題=20 任務=9
+       editing=100 face_reenactment=292 face_swapping=311 full-body_puppetry=236 human_img2video=272 human_scene_generation=201 id_preserving_generation=287 lip-syncing=377 talking_head_synthesis=335
+[pre] test_id: n=892（應為 892）偽造=520 靜態圖=199 失敗排除=0 偽造缺標註=0 非有限值=0 偽影題=20 任務=9
+       editing=23 face_reenactment=70 face_swapping=82 full-body_puppetry=63 human_img2video=161 human_scene_generation=101 id_preserving_generation=154 lip-syncing=93 talking_head_synthesis=145
+[pre] test_ood: n=286（應為 286）偽造=177 靜態圖=62 失敗排除=0 偽造缺標註=0 非有限值=0 偽影題=20 任務=4
+       human_img2video=77 human_scene_generation=72 id_preserving_generation=70 talking_head_synthesis=67
+[pre] 全部通過
+[stage] cv start 2026-12-15 14:49:20
+[video cv] L18 MQT=0.9419/0.9787 R3=0.9291/0.9670 Qwen_R2=0.5317/0.7536
+[video cv] L24 MQT=0.9295/0.9524 R3=0.9079/0.9536 Qwen_R2=0.5317/0.7536
+[video cv] L30 MQT=0.9345/0.9681 R3=0.9029/0.9491 Qwen_R2=0.5317/0.7536
+[video cv] selected L18 n=2411: Qwen_R2=0.5317 R3=0.9291 ICB=0.9083 MQT=0.9419
+[video cv_video_only] selected L18 n=1863: Qwen_R2=0.4112 R3=0.9087 ICB=0.8814 MQT=0.9249
+[stage] cv done 2026-12-15 15:24:29
+[gate] Qwen_R2 train+val 準確率 0.5317（1282/2411），論文 0.4330，差 +0.0987
+[gate] v1.3c 已凍結 sha256 6099276fa9eca0d415372d4cdf2b04962f14e719e8c49f083d46e2a87c7682bc；選出第 18 層
+[stage] final start L18 2026-12-15 15:24:29
+[video test_id] n=892 Qwen_R2=0.5056 R3=0.9238 ICB=0.8845 MQT=0.9395
+[video test_id_video_only] n=693 Qwen_R2=0.3810 R3=0.9019 ICB=0.8514 MQT=0.9221
+[video test_ood] n=286 Qwen_R2=0.4441 R3=0.7762 ICB=0.8112 MQT=0.8427
+[video test_ood_video_only] n=224 Qwen_R2=0.3125 R3=0.7143 ICB=0.7589 MQT=0.7991
+[stage] final exit=0 2026-12-15 15:55:38
