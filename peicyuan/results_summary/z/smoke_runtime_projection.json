@@ -1,0 +1,25 @@
+{
+  "stages": {
+    "z2_probe": {
+      "smoke_N": 5,
+      "full_N": 295,
+      "mean_ms": 1395.4921812051907,
+      "projected_seconds": 411.67019345553126
+    },
+    "z1_probe": {
+      "smoke_N": 45,
+      "full_N": 1515,
+      "mean_ms": 275.00075430661025,
+      "projected_seconds": 416.6261427745145
+    },
+    "localization": {
+      "smoke_N": 13,
+      "full_N": 303,
+      "mean_ms": 1928.2910792389885,
+      "projected_seconds": 584.2721970094135
+    }
+  },
+  "projected_hours": 0.392380148122072,
+  "two_gpu_launch_required": false,
+  "note": "inference estimate; add measured model load and CPU/scoring overhead"
+}

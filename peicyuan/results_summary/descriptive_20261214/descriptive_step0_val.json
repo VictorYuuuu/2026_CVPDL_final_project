@@ -1,0 +1,545 @@
+{
+ "source": "../../step0/full_val_20261212/eval/B_extra_a3/per_sample.csv",
+ "image": {
+  "fake_with_gt_N": 97,
+  "categories": [
+   {
+    "artifact": "Unnatural Texture",
+    "claimed": 49,
+    "correct": 49,
+    "precision": 1.0,
+    "gt_N": 97,
+    "recall": 0.505
+   },
+   {
+    "artifact": "Lighting Inconsistency",
+    "claimed": 47,
+    "correct": 1,
+    "precision": 0.021,
+    "gt_N": 1,
+    "recall": 1.0
+   },
+   {
+    "artifact": "Shadow Inconsistency",
+    "claimed": 37,
+    "correct": 5,
+    "precision": 0.135,
+    "gt_N": 5,
+    "recall": 1.0
+   },
+   {
+    "artifact": "Blending Artifacts",
+    "claimed": 31,
+    "correct": 9,
+    "precision": 0.29,
+    "gt_N": 39,
+    "recall": 0.231
+   },
+   {
+    "artifact": "Anatomical Inconsistency",
+    "claimed": 30,
+    "correct": 19,
+    "precision": 0.633,
+    "gt_N": 54,
+    "recall": 0.352
+   },
+   {
+    "artifact": "Unrealistic Background",
+    "claimed": 22,
+    "correct": 11,
+    "precision": 0.5,
+    "gt_N": 24,
+    "recall": 0.458
+   },
+   {
+    "artifact": "Reflection Inconsistency",
+    "claimed": 16,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 1,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Spatial & Contact Incoherence",
+    "claimed": 13,
+    "correct": 5,
+    "precision": 0.385,
+    "gt_N": 15,
+    "recall": 0.333
+   },
+   {
+    "artifact": "Blurriness",
+    "claimed": 12,
+    "correct": 12,
+    "precision": 1.0,
+    "gt_N": 97,
+    "recall": 0.124
+   },
+   {
+    "artifact": "Noise",
+    "claimed": 8,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 21,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Object Integrity Flaws",
+    "claimed": 4,
+    "correct": 4,
+    "precision": 1.0,
+    "gt_N": 42,
+    "recall": 0.095
+   },
+   {
+    "artifact": "Unrecognizable Text",
+    "claimed": 3,
+    "correct": 2,
+    "precision": 0.667,
+    "gt_N": 11,
+    "recall": 0.182
+   },
+   {
+    "artifact": "Color Inconsistency",
+    "claimed": 3,
+    "correct": 2,
+    "precision": 0.667,
+    "gt_N": 40,
+    "recall": 0.05
+   },
+   {
+    "artifact": "Unnatural Expressions",
+    "claimed": 2,
+    "correct": 2,
+    "precision": 1.0,
+    "gt_N": 77,
+    "recall": 0.026
+   },
+   {
+    "artifact": "Unnatural Body or Head Movement",
+    "claimed": 1,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 0,
+    "recall": null
+   },
+   {
+    "artifact": "Banding",
+    "claimed": 1,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 1,
+    "recall": 0.0
+   }
+  ],
+  "by_task": {
+   "img_editing": {
+    "N_fake": 14,
+    "N_real": 17,
+    "acc_fake": 0.429,
+    "acc_real": 1.0,
+    "mean_claims_fake": 2.286,
+    "mean_gt_fake": 3.929,
+    "Cover": 0.116,
+    "CHAIR": 0.906,
+    "real_claim_rate": 0.235
+   },
+   "img_face_swapping": {
+    "N_fake": 20,
+    "N_real": 33,
+    "acc_fake": 0.0,
+    "acc_real": 1.0,
+    "mean_claims_fake": 0.3,
+    "mean_gt_fake": 5.05,
+    "Cover": 0.008,
+    "CHAIR": 1.0,
+    "real_claim_rate": 0.152
+   },
+   "img_facial_attribute": {
+    "N_fake": 28,
+    "N_real": 17,
+    "acc_fake": 0.536,
+    "acc_real": 1.0,
+    "mean_claims_fake": 2.357,
+    "mean_gt_fake": 3.857,
+    "Cover": 0.253,
+    "CHAIR": 0.767,
+    "real_claim_rate": 0.294
+   },
+   "img_generation": {
+    "N_fake": 23,
+    "N_real": 15,
+    "acc_fake": 0.87,
+    "acc_real": 0.933,
+    "mean_claims_fake": 4.826,
+    "mean_gt_fake": 7.0,
+    "Cover": 0.338,
+    "CHAIR": 0.575,
+    "real_claim_rate": 0.4
+   },
+   "img_id_preserving_generation": {
+    "N_fake": 17,
+    "N_real": 17,
+    "acc_fake": 0.824,
+    "acc_real": 0.941,
+    "mean_claims_fake": 5.412,
+    "mean_gt_fake": 7.353,
+    "Cover": 0.323,
+    "CHAIR": 0.609,
+    "real_claim_rate": 0.118
+   }
+  },
+  "real": {
+   "N": 99,
+   "claim_rate": 0.222,
+   "pred_fake_N": 2,
+   "top_claims": [
+    [
+     "Noise",
+     13
+    ],
+    [
+     "Lighting Inconsistency",
+     8
+    ],
+    [
+     "Shadow Inconsistency",
+     6
+    ],
+    [
+     "Unnatural Texture",
+     3
+    ],
+    [
+     "Unrealistic Background",
+     3
+    ],
+    [
+     "Blockiness",
+     2
+    ],
+    [
+     "Blending Artifacts",
+     2
+    ],
+    [
+     "Anatomical Inconsistency",
+     2
+    ]
+   ]
+  }
+ },
+ "video": {
+  "fake_with_gt_N": 159,
+  "categories": [
+   {
+    "artifact": "Shadow Inconsistency",
+    "claimed": 36,
+    "correct": 3,
+    "precision": 0.083,
+    "gt_N": 4,
+    "recall": 0.75
+   },
+   {
+    "artifact": "Lighting Inconsistency",
+    "claimed": 34,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 0,
+    "recall": null
+   },
+   {
+    "artifact": "Unnatural Texture",
+    "claimed": 25,
+    "correct": 13,
+    "precision": 0.52,
+    "gt_N": 66,
+    "recall": 0.197
+   },
+   {
+    "artifact": "Blurriness",
+    "claimed": 22,
+    "correct": 20,
+    "precision": 0.909,
+    "gt_N": 138,
+    "recall": 0.145
+   },
+   {
+    "artifact": "Blending Artifacts",
+    "claimed": 22,
+    "correct": 1,
+    "precision": 0.045,
+    "gt_N": 30,
+    "recall": 0.033
+   },
+   {
+    "artifact": "Unrealistic Background",
+    "claimed": 21,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 1,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Noise",
+    "claimed": 11,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 53,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Reflection Inconsistency",
+    "claimed": 8,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 1,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Spatial & Contact Incoherence",
+    "claimed": 7,
+    "correct": 2,
+    "precision": 0.286,
+    "gt_N": 33,
+    "recall": 0.061
+   },
+   {
+    "artifact": "Unnatural Body or Head Movement",
+    "claimed": 7,
+    "correct": 5,
+    "precision": 0.714,
+    "gt_N": 103,
+    "recall": 0.049
+   },
+   {
+    "artifact": "Temporal Artifacts",
+    "claimed": 5,
+    "correct": 4,
+    "precision": 0.8,
+    "gt_N": 135,
+    "recall": 0.03
+   },
+   {
+    "artifact": "Color Inconsistency",
+    "claimed": 5,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 42,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Unrecognizable Text",
+    "claimed": 4,
+    "correct": 4,
+    "precision": 1.0,
+    "gt_N": 19,
+    "recall": 0.211
+   },
+   {
+    "artifact": "Anatomical Inconsistency",
+    "claimed": 3,
+    "correct": 1,
+    "precision": 0.333,
+    "gt_N": 123,
+    "recall": 0.008
+   },
+   {
+    "artifact": "Blockiness",
+    "claimed": 3,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 22,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Unnatural Expressions",
+    "claimed": 2,
+    "correct": 2,
+    "precision": 1.0,
+    "gt_N": 113,
+    "recall": 0.018
+   },
+   {
+    "artifact": "Object Integrity Flaws",
+    "claimed": 2,
+    "correct": 2,
+    "precision": 1.0,
+    "gt_N": 56,
+    "recall": 0.036
+   },
+   {
+    "artifact": "Audio-Visual Desynchronization",
+    "claimed": 1,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 0,
+    "recall": null
+   },
+   {
+    "artifact": "Banding",
+    "claimed": 1,
+    "correct": 0,
+    "precision": 0.0,
+    "gt_N": 6,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Flicker",
+    "claimed": 0,
+    "correct": 0,
+    "precision": null,
+    "gt_N": 14,
+    "recall": 0.0
+   },
+   {
+    "artifact": "Unnatural Gaze or Blinking",
+    "claimed": 0,
+    "correct": 0,
+    "precision": null,
+    "gt_N": 124,
+    "recall": 0.0
+   }
+  ],
+  "by_task": {
+   "vid_editing": {
+    "N_fake": 7,
+    "N_real": 4,
+    "acc_fake": 0.286,
+    "acc_real": 1.0,
+    "mean_claims_fake": 1.714,
+    "mean_gt_fake": 7.429,
+    "Cover": 0.086,
+    "CHAIR": 0.924,
+    "real_claim_rate": 0.25
+   },
+   "vid_face_reenactment": {
+    "N_fake": 15,
+    "N_real": 42,
+    "acc_fake": 0.0,
+    "acc_real": 0.929,
+    "mean_claims_fake": 0.467,
+    "mean_gt_fake": 6.333,
+    "Cover": 0.022,
+    "CHAIR": 1.0,
+    "real_claim_rate": 0.286
+   },
+   "vid_face_swapping": {
+    "N_fake": 18,
+    "N_real": 36,
+    "acc_fake": 0.056,
+    "acc_real": 1.0,
+    "mean_claims_fake": 0.611,
+    "mean_gt_fake": 7.667,
+    "Cover": 0.05,
+    "CHAIR": 0.972,
+    "real_claim_rate": 0.222
+   },
+   "vid_full-body_puppetry": {
+    "N_fake": 13,
+    "N_real": 7,
+    "acc_fake": 0.308,
+    "acc_real": 1.0,
+    "mean_claims_fake": 1.769,
+    "mean_gt_fake": 9.308,
+    "Cover": 0.088,
+    "CHAIR": 0.889,
+    "real_claim_rate": 0.286
+   },
+   "vid_human_img2video": {
+    "N_fake": 21,
+    "N_real": 28,
+    "acc_fake": 0.19,
+    "acc_real": 0.857,
+    "mean_claims_fake": 1.333,
+    "mean_gt_fake": 9.905,
+    "Cover": 0.052,
+    "CHAIR": 0.943,
+    "real_claim_rate": 0.357
+   },
+   "vid_human_scene_generation": {
+    "N_fake": 14,
+    "N_real": 14,
+    "acc_fake": 0.5,
+    "acc_real": 0.786,
+    "mean_claims_fake": 2.786,
+    "mean_gt_fake": 6.929,
+    "Cover": 0.139,
+    "CHAIR": 0.782,
+    "real_claim_rate": 0.286
+   },
+   "vid_id_preserving_generation": {
+    "N_fake": 20,
+    "N_real": 14,
+    "acc_fake": 0.65,
+    "acc_real": 0.929,
+    "mean_claims_fake": 3.25,
+    "mean_gt_fake": 3.4,
+    "Cover": 0.173,
+    "CHAIR": 0.915,
+    "real_claim_rate": 0.143
+   },
+   "vid_lip-syncing": {
+    "N_fake": 28,
+    "N_real": 19,
+    "acc_fake": 0.179,
+    "acc_real": 0.947,
+    "mean_claims_fake": 1.286,
+    "mean_gt_fake": 4.75,
+    "Cover": 0.036,
+    "CHAIR": 0.994,
+    "real_claim_rate": 0.263
+   },
+   "vid_talking_head_synthesis": {
+    "N_fake": 24,
+    "N_real": 17,
+    "acc_fake": 0.0,
+    "acc_real": 1.0,
+    "mean_claims_fake": 0.042,
+    "mean_gt_fake": 7.25,
+    "Cover": 0.0,
+    "CHAIR": 1.0,
+    "real_claim_rate": 0.0
+   }
+  },
+  "real": {
+   "N": 181,
+   "claim_rate": 0.243,
+   "pred_fake_N": 12,
+   "top_claims": [
+    [
+     "Noise",
+     18
+    ],
+    [
+     "Shadow Inconsistency",
+     14
+    ],
+    [
+     "Lighting Inconsistency",
+     13
+    ],
+    [
+     "Blending Artifacts",
+     11
+    ],
+    [
+     "Blurriness",
+     11
+    ],
+    [
+     "Unnatural Texture",
+     8
+    ],
+    [
+     "Unrealistic Background",
+     7
+    ],
+    [
+     "Blockiness",
+     6
+    ]
+   ]
+  }
+ }
+}

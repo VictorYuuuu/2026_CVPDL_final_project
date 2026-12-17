@@ -1,0 +1,3 @@
+modality,benchmark_task,model,gt_artifacts,matched_artifacts,macro_cover,micro_cover,macro_chair,hal_rate,macro_f_beta,processed_samples
+image,typea_oeq,Qwen3-VL-8B-Instruct,550,165,0.30267273576097087,0.3,0.6363912231559291,0.9509803921568627,0.33563024426087185,102
+video,typea_oeq,Qwen3-VL-8B-Instruct,1086,187,0.18341179653679648,0.1721915285451197,0.8128199404761902,0.9875,0.17262106994576487,160

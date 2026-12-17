@@ -1,0 +1,48 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\user\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\user\Desktop\2026_CVPDL_final_project
+plugins: anyio-4.14.1
+collecting ... collected 39 items
+
+rd_hallucination/tests/test_amendment1.py::test_official_video_only_real_and_zero_fake PASSED [  2%]
+rd_hallucination/tests/test_amendment1.py::test_dual_collect_manifest_loader_and_a10_metadata PASSED [  5%]
+rd_hallucination/tests/test_amendment1.py::test_two_batch_a1_rejects_batch_and_path_swaps PASSED [  7%]
+rd_hallucination/tests/test_amendment1.py::test_merged_e2_and_both_accuracy_views PASSED [ 10%]
+rd_hallucination/tests/test_amendment1.py::test_two_batch_invalid_detection_counts_wrong PASSED [ 12%]
+rd_hallucination/tests/test_amendment1.py::test_tagged_inputs_and_batch_bound_validation PASSED [ 15%]
+rd_hallucination/tests/test_amendment1.py::test_batch_aware_repeatability_selection_and_audit PASSED [ 17%]
+rd_hallucination/tests/test_amendment1.py::test_batch_planners_separate_outputs_and_type_a PASSED [ 20%]
+rd_hallucination/tests/test_amendment1.py::test_batch_cli_merge_metrics_and_a1 PASSED [ 23%]
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[img_editing-fake_image-real_image] PASSED [ 25%]
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[vid_generation-fake_mp4-real_mp4] PASSED [ 28%]
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[img_generation-fake_data-real_data] PASSED [ 30%]
+rd_hallucination/tests/test_phase1.py::test_real_val_a1_population PASSED [ 33%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[all-false] PASSED [ 35%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[missing-key] PASSED [ 38%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[error] PASSED   [ 41%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[empty] PASSED   [ 43%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[whitespace] PASSED [ 46%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[empty-dict] PASSED [ 48%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[error-with-complete-map] PASSED [ 51%]
+rd_hallucination/tests/test_phase1.py::test_validator_handled_is_specific PASSED [ 53%]
+rd_hallucination/tests/test_phase1.py::test_metrics_hand_calculated_macro_empty_misclassification PASSED [ 56%]
+rd_hallucination/tests/test_phase1.py::test_metrics_real_misclassified_gt_missing_empty PASSED [ 58%]
+rd_hallucination/tests/test_phase1.py::test_a1_equal_counts_are_not_equal_sets PASSED [ 61%]
+rd_hallucination/tests/test_phase1.py::test_repeatability_sampling_and_one_cell_change PASSED [ 64%]
+rd_hallucination/tests/test_phase1.py::test_truncation_proxy_fake_tokenizer PASSED [ 66%]
+rd_hallucination/tests/test_phase1.py::test_audit_blind_and_reveal PASSED [ 69%]
+rd_hallucination/tests/test_phase1.py::test_official_converter_and_scorer_synthetic PASSED [ 71%]
+rd_hallucination/tests/test_phase1.py::test_pipeline_frozen_flags_and_no_execution PASSED [ 74%]
+rd_hallucination/tests/test_phase1.py::test_validation_cli_exit_codes_and_handled PASSED [ 76%]
+rd_hallucination/tests/test_phase1.py::test_strict_record_reader_no_silent_drop_or_duplicates PASSED [ 79%]
+rd_hallucination/tests/test_phase1.py::test_repeatability_selection_tree_and_cli_filter PASSED [ 82%]
+rd_hallucination/tests/test_phase1.py::test_a1_full_identity_pairing PASSED [ 84%]
+rd_hallucination/tests/test_phase1.py::test_metrics_uses_only_shared_artifact_columns PASSED [ 87%]
+rd_hallucination/tests/test_phase1.py::test_metrics_cli_na_and_per_sample_csv PASSED [ 89%]
+rd_hallucination/tests/test_phase1.py::test_manifest_refuses_unstable_or_duplicate_ids[] PASSED [ 92%]
+rd_hallucination/tests/test_phase1.py::test_manifest_refuses_unstable_or_duplicate_ids[009] PASSED [ 94%]
+rd_hallucination/tests/test_phase1.py::test_e1_e3_differential_official_scoring[A] PASSED [ 97%]
+rd_hallucination/tests/test_phase1.py::test_e1_e3_differential_official_scoring[B] PASSED [100%]
+
+============================= 39 passed in 4.98s ==============================

@@ -1,0 +1,64 @@
+{
+  "N": 3,
+  "k": 2,
+  "overall": {
+    "n_records": 201,
+    "n_invalid_voted": 0,
+    "n_with_2plus_valid_verdicts": 201,
+    "verdict_disagreement_rate": 0.06965174129353234,
+    "n_with_2plus_eligible": 56,
+    "mean_pairwise_jaccard": 0.6441917678571428,
+    "n_voted_manipulated": 59,
+    "mean_kept_count_voted_manipulated": 4.3559322033898304,
+    "empty_kept_rate_voted_manipulated": 0.05084745762711865,
+    "mapper_excluded_samples": 9,
+    "eligible_samples": 160
+  },
+  "by_modality": {
+    "image": {
+      "n_records": 201,
+      "n_invalid_voted": 0,
+      "n_with_2plus_valid_verdicts": 201,
+      "verdict_disagreement_rate": 0.06965174129353234,
+      "n_with_2plus_eligible": 56,
+      "mean_pairwise_jaccard": 0.6441917678571428,
+      "n_voted_manipulated": 59,
+      "mean_kept_count_voted_manipulated": 4.3559322033898304,
+      "empty_kept_rate_voted_manipulated": 0.05084745762711865,
+      "mapper_excluded_samples": 9,
+      "eligible_samples": 160
+    }
+  },
+  "by_batch": {
+    "main": {
+      "n_records": 201,
+      "n_invalid_voted": 0,
+      "n_with_2plus_valid_verdicts": 201,
+      "verdict_disagreement_rate": 0.06965174129353234,
+      "n_with_2plus_eligible": 56,
+      "mean_pairwise_jaccard": 0.6441917678571428,
+      "n_voted_manipulated": 59,
+      "mean_kept_count_voted_manipulated": 4.3559322033898304,
+      "empty_kept_rate_voted_manipulated": 0.05084745762711865,
+      "mapper_excluded_samples": 9,
+      "eligible_samples": 160
+    }
+  },
+  "by_batch_modality": {
+    "main/image": {
+      "n_records": 201,
+      "n_invalid_voted": 0,
+      "n_with_2plus_valid_verdicts": 201,
+      "verdict_disagreement_rate": 0.06965174129353234,
+      "n_with_2plus_eligible": 56,
+      "mean_pairwise_jaccard": 0.6441917678571428,
+      "n_voted_manipulated": 59,
+      "mean_kept_count_voted_manipulated": 4.3559322033898304,
+      "empty_kept_rate_voted_manipulated": 0.05084745762711865,
+      "mapper_excluded_samples": 9,
+      "eligible_samples": 160
+    }
+  },
+  "missing_records": [],
+  "definitions": "M2 diversity report: verdict disagreement + mean pairwise artifact-set Jaccard, by modality.\n\nDefinitions (also written into the report):\n  * verdict_disagreement_rate: among records with >= 2 valid verdicts, share whose valid\n    verdicts are not all equal.\n  * mean_pairwise_jaccard: per record, mean Jaccard over all pairs of ELIGIBLE samples\n    (verdict Manipulated and mapper valid/valid-equivalent); both-empty pair = 1.0;\n    records with < 2 eligible samples are skipped. Reported value = mean over records."
+}

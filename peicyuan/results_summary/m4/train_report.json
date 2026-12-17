@@ -1,0 +1,3194 @@
+{
+  "AUROCs": {
+    "label": "effective retention score AUROC",
+    "primary": {
+      "N": 243,
+      "supported_N": 106,
+      "unsupported_N": 137,
+      "score": {
+        "estimate": 0.5743699214984161,
+        "ci95": [
+          0.5124221470626049,
+          0.6329322908353172
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 54,
+        "seed": 42
+      },
+      "q_orig": {
+        "estimate": 0.5399049717669743,
+        "ci95": [
+          0.46861012244321487,
+          0.6110313839008275
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 54,
+        "seed": 42
+      },
+      "paired_difference": {
+        "estimate": 0.034464949731441874,
+        "ci95": [
+          -0.047963550322883505,
+          0.11655369133093996
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 54,
+        "seed": 42
+      }
+    },
+    "complete_evidence_raw_A": {
+      "N": 236,
+      "supported_N": 103,
+      "unsupported_N": 133,
+      "score": {
+        "estimate": 0.5794218556098986,
+        "ci95": [
+          0.5144831184024986,
+          0.64018390510326
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 53,
+        "seed": 42
+      },
+      "q_orig": {
+        "estimate": 0.5471567267683772,
+        "ci95": [
+          0.47592998359128524,
+          0.6184777608239558
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 53,
+        "seed": 42
+      },
+      "paired_difference": {
+        "estimate": 0.03226512884152133,
+        "ci95": [
+          -0.05644508102273427,
+          0.11680045525415181
+        ],
+        "valid_replicates": 2000,
+        "replicates": 2000,
+        "groups_N": 177,
+        "represented_groups_N": 53,
+        "seed": 42
+      }
+    },
+    "within_category": {
+      "Anatomical Inconsistency": {
+        "N": 25,
+        "supported_N": 21,
+        "unsupported_N": 4,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Banding": {
+        "N": 1,
+        "supported_N": 0,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Blending Artifacts": {
+        "N": 25,
+        "supported_N": 4,
+        "unsupported_N": 21,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Blockiness": {
+        "N": 1,
+        "supported_N": 0,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Blurriness": {
+        "N": 13,
+        "supported_N": 13,
+        "unsupported_N": 0,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Color Inconsistency": {
+        "N": 5,
+        "supported_N": 2,
+        "unsupported_N": 3,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Lighting Inconsistency": {
+        "N": 37,
+        "supported_N": 1,
+        "unsupported_N": 36,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Noise": {
+        "N": 13,
+        "supported_N": 0,
+        "unsupported_N": 13,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Object Integrity Flaws": {
+        "N": 2,
+        "supported_N": 2,
+        "unsupported_N": 0,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Reflection Inconsistency": {
+        "N": 7,
+        "supported_N": 0,
+        "unsupported_N": 7,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Shadow Inconsistency": {
+        "N": 29,
+        "supported_N": 2,
+        "unsupported_N": 27,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Spatial & Contact Incoherence": {
+        "N": 10,
+        "supported_N": 2,
+        "unsupported_N": 8,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unnatural Body or Head Movement": {
+        "N": 1,
+        "supported_N": 0,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unnatural Expressions": {
+        "N": 3,
+        "supported_N": 2,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unnatural Gaze or Blinking": {
+        "N": 1,
+        "supported_N": 0,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unnatural Prosody": {
+        "N": 1,
+        "supported_N": 0,
+        "unsupported_N": 1,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unnatural Texture": {
+        "N": 43,
+        "supported_N": 43,
+        "unsupported_N": 0,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      },
+      "Unrealistic Background": {
+        "N": 21,
+        "supported_N": 13,
+        "unsupported_N": 8,
+        "score": {
+          "estimate": 0.5384615384615384,
+          "ci95": [
+            0.30108187134502923,
+            0.71875
+          ],
+          "valid_replicates": 1998,
+          "replicates": 2000,
+          "groups_N": 177,
+          "represented_groups_N": 20,
+          "seed": 42
+        },
+        "q_orig": {
+          "estimate": 0.4807692307692308,
+          "ci95": [
+            0.125,
+            0.9700441176470588
+          ],
+          "valid_replicates": 1998,
+          "replicates": 2000,
+          "groups_N": 177,
+          "represented_groups_N": 20,
+          "seed": 42
+        },
+        "paired_difference": {
+          "estimate": 0.057692307692307654,
+          "ci95": [
+            -0.4666348357524828,
+            0.47148809523809526
+          ],
+          "valid_replicates": 1998,
+          "replicates": 2000,
+          "groups_N": 177,
+          "represented_groups_N": 20,
+          "seed": 42
+        }
+      },
+      "Unrecognizable Text": {
+        "N": 5,
+        "supported_N": 1,
+        "unsupported_N": 4,
+        "reason": "requires >=5 supported and >=5 unsupported"
+      }
+    }
+  },
+  "failures": {
+    "X1": {
+      "overall": {
+        "images_N": 200,
+        "failed_images_N": 1,
+        "image_failure_rate": 0.005,
+        "claims_N": 303,
+        "failed_claims_N": 0,
+        "claim_failure_rate": 0.0,
+        "reasons": {
+          "valid_claims": 31,
+          "valid_zero_claim": 168,
+          "invalid_mapping": 1
+        }
+      },
+      "by_task": {
+        "img_editing": {
+          "images_N": 35,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 50,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_claims": 6,
+            "valid_zero_claim": 29
+          }
+        },
+        "img_face_swapping": {
+          "images_N": 55,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 40,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_zero_claim": 47,
+            "valid_claims": 8
+          }
+        },
+        "img_facial_attribute": {
+          "images_N": 48,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 41,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_zero_claim": 43,
+            "valid_claims": 5
+          }
+        },
+        "img_generation": {
+          "images_N": 30,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 86,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_zero_claim": 22,
+            "valid_claims": 8
+          }
+        },
+        "img_id_preserving_generation": {
+          "images_N": 32,
+          "failed_images_N": 1,
+          "image_failure_rate": 0.03125,
+          "claims_N": 86,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_claims": 4,
+            "valid_zero_claim": 27,
+            "invalid_mapping": 1
+          }
+        }
+      }
+    },
+    "X2": {
+      "overall": {
+        "images_N": 200,
+        "failed_images_N": 4,
+        "image_failure_rate": 0.02,
+        "claims_N": 303,
+        "failed_claims_N": 24,
+        "claim_failure_rate": 0.07920792079207921,
+        "reasons": {
+          "valid_claims": 81,
+          "valid_zero_claim": 115,
+          "invalid_mapping": 4
+        }
+      },
+      "by_task": {
+        "img_editing": {
+          "images_N": 35,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 50,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_claims": 12,
+            "valid_zero_claim": 23
+          }
+        },
+        "img_face_swapping": {
+          "images_N": 55,
+          "failed_images_N": 0,
+          "image_failure_rate": 0.0,
+          "claims_N": 40,
+          "failed_claims_N": 0,
+          "claim_failure_rate": 0.0,
+          "reasons": {
+            "valid_claims": 20,
+            "valid_zero_claim": 35
+          }
+        },
+        "img_facial_attribute": {
+          "images_N": 48,
+          "failed_images_N": 1,
+          "image_failure_rate": 0.020833333333333332,
+          "claims_N": 41,
+          "failed_claims_N": 5,
+          "claim_failure_rate": 0.12195121951219512,
+          "reasons": {
+            "invalid_mapping": 1,
+            "valid_claims": 17,
+            "valid_zero_claim": 30
+          }
+        },
+        "img_generation": {
+          "images_N": 30,
+          "failed_images_N": 1,
+          "image_failure_rate": 0.03333333333333333,
+          "claims_N": 86,
+          "failed_claims_N": 8,
+          "claim_failure_rate": 0.09302325581395349,
+          "reasons": {
+            "valid_claims": 16,
+            "valid_zero_claim": 13,
+            "invalid_mapping": 1
+          }
+        },
+        "img_id_preserving_generation": {
+          "images_N": 32,
+          "failed_images_N": 2,
+          "image_failure_rate": 0.0625,
+          "claims_N": 86,
+          "failed_claims_N": 11,
+          "claim_failure_rate": 0.12790697674418605,
+          "reasons": {
+            "valid_claims": 16,
+            "valid_zero_claim": 14,
+            "invalid_mapping": 2
+          }
+        }
+      }
+    },
+    "operational_failure": false
+  },
+  "baseline_R5": {
+    "Cover": 0.19175084175084176,
+    "CHAIR": 0.8096921596921597,
+    "F0.5": 0.18065329276579548
+  },
+  "policies": [
+    {
+      "policy": {
+        "family": "keep_all"
+      },
+      "missing": "retain_all_if_either_missing",
+      "Cover": 0.19175084175084176,
+      "CHAIR": 0.8096921596921597,
+      "F0.5": 0.18065329276579548,
+      "deleted_N": 0,
+      "delta_Cover": 0.0,
+      "feasible": true
+    },
+    {
+      "policy": {
+        "family": "external_agree",
+        "m": 1
+      },
+      "missing": "retain_all_if_either_missing",
+      "Cover": 0.08155363155363156,
+      "CHAIR": 0.7852332852332853,
+      "F0.5": 0.14401633689760876,
+      "deleted_N": 196,
+      "delta_Cover": -0.1101972101972102,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "external_agree",
+        "m": 2
+      },
+      "missing": "retain_all_if_either_missing",
+      "Cover": 0.010533910533910534,
+      "CHAIR": 0.9754689754689755,
+      "F0.5": 0.017320007516085947,
+      "deleted_N": 266,
+      "delta_Cover": -0.18121693121693122,
+      "feasible": false
+    }
+  ],
+  "selected": {
+    "policy": {
+      "family": "keep_all"
+    },
+    "missing": "retain_all_if_either_missing",
+    "Cover": 0.19175084175084176,
+    "CHAIR": 0.8096921596921597,
+    "F0.5": 0.18065329276579548,
+    "deleted_N": 0,
+    "delta_Cover": 0.0,
+    "feasible": true
+  },
+  "q_orig_grid": [
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": null
+      },
+      "Cover": 0.19175084175084176,
+      "CHAIR": 0.8096921596921597,
+      "F0.5": 0.18065329276579548,
+      "delta_Cover": 0.0,
+      "deleted_N": 0,
+      "scoring_deleted_N": 0,
+      "scored_N": 99,
+      "feasible": true
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.0
+      },
+      "Cover": 0.19175084175084176,
+      "CHAIR": 0.8096921596921597,
+      "F0.5": 0.18065329276579548,
+      "delta_Cover": 0.0,
+      "deleted_N": 0,
+      "scoring_deleted_N": 0,
+      "scored_N": 99,
+      "feasible": true
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.05
+      },
+      "Cover": 0.1511343594676928,
+      "CHAIR": 0.8193963443963445,
+      "F0.5": 0.1616413186996752,
+      "delta_Cover": -0.04061648228314896,
+      "deleted_N": 57,
+      "scoring_deleted_N": 53,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.1
+      },
+      "Cover": 0.1511343594676928,
+      "CHAIR": 0.816029341029341,
+      "F0.5": 0.1638182215499539,
+      "delta_Cover": -0.04061648228314896,
+      "deleted_N": 62,
+      "scoring_deleted_N": 56,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.15
+      },
+      "Cover": 0.14294131794131792,
+      "CHAIR": 0.8141895141895142,
+      "F0.5": 0.16350402020648452,
+      "delta_Cover": -0.04880952380952383,
+      "deleted_N": 70,
+      "scoring_deleted_N": 64,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.2
+      },
+      "Cover": 0.14294131794131792,
+      "CHAIR": 0.8125060125060125,
+      "F0.5": 0.16430568767481868,
+      "delta_Cover": -0.04880952380952383,
+      "deleted_N": 73,
+      "scoring_deleted_N": 66,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.25
+      },
+      "Cover": 0.14149831649831648,
+      "CHAIR": 0.8084656084656084,
+      "F0.5": 0.16578285598157316,
+      "delta_Cover": -0.05025252525252527,
+      "deleted_N": 75,
+      "scoring_deleted_N": 68,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.3
+      },
+      "Cover": 0.14149831649831648,
+      "CHAIR": 0.8076238576238576,
+      "F0.5": 0.1662451447733814,
+      "delta_Cover": -0.05025252525252527,
+      "deleted_N": 77,
+      "scoring_deleted_N": 69,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.35
+      },
+      "Cover": 0.14149831649831648,
+      "CHAIR": 0.8076238576238576,
+      "F0.5": 0.1662451447733814,
+      "delta_Cover": -0.05025252525252527,
+      "deleted_N": 80,
+      "scoring_deleted_N": 69,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.4
+      },
+      "Cover": 0.13500481000481,
+      "CHAIR": 0.8077922077922078,
+      "F0.5": 0.1643607346764109,
+      "delta_Cover": -0.056746031746031766,
+      "deleted_N": 86,
+      "scoring_deleted_N": 75,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.45
+      },
+      "Cover": 0.13298460798460798,
+      "CHAIR": 0.8061087061087061,
+      "F0.5": 0.16283285079558588,
+      "delta_Cover": -0.05876623376623377,
+      "deleted_N": 89,
+      "scoring_deleted_N": 78,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.5
+      },
+      "Cover": 0.13298460798460798,
+      "CHAIR": 0.8061087061087061,
+      "F0.5": 0.16283285079558588,
+      "delta_Cover": -0.05876623376623377,
+      "deleted_N": 89,
+      "scoring_deleted_N": 78,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.55
+      },
+      "Cover": 0.13045935545935544,
+      "CHAIR": 0.808970658970659,
+      "F0.5": 0.16013857393082845,
+      "delta_Cover": -0.06129148629148631,
+      "deleted_N": 93,
+      "scoring_deleted_N": 81,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.6
+      },
+      "Cover": 0.12944925444925445,
+      "CHAIR": 0.8093073593073593,
+      "F0.5": 0.15944536735526893,
+      "delta_Cover": -0.0623015873015873,
+      "deleted_N": 96,
+      "scoring_deleted_N": 83,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.65
+      },
+      "Cover": 0.12944925444925445,
+      "CHAIR": 0.8077441077441078,
+      "F0.5": 0.16064454244343535,
+      "delta_Cover": -0.0623015873015873,
+      "deleted_N": 98,
+      "scoring_deleted_N": 85,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.7
+      },
+      "Cover": 0.12598605098605098,
+      "CHAIR": 0.805050505050505,
+      "F0.5": 0.1612499442938853,
+      "delta_Cover": -0.06576479076479078,
+      "deleted_N": 104,
+      "scoring_deleted_N": 89,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.75
+      },
+      "Cover": 0.12454304954304954,
+      "CHAIR": 0.8021885521885522,
+      "F0.5": 0.16148709571034903,
+      "delta_Cover": -0.06720779220779222,
+      "deleted_N": 108,
+      "scoring_deleted_N": 93,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.8
+      },
+      "Cover": 0.12117604617604617,
+      "CHAIR": 0.7936026936026936,
+      "F0.5": 0.1647384965940155,
+      "delta_Cover": -0.07057479557479558,
+      "deleted_N": 113,
+      "scoring_deleted_N": 98,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.85
+      },
+      "Cover": 0.12117604617604617,
+      "CHAIR": 0.7925925925925926,
+      "F0.5": 0.16557444225754736,
+      "delta_Cover": -0.07057479557479558,
+      "deleted_N": 114,
+      "scoring_deleted_N": 99,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.9
+      },
+      "Cover": 0.11267837101170435,
+      "CHAIR": 0.7993265993265993,
+      "F0.5": 0.15472415276948698,
+      "delta_Cover": -0.07907247073913741,
+      "deleted_N": 127,
+      "scoring_deleted_N": 111,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 0.95
+      },
+      "Cover": 0.10382796216129549,
+      "CHAIR": 0.7961279461279461,
+      "F0.5": 0.15224928255139505,
+      "delta_Cover": -0.08792287958954627,
+      "deleted_N": 143,
+      "scoring_deleted_N": 123,
+      "scored_N": 99,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "q_orig",
+        "tau": 1.0
+      },
+      "Cover": 0.0,
+      "CHAIR": 1.0,
+      "F0.5": 0.0,
+      "delta_Cover": -0.19175084175084176,
+      "deleted_N": 286,
+      "scoring_deleted_N": 243,
+      "scored_N": 99,
+      "feasible": false
+    }
+  ],
+  "random_matched": {
+    "seeds": [
+      {
+        "seed": 0,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 1,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 2,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 3,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 4,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 5,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 6,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 7,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 8,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 9,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 10,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 11,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 12,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 13,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 14,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 15,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 16,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 17,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 18,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 19,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 20,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 21,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 22,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 23,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 24,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 25,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 26,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 27,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 28,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 29,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 30,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 31,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 32,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 33,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 34,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 35,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 36,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 37,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 38,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 39,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 40,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 41,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 42,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 43,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 44,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 45,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 46,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 47,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 48,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 49,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 50,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 51,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 52,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 53,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 54,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 55,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 56,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 57,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 58,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 59,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 60,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 61,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 62,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 63,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 64,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 65,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 66,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 67,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 68,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 69,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 70,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 71,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 72,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 73,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 74,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 75,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 76,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 77,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 78,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 79,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 80,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 81,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 82,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 83,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 84,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 85,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 86,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 87,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 88,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 89,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 90,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 91,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 92,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 93,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 94,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 95,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 96,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 97,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 98,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      },
+      {
+        "seed": 99,
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548
+      }
+    ],
+    "summary": {
+      "Cover": {
+        "mean": 0.19175084175084176,
+        "randomization_range": [
+          0.19175084175084176,
+          0.19175084175084176
+        ]
+      },
+      "CHAIR": {
+        "mean": 0.8096921596921597,
+        "randomization_range": [
+          0.8096921596921597,
+          0.8096921596921597
+        ]
+      },
+      "F0.5": {
+        "mean": 0.18065329276579548,
+        "randomization_range": [
+          0.18065329276579548,
+          0.18065329276579548
+        ]
+      }
+    },
+    "interpretation": "randomization range, not bootstrap CI"
+  },
+  "gate": {
+    "passed": false,
+    "verdict": "insufficient evidence under this protocol",
+    "reasons": [
+      "train AUROC(A_eff) < 0.65 or undefined",
+      "no nontrivial feasible M4 policy strictly improves baseline CHAIR",
+      "M4 CHAIR is not lower than best feasible q_orig",
+      "M4 CHAIR is not below per-sample-matched random mean"
+    ]
+  },
+  "best_F05_descriptive": {
+    "policy": {
+      "family": "keep_all"
+    },
+    "missing": "retain_all_if_either_missing",
+    "Cover": 0.19175084175084176,
+    "CHAIR": 0.8096921596921597,
+    "F0.5": 0.18065329276579548,
+    "deleted_N": 0,
+    "delta_Cover": 0.0,
+    "feasible": true
+  },
+  "sensitivities": {
+    "disagree": [
+      {
+        "policy": {
+          "family": "keep_all"
+        },
+        "missing": "disagree",
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548,
+        "deleted_N": 0,
+        "delta_Cover": 0.0,
+        "feasible": true
+      },
+      {
+        "policy": {
+          "family": "external_agree",
+          "m": 1
+        },
+        "missing": "disagree",
+        "Cover": 0.0765031265031265,
+        "CHAIR": 0.7895622895622896,
+        "F0.5": 0.139560008911869,
+        "deleted_N": 204,
+        "delta_Cover": -0.11524771524771525,
+        "feasible": false
+      },
+      {
+        "policy": {
+          "family": "external_agree",
+          "m": 2
+        },
+        "missing": "disagree",
+        "Cover": 0.005483405483405483,
+        "CHAIR": 0.9797979797979798,
+        "F0.5": 0.012863679530346197,
+        "deleted_N": 277,
+        "delta_Cover": -0.18626743626743628,
+        "feasible": false
+      }
+    ],
+    "agree": [
+      {
+        "policy": {
+          "family": "keep_all"
+        },
+        "missing": "agree",
+        "Cover": 0.19175084175084176,
+        "CHAIR": 0.8096921596921597,
+        "F0.5": 0.18065329276579548,
+        "deleted_N": 0,
+        "delta_Cover": 0.0,
+        "feasible": true
+      },
+      {
+        "policy": {
+          "family": "external_agree",
+          "m": 1
+        },
+        "missing": "agree",
+        "Cover": 0.08155363155363156,
+        "CHAIR": 0.7852332852332853,
+        "F0.5": 0.14401633689760876,
+        "deleted_N": 196,
+        "delta_Cover": -0.1101972101972102,
+        "feasible": false
+      },
+      {
+        "policy": {
+          "family": "external_agree",
+          "m": 2
+        },
+        "missing": "agree",
+        "Cover": 0.005483405483405483,
+        "CHAIR": 0.9797979797979798,
+        "F0.5": 0.012863679530346197,
+        "deleted_N": 274,
+        "delta_Cover": -0.18626743626743628,
+        "feasible": false
+      }
+    ]
+  },
+  "single_model_ablations": [
+    {
+      "policy": {
+        "family": "single_model",
+        "model": "X1"
+      },
+      "missing": "retain_all_if_either_missing",
+      "Cover": 0.01948051948051948,
+      "CHAIR": 0.9687349687349688,
+      "F0.5": 0.023788894898302198,
+      "deleted_N": 249,
+      "delta_Cover": -0.17227032227032227,
+      "feasible": false
+    },
+    {
+      "policy": {
+        "family": "single_model",
+        "model": "X2"
+      },
+      "missing": "retain_all_if_either_missing",
+      "Cover": 0.0726070226070226,
+      "CHAIR": 0.7683982683982684,
+      "F0.5": 0.14587811250409094,
+      "deleted_N": 213,
+      "delta_Cover": -0.11914381914381915,
+      "feasible": false
+    }
+  ],
+  "category_reference": {
+    "policy": {
+      "family": "category",
+      "rho": 0.4
+    },
+    "Cover": 0.1758738175404842,
+    "CHAIR": 0.6447811447811448,
+    "F0.5": 0.2704433338717355,
+    "delta_Cover": -0.015877024210357554,
+    "deleted_N": 164,
+    "scoring_deleted_N": 131,
+    "scored_N": 99,
+    "feasible": true
+  },
+  "category_matched_retention": {
+    "Cover": 0.19175084175084176,
+    "CHAIR": 0.8096921596921597,
+    "F0.5": 0.18065329276579548,
+    "rule": "per-image top frozen train precision; unknown first, alphabetical ties; no fitting"
+  },
+  "permutation": {
+    "ran": true,
+    "seed": 42,
+    "replicates": 200,
+    "values": [
+      {
+        "permutation": 0,
+        "AUROC": 0.569239774135794,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 1,
+        "AUROC": 0.5601845475829775,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 2,
+        "AUROC": 0.5585663131800027,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 3,
+        "AUROC": 0.5339484919432586,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 4,
+        "AUROC": 0.534774824404352,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 5,
+        "AUROC": 0.5078501583803884,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 6,
+        "AUROC": 0.5171463985676904,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 7,
+        "AUROC": 0.5409034568241289,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 8,
+        "AUROC": 0.5836661616857182,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 9,
+        "AUROC": 0.5344305192122297,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 10,
+        "AUROC": 0.5314350640407657,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 11,
+        "AUROC": 0.527888720561906,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 12,
+        "AUROC": 0.5619749345820135,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 13,
+        "AUROC": 0.5420052334389203,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 14,
+        "AUROC": 0.5308497452141578,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 15,
+        "AUROC": 0.584974521415783,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 16,
+        "AUROC": 0.5873846577606391,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 17,
+        "AUROC": 0.5367029334802369,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 18,
+        "AUROC": 0.5323646880594959,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 19,
+        "AUROC": 0.5402837074783088,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 20,
+        "AUROC": 0.5656245696185098,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 21,
+        "AUROC": 0.541970802919708,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 22,
+        "AUROC": 0.5418330808428591,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 23,
+        "AUROC": 0.5505440022035533,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 24,
+        "AUROC": 0.5631800027544416,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 25,
+        "AUROC": 0.5486158931276683,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 26,
+        "AUROC": 0.5501308359730065,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 27,
+        "AUROC": 0.5400771243630353,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 28,
+        "AUROC": 0.5329500068861038,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 29,
+        "AUROC": 0.5218978102189781,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 30,
+        "AUROC": 0.551852361933618,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 31,
+        "AUROC": 0.5430381490152871,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 32,
+        "AUROC": 0.5545379424321719,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 33,
+        "AUROC": 0.5275099848505715,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 34,
+        "AUROC": 0.5320892439057981,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 35,
+        "AUROC": 0.5474452554744526,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 36,
+        "AUROC": 0.5497865307808841,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 37,
+        "AUROC": 0.5693086351742185,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 38,
+        "AUROC": 0.5353601432309599,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 39,
+        "AUROC": 0.5308497452141578,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 40,
+        "AUROC": 0.5488913372813662,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 41,
+        "AUROC": 0.5668640683101501,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 42,
+        "AUROC": 0.5382178763255749,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 43,
+        "AUROC": 0.4972455584630216,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 44,
+        "AUROC": 0.5373915438644815,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 45,
+        "AUROC": 0.5093995317449387,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 46,
+        "AUROC": 0.5097094064178488,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 47,
+        "AUROC": 0.5724418124225313,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 48,
+        "AUROC": 0.5546068034705963,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 49,
+        "AUROC": 0.5694463572510673,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 50,
+        "AUROC": 0.5550199697011431,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 51,
+        "AUROC": 0.5230340173529817,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 52,
+        "AUROC": 0.5490290593582151,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 53,
+        "AUROC": 0.5465844924941468,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 54,
+        "AUROC": 0.5397328191709131,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 55,
+        "AUROC": 0.5650048202726897,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 56,
+        "AUROC": 0.5017215259606115,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 57,
+        "AUROC": 0.5806018454758298,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 58,
+        "AUROC": 0.5595992287563697,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 59,
+        "AUROC": 0.4940435201762843,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 60,
+        "AUROC": 0.5423495386310425,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 61,
+        "AUROC": 0.5732681448836249,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 62,
+        "AUROC": 0.5443809392645641,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 63,
+        "AUROC": 0.5040283707478309,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 64,
+        "AUROC": 0.5427627048615893,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 65,
+        "AUROC": 0.543761189918744,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 66,
+        "AUROC": 0.5755749896708442,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 67,
+        "AUROC": 0.5513703346646467,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 68,
+        "AUROC": 0.5598402423908553,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 69,
+        "AUROC": 0.5364619198457513,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 70,
+        "AUROC": 0.5897603635862829,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 71,
+        "AUROC": 0.5778818344580636,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 72,
+        "AUROC": 0.565039250791902,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 73,
+        "AUROC": 0.5603222696598265,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 74,
+        "AUROC": 0.5586696047376395,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 75,
+        "AUROC": 0.5378047100950283,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 76,
+        "AUROC": 0.5402837074783088,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 77,
+        "AUROC": 0.5337074783087729,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 78,
+        "AUROC": 0.5530229995868338,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 79,
+        "AUROC": 0.5318137997521003,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 80,
+        "AUROC": 0.511086627186338,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 81,
+        "AUROC": 0.5330532984437405,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 82,
+        "AUROC": 0.5876601019143368,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 83,
+        "AUROC": 0.5459303126291144,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 84,
+        "AUROC": 0.5399394022861864,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 85,
+        "AUROC": 0.5613207547169812,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 86,
+        "AUROC": 0.5725106734609557,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 87,
+        "AUROC": 0.5150117063765322,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 88,
+        "AUROC": 0.5509571684341,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 89,
+        "AUROC": 0.5391475003443051,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 90,
+        "AUROC": 0.5561561768351466,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 91,
+        "AUROC": 0.5332943120782261,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 92,
+        "AUROC": 0.5042349538631042,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 93,
+        "AUROC": 0.5228618647569205,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 94,
+        "AUROC": 0.5082288940917229,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 95,
+        "AUROC": 0.5581875774686682,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 96,
+        "AUROC": 0.5463779093788734,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 97,
+        "AUROC": 0.5341206445393196,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 98,
+        "AUROC": 0.5250654179865032,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 99,
+        "AUROC": 0.5590827709681861,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 100,
+        "AUROC": 0.5349125464812009,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 101,
+        "AUROC": 0.5337419088279851,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 102,
+        "AUROC": 0.5161134829913235,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 103,
+        "AUROC": 0.5618027819859523,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 104,
+        "AUROC": 0.5495799476656108,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 105,
+        "AUROC": 0.5239636413717119,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 106,
+        "AUROC": 0.5834940090896571,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 107,
+        "AUROC": 0.5359110315383556,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 108,
+        "AUROC": 0.5410756094201901,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 109,
+        "AUROC": 0.5499931138961576,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 110,
+        "AUROC": 0.5924115135656246,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 111,
+        "AUROC": 0.5410411789009778,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 112,
+        "AUROC": 0.5483404489739705,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 113,
+        "AUROC": 0.5445875223798375,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 114,
+        "AUROC": 0.5520245145296792,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 115,
+        "AUROC": 0.5086764908414819,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 116,
+        "AUROC": 0.5036840655557085,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 117,
+        "AUROC": 0.5087453518799063,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 118,
+        "AUROC": 0.529679107560942,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 119,
+        "AUROC": 0.5643850709268696,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 120,
+        "AUROC": 0.5241702244869852,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 121,
+        "AUROC": 0.5480305743010605,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 122,
+        "AUROC": 0.5159068998760501,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 123,
+        "AUROC": 0.5107423219942157,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 124,
+        "AUROC": 0.5937198732956893,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 125,
+        "AUROC": 0.5206583115273379,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 126,
+        "AUROC": 0.5772620851122435,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 127,
+        "AUROC": 0.5402837074783088,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 128,
+        "AUROC": 0.547961713262636,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 129,
+        "AUROC": 0.5468255061286325,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 130,
+        "AUROC": 0.5579465638341826,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 131,
+        "AUROC": 0.5501652664922188,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 132,
+        "AUROC": 0.5182137446632695,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 133,
+        "AUROC": 0.5509571684341,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 134,
+        "AUROC": 0.5848367993389341,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 135,
+        "AUROC": 0.5588417573337006,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 136,
+        "AUROC": 0.5418675113620713,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 137,
+        "AUROC": 0.5159413303952624,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 138,
+        "AUROC": 0.535222421154111,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 139,
+        "AUROC": 0.5562938989119955,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 140,
+        "AUROC": 0.5600123949869164,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 141,
+        "AUROC": 0.5669673598677868,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 142,
+        "AUROC": 0.5300234127530643,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 143,
+        "AUROC": 0.5496832392232475,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 144,
+        "AUROC": 0.4910480650048203,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 145,
+        "AUROC": 0.5734058669604738,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 146,
+        "AUROC": 0.5241702244869852,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 147,
+        "AUROC": 0.5244112381214708,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 148,
+        "AUROC": 0.5439333425148051,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 149,
+        "AUROC": 0.5235504751411652,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 150,
+        "AUROC": 0.5429692879768627,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 151,
+        "AUROC": 0.5330532984437405,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 152,
+        "AUROC": 0.5685855942707616,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 153,
+        "AUROC": 0.5479961437818482,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 154,
+        "AUROC": 0.5323302575402837,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 155,
+        "AUROC": 0.5576366891612725,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 156,
+        "AUROC": 0.5378047100950283,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 157,
+        "AUROC": 0.542556121746316,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 158,
+        "AUROC": 0.5303332874259744,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 159,
+        "AUROC": 0.5647293761189919,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 160,
+        "AUROC": 0.5439333425148051,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 161,
+        "AUROC": 0.5444153697837764,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 162,
+        "AUROC": 0.5555019969701143,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 163,
+        "AUROC": 0.5329500068861038,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 164,
+        "AUROC": 0.5698939540008263,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 165,
+        "AUROC": 0.5625258228894092,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 166,
+        "AUROC": 0.5536427489326539,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 167,
+        "AUROC": 0.5673460955791213,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 168,
+        "AUROC": 0.5494077950695496,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 169,
+        "AUROC": 0.513496763531194,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 170,
+        "AUROC": 0.5487536152045173,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 171,
+        "AUROC": 0.565349125464812,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 172,
+        "AUROC": 0.5215879355460681,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 173,
+        "AUROC": 0.5482027268971216,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 174,
+        "AUROC": 0.5281641647156039,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 175,
+        "AUROC": 0.5117408070513704,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 176,
+        "AUROC": 0.5082288940917229,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 177,
+        "AUROC": 0.5432791626497727,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 178,
+        "AUROC": 0.5509571684341,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 179,
+        "AUROC": 0.5223109764495248,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 180,
+        "AUROC": 0.5285084699077263,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 181,
+        "AUROC": 0.5526786943947115,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 182,
+        "AUROC": 0.5240669329293486,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 183,
+        "AUROC": 0.5767800578432722,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 184,
+        "AUROC": 0.5928935408345958,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 185,
+        "AUROC": 0.5208648946426112,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 186,
+        "AUROC": 0.5397672496901254,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 187,
+        "AUROC": 0.5123261258779782,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 188,
+        "AUROC": 0.5478584217049993,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 189,
+        "AUROC": 0.5353601432309599,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 190,
+        "AUROC": 0.5694807877702796,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 191,
+        "AUROC": 0.5756094201900565,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 192,
+        "AUROC": 0.5396639581324887,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 193,
+        "AUROC": 0.5368406555570858,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 194,
+        "AUROC": 0.5603222696598265,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 195,
+        "AUROC": 0.5323646880594959,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 196,
+        "AUROC": 0.5559840242390856,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 197,
+        "AUROC": 0.5809117201487398,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 198,
+        "AUROC": 0.5209337556810356,
+        "CHAIR": 0.8096921596921597
+      },
+      {
+        "permutation": 199,
+        "AUROC": 0.5728549786530781,
+        "CHAIR": 0.8096921596921597
+      }
+    ],
+    "AUROC_p95": 0.5810408345957856,
+    "image_specific": false,
+    "sampling": "seeded randomized perfect matchings; not uniform over all feasible permutations",
+    "policy": {
+      "family": "keep_all"
+    },
+    "reselection": false
+  },
+  "descriptives": {
+    "standalone": {
+      "X1": {
+        "population_N": 200,
+        "valid_evidence_N": 199,
+        "Acc": 0.485,
+        "verdicts": {
+          "Likely Manipulated": 12,
+          "Likely Authentic": 188
+        },
+        "valid_zero_claim_rate": 0.8442211055276382,
+        "claim_count": 66,
+        "valid_fake_metrics": {
+          "Cover": 0.02284285293994032,
+          "CHAIR": 0.9716828478964401,
+          "Hal": 0.9902912621359223,
+          "F0.5": 0.022663870580565317
+        },
+        "per_category": {
+          "Blurriness": {
+            "claims_N": 17,
+            "frequency": 0.08542713567839195,
+            "precision_N": 5,
+            "supported_N": 5,
+            "precision": 1.0
+          },
+          "Blockiness": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Noise": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Banding": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Color Inconsistency": {
+            "claims_N": 2,
+            "frequency": 0.010050251256281407,
+            "precision_N": 1,
+            "supported_N": 1,
+            "precision": 1.0
+          },
+          "Blending Artifacts": {
+            "claims_N": 5,
+            "frequency": 0.02512562814070352,
+            "precision_N": 4,
+            "supported_N": 2,
+            "precision": 0.5
+          },
+          "Lighting Inconsistency": {
+            "claims_N": 10,
+            "frequency": 0.05025125628140704,
+            "precision_N": 5,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Unnatural Texture": {
+            "claims_N": 8,
+            "frequency": 0.04020100502512563,
+            "precision_N": 4,
+            "supported_N": 4,
+            "precision": 1.0
+          },
+          "Temporal Artifacts": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Flicker": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Clipping": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Hiss": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Buzz": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Pops": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Reflection Inconsistency": {
+            "claims_N": 2,
+            "frequency": 0.010050251256281407,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Shadow Inconsistency": {
+            "claims_N": 14,
+            "frequency": 0.07035175879396985,
+            "precision_N": 9,
+            "supported_N": 2,
+            "precision": 0.2222222222222222
+          },
+          "Spatial & Contact Incoherence": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unrealistic Background": {
+            "claims_N": 4,
+            "frequency": 0.020100502512562814,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Anatomical Inconsistency": {
+            "claims_N": 1,
+            "frequency": 0.005025125628140704,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unnatural Expressions": {
+            "claims_N": 2,
+            "frequency": 0.010050251256281407,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unnatural Gaze or Blinking": {
+            "claims_N": 1,
+            "frequency": 0.005025125628140704,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unnatural Body or Head Movement": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Object Integrity Flaws": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unrecognizable Text": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Unnatural Prosody": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Audio-Visual Desynchronization": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Emotional Contradiction": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          }
+        },
+        "official_metrics": "Run unmodified converter/cal_score; valid-only descriptive metrics above are separately labelled."
+      },
+      "X2": {
+        "population_N": 200,
+        "valid_evidence_N": 196,
+        "Acc": 0.305,
+        "verdicts": {
+          "None": 108,
+          "Likely Authentic": 80,
+          "Likely Manipulated": 12
+        },
+        "valid_zero_claim_rate": 0.5867346938775511,
+        "claim_count": 190,
+        "valid_fake_metrics": {
+          "Cover": 0.1362420634920635,
+          "CHAIR": 0.6549166666666667,
+          "Hal": 0.79,
+          "F0.5": 0.23877256565352378
+        },
+        "per_category": {
+          "Blurriness": {
+            "claims_N": 14,
+            "frequency": 0.07142857142857142,
+            "precision_N": 5,
+            "supported_N": 5,
+            "precision": 1.0
+          },
+          "Blockiness": {
+            "claims_N": 1,
+            "frequency": 0.00510204081632653,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Noise": {
+            "claims_N": 2,
+            "frequency": 0.01020408163265306,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Banding": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Color Inconsistency": {
+            "claims_N": 5,
+            "frequency": 0.025510204081632654,
+            "precision_N": 3,
+            "supported_N": 2,
+            "precision": 0.6666666666666666
+          },
+          "Blending Artifacts": {
+            "claims_N": 41,
+            "frequency": 0.20918367346938777,
+            "precision_N": 34,
+            "supported_N": 10,
+            "precision": 0.29411764705882354
+          },
+          "Lighting Inconsistency": {
+            "claims_N": 23,
+            "frequency": 0.11734693877551021,
+            "precision_N": 18,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Unnatural Texture": {
+            "claims_N": 48,
+            "frequency": 0.24489795918367346,
+            "precision_N": 38,
+            "supported_N": 38,
+            "precision": 1.0
+          },
+          "Temporal Artifacts": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Flicker": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Clipping": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Hiss": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Buzz": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Pops": {
+            "claims_N": 0,
+            "frequency": 0.0,
+            "precision_N": 0,
+            "supported_N": 0,
+            "precision": null
+          },
+          "Reflection Inconsistency": {
+            "claims_N": 1,
+            "frequency": 0.00510204081632653,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Shadow Inconsistency": {
+            "claims_N": 11,
+            "frequency": 0.05612244897959184,
+            "precision_N": 9,
+            "supported_N": 1,
+            "precision": 0.1111111111111111
+          },
+          "Spatial & Contact Incoherence": {
+            "claims_N": 1,
+            "frequency": 0.00510204081632653,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Unrealistic Background": {
+            "claims_N": 11,
+            "frequency": 0.05612244897959184,
+            "precision_N": 10,
+            "supported_N": 4,
+            "precision": 0.4
+          },
+          "Anatomical Inconsistency": {
+            "claims_N": 7,
+            "frequency": 0.03571428571428571,
+            "precision_N": 6,
+            "supported_N": 5,
+            "precision": 0.8333333333333334
+          },
+          "Unnatural Expressions": {
+            "claims_N": 4,
+            "frequency": 0.02040816326530612,
+            "precision_N": 3,
+            "supported_N": 3,
+            "precision": 1.0
+          },
+          "Unnatural Gaze or Blinking": {
+            "claims_N": 3,
+            "frequency": 0.015306122448979591,
+            "precision_N": 2,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Unnatural Body or Head Movement": {
+            "claims_N": 2,
+            "frequency": 0.01020408163265306,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Object Integrity Flaws": {
+            "claims_N": 4,
+            "frequency": 0.02040816326530612,
+            "precision_N": 3,
+            "supported_N": 1,
+            "precision": 0.3333333333333333
+          },
+          "Unrecognizable Text": {
+            "claims_N": 6,
+            "frequency": 0.030612244897959183,
+            "precision_N": 6,
+            "supported_N": 1,
+            "precision": 0.16666666666666666
+          },
+          "Unnatural Prosody": {
+            "claims_N": 2,
+            "frequency": 0.01020408163265306,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Audio-Visual Desynchronization": {
+            "claims_N": 2,
+            "frequency": 0.01020408163265306,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          },
+          "Emotional Contradiction": {
+            "claims_N": 2,
+            "frequency": 0.01020408163265306,
+            "precision_N": 1,
+            "supported_N": 0,
+            "precision": 0.0
+          }
+        },
+        "official_metrics": "Run unmodified converter/cal_score; valid-only descriptive metrics above are separately labelled."
+      }
+    },
+    "pairwise_Jaccard": {
+      "Qwen/X1": {
+        "N": 195,
+        "mean": 0.5321611721611722,
+        "empty_empty": 1
+      },
+      "Qwen/X2": {
+        "N": 194,
+        "mean": 0.5052957781050564,
+        "empty_empty": 1
+      },
+      "X1/X2": {
+        "N": 195,
+        "mean": 0.5511111111111111,
+        "empty_empty": 1
+      }
+    },
+    "precision_by_raw_A": {
+      "0": {
+        "N": 162,
+        "supported_N": 61,
+        "precision": 0.3765432098765432
+      },
+      "1": {
+        "N": 66,
+        "supported_N": 39,
+        "precision": 0.5909090909090909
+      },
+      "2": {
+        "N": 8,
+        "supported_N": 3,
+        "precision": 0.375
+      },
+      "unavailable": {
+        "N": 7,
+        "supported_N": 3,
+        "precision": 0.42857142857142855
+      }
+    },
+    "retention_by_task": {
+      "img_editing": {
+        "N": 50,
+        "kept_N": 50,
+        "rate": 1
+      },
+      "img_face_swapping": {
+        "N": 40,
+        "kept_N": 40,
+        "rate": 1
+      },
+      "img_facial_attribute": {
+        "N": 41,
+        "kept_N": 41,
+        "rate": 1
+      },
+      "img_generation": {
+        "N": 86,
+        "kept_N": 86,
+        "rate": 1
+      },
+      "img_id_preserving_generation": {
+        "N": 86,
+        "kept_N": 86,
+        "rate": 1
+      }
+    },
+    "retention_by_category": {
+      "Blurriness": {
+        "N": 18,
+        "kept_N": 18,
+        "rate": 1
+      },
+      "Blockiness": {
+        "N": 1,
+        "kept_N": 1,
+        "rate": 1
+      },
+      "Noise": {
+        "N": 24,
+        "kept_N": 24,
+        "rate": 1
+      },
+      "Banding": {
+        "N": 1,
+        "kept_N": 1,
+        "rate": 1
+      },
+      "Color Inconsistency": {
+        "N": 5,
+        "kept_N": 5,
+        "rate": 1
+      },
+      "Blending Artifacts": {
+        "N": 28,
+        "kept_N": 28,
+        "rate": 1
+      },
+      "Lighting Inconsistency": {
+        "N": 46,
+        "kept_N": 46,
+        "rate": 1
+      },
+      "Unnatural Texture": {
+        "N": 49,
+        "kept_N": 49,
+        "rate": 1
+      },
+      "Temporal Artifacts": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Flicker": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Clipping": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Hiss": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Buzz": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Pops": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Reflection Inconsistency": {
+        "N": 9,
+        "kept_N": 9,
+        "rate": 1
+      },
+      "Shadow Inconsistency": {
+        "N": 40,
+        "kept_N": 40,
+        "rate": 1
+      },
+      "Spatial & Contact Incoherence": {
+        "N": 12,
+        "kept_N": 12,
+        "rate": 1
+      },
+      "Unrealistic Background": {
+        "N": 23,
+        "kept_N": 23,
+        "rate": 1
+      },
+      "Anatomical Inconsistency": {
+        "N": 28,
+        "kept_N": 28,
+        "rate": 1
+      },
+      "Unnatural Expressions": {
+        "N": 4,
+        "kept_N": 4,
+        "rate": 1
+      },
+      "Unnatural Gaze or Blinking": {
+        "N": 1,
+        "kept_N": 1,
+        "rate": 1
+      },
+      "Unnatural Body or Head Movement": {
+        "N": 2,
+        "kept_N": 2,
+        "rate": 1
+      },
+      "Object Integrity Flaws": {
+        "N": 4,
+        "kept_N": 4,
+        "rate": 1
+      },
+      "Unrecognizable Text": {
+        "N": 7,
+        "kept_N": 7,
+        "rate": 1
+      },
+      "Unnatural Prosody": {
+        "N": 1,
+        "kept_N": 1,
+        "rate": 1
+      },
+      "Audio-Visual Desynchronization": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      },
+      "Emotional Contradiction": {
+        "N": 0,
+        "kept_N": 0,
+        "rate": null
+      }
+    }
+  },
+  "disclosure": [
+    "External corroboration is a candidate GT-support signal; annotations may be incomplete.",
+    "Primary AUROC is effective retention score AUROC, not pure agreement discrimination.",
+    "InternVL3.5 shares a Qwen3 language backbone; MiMo is a different family.",
+    "Shared Qwen3-8B mapper can introduce correlated mapping errors; no blinded audit.",
+    "Exploratory reused val; q_orig comparator is train-only and omitted on val.",
+    "Single-model and missing-evidence sensitivities are descriptive and never selected."
+  ]
+}

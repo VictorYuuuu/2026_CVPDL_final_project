@@ -1,0 +1,20 @@
+{
+ "scope": "fake samples with GT artifacts and all 3 samples eligible",
+ "n_true": 111,
+ "n_hall": 164,
+ "auroc_votes": 0.5745165897604922,
+ "by_votes": {
+  "3": {
+   "gt_true": 67,
+   "hallucinated": 71
+  },
+  "2": {
+   "gt_true": 18,
+   "hallucinated": 47
+  },
+  "1": {
+   "gt_true": 26,
+   "hallucinated": 46
+  }
+ }
+}

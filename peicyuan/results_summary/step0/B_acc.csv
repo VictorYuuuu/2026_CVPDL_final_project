@@ -1,0 +1,16 @@
+file,path,n_records,n_evaluated,n_skipped,n_correct,accuracy
+img_editing.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/img_editing.json,31,31,0,23,0.7419354838709677
+img_face_swapping.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/img_face_swapping.json,53,53,0,33,0.6226415094339622
+img_facial_attribute.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/img_facial_attribute.json,45,45,0,32,0.7111111111111111
+img_generation.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/img_generation.json,38,38,0,34,0.8947368421052632
+img_id_preserving_generation.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/img_id_preserving_generation.json,34,34,0,30,0.8823529411764706
+vid_editing.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_editing.json,11,11,0,6,0.5454545454545454
+vid_face_reenactment.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_face_reenactment.json,36,36,0,19,0.5277777777777778
+vid_face_swapping.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_face_swapping.json,36,36,0,19,0.5277777777777778
+vid_full-body_puppetry.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_full-body_puppetry.json,20,20,0,11,0.55
+vid_human_img2video.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_human_img2video.json,35,35,0,16,0.45714285714285713
+vid_human_scene_generation.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_human_scene_generation.json,28,28,0,18,0.6428571428571429
+vid_id_preserving_generation.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_id_preserving_generation.json,34,34,0,26,0.7647058823529411
+vid_lip-syncing.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_lip-syncing.json,47,47,0,23,0.48936170212765956
+vid_talking_head_synthesis.json,/home/peicyuan/cvpdl/final/runs/full/B/main/models/Qwen3-VL-8B-Instruct/vid_talking_head_synthesis.json,41,41,0,17,0.4146341463414634
+__OVERALL__,,489,489,0,307,0.6278118609406953

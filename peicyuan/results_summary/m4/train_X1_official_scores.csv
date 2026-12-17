@@ -1,0 +1,2 @@
+modality,benchmark_task,model,gt_artifacts,matched_artifacts,macro_cover,micro_cover,macro_chair,hal_rate,macro_f_beta,processed_samples
+image,typeb_oeq,InternVL3_5-8B,542,14,0.022842852939940317,0.025830258302583026,0.9716828478964401,0.9902912621359223,0.022663870580565317,103

@@ -1,0 +1,142 @@
+{
+ "note": "PROXY: tokenizer re-encoding (add_special_tokens=False) length >= limit-5; not an observed finish reason",
+ "tokenizer": "Qwen/Qwen3-VL-8B-Instruct",
+ "B": {
+  "limit": 512,
+  "N": 542,
+  "max_len": 512,
+  "mean_len": 313.9409594095941,
+  "rates": {
+   "all": {
+    "N": 542,
+    "near_limit": 28,
+    "rate": 0.05166051660516605
+   },
+   "image": {
+    "N": 201,
+    "near_limit": 6,
+    "rate": 0.029850746268656716
+   },
+   "main:img_editing": {
+    "N": 31,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "main:img_face_swapping": {
+    "N": 53,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "main:img_facial_attribute": {
+    "N": 45,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "main:img_generation": {
+    "N": 38,
+    "near_limit": 4,
+    "rate": 0.10526315789473684
+   },
+   "main:img_id_preserving_generation": {
+    "N": 34,
+    "near_limit": 2,
+    "rate": 0.058823529411764705
+   },
+   "main:vid_editing": {
+    "N": 11,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "main:vid_face_reenactment": {
+    "N": 36,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "main:vid_face_swapping": {
+    "N": 36,
+    "near_limit": 1,
+    "rate": 0.027777777777777776
+   },
+   "main:vid_full-body_puppetry": {
+    "N": 20,
+    "near_limit": 2,
+    "rate": 0.1
+   },
+   "main:vid_human_img2video": {
+    "N": 35,
+    "near_limit": 2,
+    "rate": 0.05714285714285714
+   },
+   "main:vid_human_scene_generation": {
+    "N": 28,
+    "near_limit": 6,
+    "rate": 0.21428571428571427
+   },
+   "main:vid_id_preserving_generation": {
+    "N": 34,
+    "near_limit": 9,
+    "rate": 0.2647058823529412
+   },
+   "main:vid_lip-syncing": {
+    "N": 47,
+    "near_limit": 1,
+    "rate": 0.02127659574468085
+   },
+   "main:vid_talking_head_synthesis": {
+    "N": 41,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "realvideo:vid_face_reenactment": {
+    "N": 21,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "realvideo:vid_face_swapping": {
+    "N": 18,
+    "near_limit": 0,
+    "rate": 0.0
+   },
+   "realvideo:vid_human_img2video": {
+    "N": 14,
+    "near_limit": 1,
+    "rate": 0.07142857142857142
+   },
+   "video": {
+    "N": 341,
+    "near_limit": 22,
+    "rate": 0.06451612903225806
+   }
+  },
+  "flagged": [
+   "main/img_generation/170.json",
+   "main/img_generation/805.json",
+   "main/img_generation/888.json",
+   "main/img_generation/real-1183.json",
+   "main/img_id_preserving_generation/452.json",
+   "main/img_id_preserving_generation/518.json",
+   "main/vid_face_swapping/424.json",
+   "main/vid_full-body_puppetry/3511.json",
+   "main/vid_full-body_puppetry/3711.json",
+   "main/vid_human_img2video/887.json",
+   "main/vid_human_img2video/943.json",
+   "main/vid_human_scene_generation/131.json",
+   "main/vid_human_scene_generation/238.json",
+   "main/vid_human_scene_generation/248.json",
+   "main/vid_human_scene_generation/767.json",
+   "main/vid_human_scene_generation/949.json",
+   "main/vid_human_scene_generation/real-1057.json",
+   "main/vid_id_preserving_generation/264.json",
+   "main/vid_id_preserving_generation/325.json",
+   "main/vid_id_preserving_generation/334.json",
+   "main/vid_id_preserving_generation/405.json",
+   "main/vid_id_preserving_generation/454.json",
+   "main/vid_id_preserving_generation/530.json",
+   "main/vid_id_preserving_generation/594.json",
+   "main/vid_id_preserving_generation/664.json",
+   "main/vid_id_preserving_generation/752.json",
+   "main/vid_lip-syncing/521.json",
+   "realvideo/vid_human_img2video/real-1040.json"
+  ]
+ }
+}

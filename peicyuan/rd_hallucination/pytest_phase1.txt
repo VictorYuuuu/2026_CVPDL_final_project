@@ -1,0 +1,39 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.4, pytest-9.1.1, pluggy-1.6.0 -- C:\Users\user\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\user\Desktop\2026_CVPDL_final_project
+plugins: anyio-4.14.1
+collecting ... collected 30 items
+
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[img_editing-fake_image-real_image] PASSED [  3%]
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[vid_generation-fake_mp4-real_mp4] PASSED [  6%]
+rd_hallucination/tests/test_phase1.py::test_manifest_official_loader_identity[img_generation-fake_data-real_data] PASSED [ 10%]
+rd_hallucination/tests/test_phase1.py::test_real_val_a1_population PASSED [ 13%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[all-false] PASSED [ 16%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[missing-key] PASSED [ 20%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[error] PASSED   [ 23%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[empty] PASSED   [ 26%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[whitespace] PASSED [ 30%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[empty-dict] PASSED [ 33%]
+rd_hallucination/tests/test_phase1.py::test_validator_a3[error-with-complete-map] PASSED [ 36%]
+rd_hallucination/tests/test_phase1.py::test_validator_handled_is_specific PASSED [ 40%]
+rd_hallucination/tests/test_phase1.py::test_metrics_hand_calculated_macro_empty_misclassification PASSED [ 43%]
+rd_hallucination/tests/test_phase1.py::test_metrics_real_misclassified_gt_missing_empty PASSED [ 46%]
+rd_hallucination/tests/test_phase1.py::test_a1_equal_counts_are_not_equal_sets PASSED [ 50%]
+rd_hallucination/tests/test_phase1.py::test_repeatability_sampling_and_one_cell_change PASSED [ 53%]
+rd_hallucination/tests/test_phase1.py::test_truncation_proxy_fake_tokenizer PASSED [ 56%]
+rd_hallucination/tests/test_phase1.py::test_audit_blind_and_reveal PASSED [ 60%]
+rd_hallucination/tests/test_phase1.py::test_official_converter_and_scorer_synthetic PASSED [ 63%]
+rd_hallucination/tests/test_phase1.py::test_pipeline_frozen_flags_and_no_execution PASSED [ 66%]
+rd_hallucination/tests/test_phase1.py::test_validation_cli_exit_codes_and_handled PASSED [ 70%]
+rd_hallucination/tests/test_phase1.py::test_strict_record_reader_no_silent_drop_or_duplicates PASSED [ 73%]
+rd_hallucination/tests/test_phase1.py::test_repeatability_selection_tree_and_cli_filter PASSED [ 76%]
+rd_hallucination/tests/test_phase1.py::test_a1_full_identity_pairing PASSED [ 80%]
+rd_hallucination/tests/test_phase1.py::test_metrics_uses_only_shared_artifact_columns PASSED [ 83%]
+rd_hallucination/tests/test_phase1.py::test_metrics_cli_na_and_per_sample_csv PASSED [ 86%]
+rd_hallucination/tests/test_phase1.py::test_manifest_refuses_unstable_or_duplicate_ids[] PASSED [ 90%]
+rd_hallucination/tests/test_phase1.py::test_manifest_refuses_unstable_or_duplicate_ids[009] PASSED [ 93%]
+rd_hallucination/tests/test_phase1.py::test_e1_e3_differential_official_scoring[A] PASSED [ 96%]
+rd_hallucination/tests/test_phase1.py::test_e1_e3_differential_official_scoring[B] PASSED [100%]
+
+============================= 30 passed in 4.75s ==============================

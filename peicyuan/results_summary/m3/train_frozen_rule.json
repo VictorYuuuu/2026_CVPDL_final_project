@@ -1,0 +1,280 @@
+{
+  "schema": "M3-frozen-r2",
+  "candidate": "blur",
+  "selected_m3": {
+    "policy": {
+      "family": "m3",
+      "tau": -0.35
+    },
+    "Cover": 0.17936507936507937,
+    "CHAIR": 0.8063131313131313,
+    "F0.5": 0.18183724413347852,
+    "delta_Cover": -0.012385762385762389,
+    "deleted_N": 18,
+    "scoring_deleted_N": 13,
+    "scored_N": 99,
+    "feasible": true
+  },
+  "selected_category": {
+    "policy": {
+      "family": "category",
+      "rho": 0.4
+    },
+    "Cover": 0.1758738175404842,
+    "CHAIR": 0.6447811447811448,
+    "F0.5": 0.2704433338717355,
+    "delta_Cover": -0.015877024210357554,
+    "deleted_N": 164,
+    "scoring_deleted_N": 131,
+    "scored_N": 99,
+    "feasible": true
+  },
+  "selected_q_orig": {
+    "policy": {
+      "family": "q_orig",
+      "tau": 0.0
+    },
+    "Cover": 0.19175084175084176,
+    "CHAIR": 0.8096921596921597,
+    "F0.5": 0.18065329276579548,
+    "delta_Cover": 0.0,
+    "deleted_N": 0,
+    "scoring_deleted_N": 0,
+    "scored_N": 99,
+    "feasible": true
+  },
+  "m3_allowed": false,
+  "category_allowed": true,
+  "category_precision": {
+    "Blurriness": {
+      "supported": 13,
+      "claimed": 13,
+      "precision": 1.0
+    },
+    "Blockiness": {
+      "supported": 0,
+      "claimed": 1,
+      "precision": 0.0
+    },
+    "Noise": {
+      "supported": 0,
+      "claimed": 13,
+      "precision": 0.0
+    },
+    "Banding": {
+      "supported": 0,
+      "claimed": 1,
+      "precision": 0.0
+    },
+    "Color Inconsistency": {
+      "supported": 2,
+      "claimed": 5,
+      "precision": 0.4
+    },
+    "Blending Artifacts": {
+      "supported": 4,
+      "claimed": 25,
+      "precision": 0.16
+    },
+    "Lighting Inconsistency": {
+      "supported": 1,
+      "claimed": 37,
+      "precision": 0.02702702702702703
+    },
+    "Unnatural Texture": {
+      "supported": 43,
+      "claimed": 43,
+      "precision": 1.0
+    },
+    "Temporal Artifacts": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Flicker": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Clipping": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Hiss": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Buzz": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Pops": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Reflection Inconsistency": {
+      "supported": 0,
+      "claimed": 7,
+      "precision": 0.0
+    },
+    "Shadow Inconsistency": {
+      "supported": 2,
+      "claimed": 29,
+      "precision": 0.06896551724137931
+    },
+    "Spatial & Contact Incoherence": {
+      "supported": 2,
+      "claimed": 10,
+      "precision": 0.2
+    },
+    "Unrealistic Background": {
+      "supported": 13,
+      "claimed": 21,
+      "precision": 0.6190476190476191
+    },
+    "Anatomical Inconsistency": {
+      "supported": 21,
+      "claimed": 25,
+      "precision": 0.84
+    },
+    "Unnatural Expressions": {
+      "supported": 2,
+      "claimed": 3,
+      "precision": 0.6666666666666666
+    },
+    "Unnatural Gaze or Blinking": {
+      "supported": 0,
+      "claimed": 1,
+      "precision": 0.0
+    },
+    "Unnatural Body or Head Movement": {
+      "supported": 0,
+      "claimed": 1,
+      "precision": 0.0
+    },
+    "Object Integrity Flaws": {
+      "supported": 2,
+      "claimed": 2,
+      "precision": 1.0
+    },
+    "Unrecognizable Text": {
+      "supported": 1,
+      "claimed": 5,
+      "precision": 0.2
+    },
+    "Unnatural Prosody": {
+      "supported": 0,
+      "claimed": 1,
+      "precision": 0.0
+    },
+    "Audio-Visual Desynchronization": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    },
+    "Emotional Contradiction": {
+      "supported": 0,
+      "claimed": 0,
+      "precision": null
+    }
+  },
+  "gate": {
+    "passed": false,
+    "verdict": "insufficient evidence under this protocol",
+    "reasons": [
+      "train AUROC(s_blur) < 0.65 or undefined",
+      "train AUROC(s_blur) - AUROC(q_orig) is not positive"
+    ]
+  },
+  "tie_order": "lower CHAIR, fewer deletions, larger threshold",
+  "training": {
+    "manifest_sha256": "a2d809b6f243104f23a2df38afc3ee4d267881dd879496b22ac3fc83c4ae3f4d",
+    "samples_sha256": "cc157363a2a1bea36ead999aa821374f4b650ecb4c680b39fb22cdbf1f538369",
+    "groups_sha256": "8f73a5e09428e1c95585265ed3f2a0e4ed76aca90480bf8d7a70e48f14136fba",
+    "inventory_sha256": "c4ceecc9ada5c8d2955b11ee7a8ee2dc921a338be01608d9a0725bd645960c41",
+    "runs": {
+      "orig": {
+        "manifest_sha256": "a2d809b6f243104f23a2df38afc3ee4d267881dd879496b22ac3fc83c4ae3f4d",
+        "data_root": "/home/peicyuan/cvpdl/final/TriDF/1_DATA",
+        "settings": {
+          "cache_dir": "/home/peicyuan/.cache/huggingface/hub",
+          "dtype": "bf16",
+          "frames": 16,
+          "max_new_tokens": 512,
+          "seed": 42,
+          "do_sample": false,
+          "temperature": 0.0
+        },
+        "official_commit": "f041a19c4b292f83233a72b48e3241b4867c7ad7",
+        "question_variant": "official",
+        "definition": null
+      },
+      "blur": {
+        "manifest_sha256": "a2d809b6f243104f23a2df38afc3ee4d267881dd879496b22ac3fc83c4ae3f4d",
+        "data_root": "/home/peicyuan/cvpdl/final/runs/m3/T/ablations/blur",
+        "settings": {
+          "cache_dir": "/home/peicyuan/.cache/huggingface/hub",
+          "dtype": "bf16",
+          "frames": 16,
+          "max_new_tokens": 512,
+          "seed": 42,
+          "do_sample": false,
+          "temperature": 0.0
+        },
+        "official_commit": "f041a19c4b292f83233a72b48e3241b4867c7ad7",
+        "question_variant": "official",
+        "definition": null,
+        "ablation_inventory_sha256": "c4ceecc9ada5c8d2955b11ee7a8ee2dc921a338be01608d9a0725bd645960c41",
+        "ablation_kind": "blur"
+      },
+      "gray": {
+        "manifest_sha256": "a2d809b6f243104f23a2df38afc3ee4d267881dd879496b22ac3fc83c4ae3f4d",
+        "data_root": "/home/peicyuan/cvpdl/final/runs/m3/T/ablations/gray",
+        "settings": {
+          "cache_dir": "/home/peicyuan/.cache/huggingface/hub",
+          "dtype": "bf16",
+          "frames": 16,
+          "max_new_tokens": 512,
+          "seed": 42,
+          "do_sample": false,
+          "temperature": 0.0
+        },
+        "official_commit": "f041a19c4b292f83233a72b48e3241b4867c7ad7",
+        "question_variant": "official",
+        "definition": null,
+        "ablation_inventory_sha256": "c4ceecc9ada5c8d2955b11ee7a8ee2dc921a338be01608d9a0725bd645960c41",
+        "ablation_kind": "gray"
+      },
+      "sham": {
+        "manifest_sha256": "a2d809b6f243104f23a2df38afc3ee4d267881dd879496b22ac3fc83c4ae3f4d",
+        "data_root": "/home/peicyuan/cvpdl/final/runs/m3/T/ablations/sham",
+        "settings": {
+          "cache_dir": "/home/peicyuan/.cache/huggingface/hub",
+          "dtype": "bf16",
+          "frames": 16,
+          "max_new_tokens": 512,
+          "seed": 42,
+          "do_sample": false,
+          "temperature": 0.0
+        },
+        "official_commit": "f041a19c4b292f83233a72b48e3241b4867c7ad7",
+        "question_variant": "official",
+        "definition": null,
+        "ablation_inventory_sha256": "c4ceecc9ada5c8d2955b11ee7a8ee2dc921a338be01608d9a0725bd645960c41",
+        "ablation_kind": "sham"
+      }
+    }
+  },
+  "disclosure": [
+    "Exploratory follow-up after M2 on reused val; val is not untouched.",
+    "Category comparator motivated by inspecting val GT descriptive_20261214; precision and thresholds fit on train only.",
+    "No categories hardcoded and no method promoted after seeing val results.",
+    "GT-supported / GT-unsupported labels may reflect incomplete GT. Contrast is a candidate ranking signal, not proof of language priors.",
+    "Gray, M3+category, and sham contrast are descriptive only and never gate.",
+    "Image P0 motivation AUROC: official 0.502 / definition 0.539."
+  ]
+}

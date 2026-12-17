@@ -1,0 +1,34 @@
+[
+ {
+  "batch": "main",
+  "task": "img_facial_attribute",
+  "runner_sample_id": "11",
+  "response_sha256": "36931e76094585e77126abc142a46844980f4e4faf87841507ca790b2b0ca48f",
+  "resolution": "noncanon-true: Mapper emitted non-taxonomy artifact labels (or a partial / non-JSON key list) with value True; official parser drops them (score-affecting, kept as official behaviour). Not rerun: mapper is greedy/deterministic so a rerun reproduces the same text. Counted and reported.",
+  "category": "noncanon-true"
+ },
+ {
+  "batch": "main",
+  "task": "img_facial_attribute",
+  "runner_sample_id": "1929",
+  "response_sha256": "b257d8234ac14d2013704c747fd8321475e596015b2eceef178f9dc6e8cfdd6e",
+  "resolution": "pyliteral-true: Full 27-key Python-literal dict (bare True/False) containing True values; the official json parser drops it entirely, so the claimed artifacts are lost (score-affecting, kept as official behaviour). Not rerun: mapper is greedy/deterministic. Counted and reported.",
+  "category": "pyliteral-true"
+ },
+ {
+  "batch": "main",
+  "task": "img_facial_attribute",
+  "runner_sample_id": "4",
+  "response_sha256": "e8867d49cdab070bd71fd936548e54d83ea06c65e00565e5b2f76c1efad2a6c7",
+  "resolution": "noncanon-true: Mapper emitted non-taxonomy artifact labels (or a partial / non-JSON key list) with value True; official parser drops them (score-affecting, kept as official behaviour). Not rerun: mapper is greedy/deterministic so a rerun reproduces the same text. Counted and reported.",
+  "category": "noncanon-true"
+ },
+ {
+  "batch": "main",
+  "task": "img_generation",
+  "runner_sample_id": "219",
+  "response_sha256": "6f03181de925b0053ab71ed6000faf54c2acc1edaec42caca4540c95c7d496a6",
+  "resolution": "noncanon-true: Mapper emitted non-taxonomy artifact labels (or a partial / non-JSON key list) with value True; official parser drops them (score-affecting, kept as official behaviour). Not rerun: mapper is greedy/deterministic so a rerun reproduces the same text. Counted and reported.",
+  "category": "noncanon-true"
+ }
+]
