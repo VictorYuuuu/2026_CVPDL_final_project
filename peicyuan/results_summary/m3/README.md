@@ -62,3 +62,19 @@ Cover −0.07, F0.5 ≈ 0.
 Cover Δ−0.041 [−0.066, −0.018], CHAIR Δ+0.010 [−0.009, +0.030], F0.5 Δ−0.019 [−0.038, +0.000] (97 fake, 68 groups).
 (`m3_compare` refuses M2 because M2's aggregate rewrote mapper records, changing the acceptance mask; the
 baseline-defined population is used instead.)
+
+## Post-hoc val check of the verifier signals (2026-12-20; descriptive, not gated)
+Spec `val_posthoc_gray_spec.md`; scripts `../scripts/m3_posthoc_gray_val.sh`, `../scripts/m3_posthoc_gray_val_analyze.py`
+(unchanged `m3_analyze` helpers, no fitting); aggregate report `val_posthoc_gray_report.json`. Val claim population
+built on 2026-12-14 (201 images, 349 claims); 279 primary claims scored (121 GT-supported / 158 not), 84 groups.
+
+| AUROC ("claim GT-supported") | val (post-hoc) | train (above) |
+|---|---|---|
+| q_orig | 0.592 [0.527, 0.660] | 0.540 |
+| **q_gray** | **0.816 [0.755, 0.865]** | **0.807 [0.746, 0.858]** |
+| s_gray | 0.559 [0.504, 0.625] | 0.540 |
+| s_blur | 0.498 [0.419, 0.571] | 0.536 |
+| q_gray within one artifact type (5 types with both classes) | 0.42–0.59 | — |
+
+q_sham == q_orig again. q_gray replicates on val, but within a single artifact type it is at chance:
+the gray-image answer ranks artifact **types** (category prior), not images.

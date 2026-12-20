@@ -1,0 +1,26 @@
+A {'rel': (672,), 'y': (672,), 'task': (672,), 'S_R2': (672,), 'C_R2': (672, 16), 'S_R3': (672,), 'S_MQT': (672,), 'C_ICB': (672, 16), 'C_R3art': (672, 16), 'fixed_top2': (672, 16), 'fixed_task_top5': (672, 16)}
+fixed top5               {'B_Cover': 0.831, 'B_F0.5': 0.826, 'grounded_cover': 0.0, 'real_halluc_rate': 1.0, 'GIP': 0.5}
+ICB+MQT                  {'B_Cover': 0.741, 'B_F0.5': 0.759, 'grounded_cover': 0.703, 'real_halluc_rate': 0.182, 'GIP': 0.609}
+MQT verdict x top5       {'B_Cover': 0.741, 'B_F0.5': 0.738, 'grounded_cover': 0.671, 'real_halluc_rate': 0.096, 'GIP': 0.484}
+ICB-any x top5           {'B_Cover': 0.735, 'B_F0.5': 0.734, 'grounded_cover': 0.601, 'real_halluc_rate': 0.182, 'GIP': 0.5}
+oracle verdict x top5    {'B_Cover': 0.831, 'B_F0.5': 0.826, 'grounded_cover': 0.831, 'real_halluc_rate': 0.0, 'GIP': 0.5}
+  ICB -  MQT verdict x top5 grounded_cover [ 0.032 -0.003  0.066]
+  ICB -  MQT verdict x top5 real_halluc_rate [0.086 0.047 0.128]
+  ICB -  MQT verdict x top5 B_F0.5 [0.021 0.002 0.039]
+  ICB -  ICB-any x top5 grounded_cover [0.102 0.057 0.149]
+  ICB -  ICB-any x top5 real_halluc_rate [0. 0. 0.]
+  ICB -  ICB-any x top5 B_F0.5 [0.025 0.007 0.042]
+  ICB GIP CI [0.551 0.666]
+B {'rel': (662,), 'y': (662,), 'task': (662,), 'S_R2': (662,), 'C_R2': (662, 16), 'S_R3': (662,), 'S_MQT': (662,), 'C_ICB': (662, 16), 'C_R3art': (662, 16), 'fixed_top2': (662, 16), 'fixed_task_top5': (662, 16)}
+fixed top5               {'B_Cover': 0.833, 'B_F0.5': 0.826, 'grounded_cover': 0.0, 'real_halluc_rate': 1.0, 'GIP': 0.5}
+ICB+MQT                  {'B_Cover': 0.571, 'B_F0.5': 0.611, 'grounded_cover': 0.458, 'real_halluc_rate': 0.36, 'GIP': 0.617}
+MQT verdict x top5       {'B_Cover': 0.648, 'B_F0.5': 0.649, 'grounded_cover': 0.462, 'real_halluc_rate': 0.185, 'GIP': 0.477}
+ICB-any x top5           {'B_Cover': 0.6, 'B_F0.5': 0.604, 'grounded_cover': 0.395, 'real_halluc_rate': 0.36, 'GIP': 0.5}
+oracle verdict x top5    {'B_Cover': 0.833, 'B_F0.5': 0.826, 'grounded_cover': 0.834, 'real_halluc_rate': 0.0, 'GIP': 0.5}
+  ICB -  MQT verdict x top5 grounded_cover [-0.004 -0.056  0.047]
+  ICB -  MQT verdict x top5 real_halluc_rate [0.175 0.123 0.228]
+  ICB -  MQT verdict x top5 B_F0.5 [-0.038 -0.066 -0.012]
+  ICB -  ICB-any x top5 grounded_cover [0.063 0.019 0.105]
+  ICB -  ICB-any x top5 real_halluc_rate [0. 0. 0.]
+  ICB -  ICB-any x top5 B_F0.5 [ 0.007 -0.007  0.022]
+  ICB GIP CI [0.564 0.666]
