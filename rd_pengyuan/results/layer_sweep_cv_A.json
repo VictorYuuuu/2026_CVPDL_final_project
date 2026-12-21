@@ -1,0 +1,82 @@
+{
+ "note": "post-hoc, train+val grouped 5-fold CV; not used for selecting layers",
+ "route": "A",
+ "n": 1708,
+ "layers": [
+  12,
+  18,
+  24,
+  30,
+  36
+ ],
+ "rows": {
+  "qwen_zero_shot": {
+   "acc": 0.6861826697892272,
+   "n_correct": 1172
+  },
+  "task_onehot_only": {
+   "acc": 0.5761124121779859,
+   "n_correct": 984
+  },
+  "det_L12": {
+   "acc": 0.9192037470725996,
+   "n_correct": 1570
+  },
+  "art_L12": {
+   "acc": 0.9473067915690867,
+   "n_correct": 1618
+  },
+  "det+art_L12": {
+   "acc": 0.9426229508196722,
+   "n_correct": 1610
+  },
+  "det_L18": {
+   "acc": 0.9168618266978923,
+   "n_correct": 1566
+  },
+  "art_L18": {
+   "acc": 0.9426229508196722,
+   "n_correct": 1610
+  },
+  "det+art_L18": {
+   "acc": 0.9426229508196722,
+   "n_correct": 1610
+  },
+  "det_L24": {
+   "acc": 0.8969555035128806,
+   "n_correct": 1532
+  },
+  "art_L24": {
+   "acc": 0.9238875878220141,
+   "n_correct": 1578
+  },
+  "det+art_L24": {
+   "acc": 0.9215456674473068,
+   "n_correct": 1574
+  },
+  "det_L30": {
+   "acc": 0.9010538641686182,
+   "n_correct": 1539
+  },
+  "art_L30": {
+   "acc": 0.9244730679156908,
+   "n_correct": 1579
+  },
+  "det+art_L30": {
+   "acc": 0.9250585480093677,
+   "n_correct": 1580
+  },
+  "det_L36": {
+   "acc": 0.8928571428571429,
+   "n_correct": 1525
+  },
+  "art_L36": {
+   "acc": 0.9238875878220141,
+   "n_correct": 1578
+  },
+  "det+art_L36": {
+   "acc": 0.9291569086651054,
+   "n_correct": 1587
+  }
+ }
+}
