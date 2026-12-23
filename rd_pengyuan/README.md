@@ -12,6 +12,16 @@
 - **影片**：test_id（892 筆）0.939、test_ood（286 筆）0.843，同模型直接讀答案是 0.506、0.444，差距都顯著。test_id 的四個論文指標、配對扎根 Cover、真圖幻覺率都顯著改善；GIP 則是直接讀答案較高（test_ood 顯著）。基準檢查：同模型直接讀答案在 train＋val 是 0.532，論文表 3 是 0.433，差距在事先定的 ±0.10 內。
 - 音訊不做：論文正文的表只有影像與影片；附錄表 8 有音訊，但沒有我們用的 Qwen2.5-Omni-7B，沒有同模型的數字可以對照。
 
+## 名稱對照
+
+簡報和報告用英文縮寫，本資料夾多用中文名稱：
+
+| 縮寫 | 英文全名 | 本資料夾的名稱 | 作用 |
+|---|---|---|---|
+| MQT | **M**ulti-**Q**uestion readout with **T**ask type | 多題讀出＋任務類別 | 判斷真假（第 1 節） |
+| ICB | **I**nterrogate-then-read **C**oncept **B**ottleneck | 概念瓶頸 | 列出偽影：先對每種偽影各問一題，再從隱藏狀態讀出有沒有（第 1 節） |
+| GRIP | **G**rounded Cover、**R**eal-image hallucination、Generator-**I**nvariant **P**erception（GIP） | Spec v1 的 S2、S3、S4：配對扎根 Cover、真圖幻覺率、GIP | 評估偽影清單是否真的根據影像（第 2 節） |
+
 ## 1. 方法：多題讀出＋任務類別
 
 ### 原理
