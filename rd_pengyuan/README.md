@@ -336,6 +336,7 @@ TRIDF_DATA=~/tridf/TriDF_norm/1_DATA python extract_hidden.py --precision-tag bf
 cd ..
 python image_eval.py --mode cv --routes A B --out runs/image_cv.json     # 開發用：train＋val 分組五折
 python ablation_cv.py --route A                                           # 第 1 節的消融數字（只用 train＋val）
+python layer_sweep_cv.py --route A --out runs/layer_sweep_cv_A.json       # 各層掃描（事後分析，只用 train＋val，沒有拿來選層）
 python image_eval.py --mode final --routes A B --protocol protocol/eval_protocol_v1.3_addendum.md --out runs/image_final.json
 python make_tables.py runs/image_final.json                               # 產生本文的表格
 ```
@@ -356,6 +357,7 @@ python video_tables.py results/video_cv.json results/video_final.json > results/
 | `spec_metrics.py` | Spec v1 全部指標（論文指標＋S1–S5） |
 | `tridf_grounding_metrics.py` | 精簡版：只含配對扎根 Cover、真圖幻覺率、GIP，方便其他 RD 直接套用 |
 | `ablation_cv.py` | 第 1 節的消融：只讀偵測題、多題讀出、加任務類別（train＋val 交叉驗證） |
+| `layer_sweep_cv.py` | 各層掃描（事後分析，沒有拿來選層）：第 12、18、24、30、36 層的偵測題、偽影題平均、兩者合併，另有只用任務類別與 Qwen 直接讀出（train＋val 交叉驗證）。結果在 `results/layer_sweep_cv_A.json` |
 | `make_tables.py` | 從結果 JSON 產生表格（全精度只進位一次） |
 | `av_eval.py` | 影片：多題讀出＋任務類別、R3、ICB 的交叉驗證與 final（共用 `image_eval.py` 的訓練、bootstrap 與 Spec） |
 | `precheck_video.py`、`video_gate.py`、`run_video_eval.sh` | 影片：讀入檢查；對照論文的門檻與自動凍結 v1.3c；整個評估流程 |
